@@ -132,6 +132,35 @@
           "replies": 213
         }
       }
+    },
+    {
+      "slug": "how-to-get-dangerously-good-with-ai-agents",
+      "title_en": "How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)",
+      "title_zh": "如何把 AI 智能体用到出神入化（Claude、Grok Bot、Gemini 等）",
+      "author": "Greg Isenberg",
+      "handle": "gregisenberg",
+      "status_id": "2128546860163879229",
+      "article_id": "2128540039353139200",
+      "published": "2026-12-03",
+      "discovery": "user-provided",
+      "topic": "working-with-agents",
+      "summary_en": "A practical guide to building a repeatable agent workflow around clear briefs, file-based memory, reusable skills, and evaluations, then expanding to parallel work and scheduled routines.",
+      "summary_zh": "以清晰任务说明、文件型记忆、可复用技能和评估建立稳定工作流，再逐步加入并行协作与定时任务。",
+      "url": "https://x.com/i/article/2128540039353139200",
+      "post_url": "https://x.com/gregisenberg/status/2128546860163879229",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-04T15:20:41+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2128546860163879229",
+        "metrics": {
+          "likes": 7836,
+          "retweets": 672,
+          "views": 979586,
+          "bookmarks": 22284,
+          "replies": 211
+        }
+      }
     }
   ]
 }

@@ -38,6 +38,10 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 
 编辑与翻译约定见 [AGENTS.md](AGENTS.md)。
 
+## 读取 X 来源
+
+公开读取接口、长文和媒体字段、采集元数据及错误处理见[读取 X 公开推文和长文](docs/x-public-reading.zh-CN.md)。
+
 ## 授权与发布
 
 各作品适用各自的许可。作者署名及许可声明见对应的阅读页或原始材料。

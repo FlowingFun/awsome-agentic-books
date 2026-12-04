@@ -38,6 +38,10 @@ Open [the local homepage](http://127.0.0.1:8000/) and use **English / 中文** t
 
 See [AGENTS.md](AGENTS.md) for editing and translation conventions.
 
+## Reading X sources
+
+See [Reading public X posts and articles](docs/x-public-reading.md) for the verified FxTwitter endpoint, body and media fields, collection metadata, and failure handling.
+
 ## Attribution and deployment
 
 Each work has its own license. See the corresponding reading page or source material for attribution and license notices.

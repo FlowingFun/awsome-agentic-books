@@ -9,6 +9,8 @@
 
 ## Translations and sources
 
+- For X sources, follow [Reading public X posts and articles](docs/x-public-reading.md) ([中文](docs/x-public-reading.zh-CN.md)) for the verified public endpoint, article blocks, entities, metadata, and incomplete-response handling.
+
 - Put translated text in the corresponding `books/*/zh/` JSON files. For MAGE, run `python3 tools/mage_text.py books/mage/source/index.html` (substitute the source page you are editing) to obtain the segment IDs and inline markers. Keep the IDs and paired `⟦ID⟧` / `⟦/ID⟧` markers intact; move whole pairs as needed for natural Chinese word order.
 - Preserve the source’s code, formulas, diagrams and images, chapter hierarchy, anchor IDs, and bibliographic attribution. Translate surrounding prose and captions, not text embedded in original images. Do not label an incomplete translation as complete.
 - Preserve original links and copyright notices.

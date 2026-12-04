@@ -97,6 +97,41 @@
           "replies": 485
         }
       }
+    },
+    {
+      "slug": "optimizing-ubers-agent-skills",
+      "title_en": "How Uber Evals 1 Million Agent Skill Invocations a Month",
+      "title_zh": "Uber 如何评估每月百万次智能体技能调用",
+      "author": "Uber Engineering",
+      "authors": [
+        "Andrew Mager",
+        "Jason Varbedian",
+        "Uday Kiran Medisetty"
+      ],
+      "handle": "UberEng",
+      "status_id": "2125008806249930999",
+      "article_id": "2120222611070500864",
+      "published": "2026-11-23",
+      "discovery": "user-provided",
+      "topic": "agent-evaluation",
+      "summary_en": "Uber’s approach to maintaining a large skills marketplace: measure real usage, replay workflows, compare runs with and without skills, and turn agent-reported failures into improvements.",
+      "summary_zh": "以真实使用数据和工作流回放评估技能，通过有无技能的消融对比衡量收益，再把智能体报告的问题纳入改进闭环。",
+      "url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/",
+      "post_url": "https://x.com/UberEng/status/2125008806249930999",
+      "x_article_url": "https://x.com/i/article/2120222611070500864",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-04T11:28:07+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2125008806249930999",
+        "metrics": {
+          "likes": 10821,
+          "retweets": 1534,
+          "views": 3984274,
+          "bookmarks": 34425,
+          "replies": 213
+        }
+      }
     }
   ]
 }

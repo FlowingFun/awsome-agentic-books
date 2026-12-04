@@ -33,6 +33,7 @@ Open [the local homepage](http://127.0.0.1:8000/) and use **English / 中文** t
 | --- | --- |
 | [`site/`](site/) | Bilingual homepages, article directories, and stylesheets. |
 | [`books/`](books/) | Source material and translation files for hosted editions. |
+| [`catalogue/x-articles.json`](catalogue/x-articles.json) | X article identities, bilingual summaries, source links, and recorded engagement and publication status. |
 | [`tools/build_site.py`](tools/build_site.py), [`.github/workflows/pages.yml`](.github/workflows/pages.yml) | Static-site builder and GitHub Pages workflow. |
 
 See [AGENTS.md](AGENTS.md) for editing and translation conventions.

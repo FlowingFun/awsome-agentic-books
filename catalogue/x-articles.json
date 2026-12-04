@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "description": "Metadata for X articles listed in the bilingual library. Null engagement means no verified snapshot was retained; it does not mean zero interactions. Full-text redistribution or translation publication is not assumed from public availability.",
+  "articles": [
+    {
+      "slug": "multi-agent-orchestrator-from-scratch",
+      "title_en": "How to Build a Multi-Agent Orchestrator from Scratch",
+      "title_zh": "从零构建多智能体编排器",
+      "author": "Erwin",
+      "handle": "ErwinWu000",
+      "status_id": "2127418399672463751",
+      "article_id": "2126531226655936512",
+      "published": "2026-11-30",
+      "discovery": "user-provided",
+      "topic": "multi-agent-orchestration",
+      "summary_en": "A four-layer view of cross-harness collaboration: exposing capabilities, routing messages, recovering task state, and handing context between model sessions.",
+      "summary_zh": "从能力注入、消息通信、状态容错和上下文交接四层，理解不同智能体执行框架如何协作。",
+      "url": "https://x.com/i/article/2126531226655936512",
+      "post_url": "https://x.com/ErwinWu000/status/2127418399672463751",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": null
+    },
+    {
+      "slug": "multi-agent-orchestrator-from-scratch-part-2",
+      "title_en": "How to Build a Multi-Agent Orchestrator from Scratch (Part 2)",
+      "title_zh": "从零构建多智能体编排器（第二篇）",
+      "author": "Erwin",
+      "handle": "ErwinWu000",
+      "status_id": "2128133510900883789",
+      "article_id": "2127766374751825920",
+      "published": "2026-12-02",
+      "discovery": "manual-scout",
+      "topic": "multi-agent-orchestration",
+      "summary_en": "From harness control to concurrent development: ACP adapters, worktree isolation, shared interface contracts, and workflow gates for integrating parallel work.",
+      "summary_zh": "从 ACP 驱动到并发开发：用 worktree 隔离工作区，以共享接口契约和工作流关卡组织并行任务的集成。",
+      "url": "https://x.com/i/article/2127766374751825920",
+      "post_url": "https://x.com/ErwinWu000/status/2128133510900883789",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-04T04:11:39+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2128133510900883789",
+        "metrics": {
+          "likes": 612,
+          "retweets": 74,
+          "views": 91587,
+          "bookmarks": 1224,
+          "replies": 35
+        }
+      }
+    },
+    {
+      "slug": "critical-thinking-when-agents-do-the-work",
+      "title_en": "Critical thinking when agents do the work",
+      "title_zh": "把工作交给智能体后，如何保持批判性思维",
+      "author": "Addy Osmani",
+      "handle": "addyosmani",
+      "status_id": "2117512471930167377",
+      "article_id": "2116367635365695488",
+      "published": "2026-11-03",
+      "discovery": "user-provided",
+      "topic": "working-with-agents",
+      "summary_en": "Form your own hypothesis before delegating, decide how to verify the result, and review the decisions the agent made before shipping.",
+      "summary_zh": "委派前先形成自己的假设，定好怎么验证结果，交付前再审视智能体做了哪些决定。",
+      "url": "https://x.com/i/article/2116367635365695488",
+      "post_url": "https://x.com/addyosmani/status/2117512471930167377",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": null
+    },
+    {
+      "slug": "your-ambition-is-your-agents-bottleneck",
+      "title_en": "Your Ambition is your Agent's Bottleneck.",
+      "title_zh": "你的雄心，是智能体的瓶颈",
+      "author": "Addy Osmani",
+      "handle": "addyosmani",
+      "status_id": "2128026328871952420",
+      "article_id": "2127631642999336960",
+      "published": "2026-12-02",
+      "discovery": "manual-scout",
+      "topic": "working-with-agents",
+      "summary_en": "Reconsider the scope of a project as implementation gets cheaper, while building the verification, decision-making, and experiment stop criteria needed to support larger goals.",
+      "summary_zh": "实现成本下降后，重新审视目标和计划，同时补齐核验、决策与实验终止标准，让更大的目标有可靠的交付基础。",
+      "url": "https://x.com/i/article/2127631642999336960",
+      "post_url": "https://x.com/addyosmani/status/2128026328871952420",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-04T04:12:24+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2128026328871952420",
+        "metrics": {
+          "likes": 11378,
+          "retweets": 1598,
+          "views": 4002585,
+          "bookmarks": 29884,
+          "replies": 485
+        }
+      }
+    }
+  ]
+}

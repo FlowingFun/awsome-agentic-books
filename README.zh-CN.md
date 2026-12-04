@@ -33,6 +33,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 | --- | --- |
 | [`site/`](site/) | 中英文首页、文章目录和样式表。 |
 | [`books/`](books/) | 站内译本的原始材料和翻译文件。 |
+| [`catalogue/x-articles.json`](catalogue/x-articles.json) | X 文章标识、中英文摘要、原文链接，以及已记录的热度与发布状态。 |
 | [`tools/build_site.py`](tools/build_site.py)、[`.github/workflows/pages.yml`](.github/workflows/pages.yml) | 静态站点构建脚本和 GitHub Pages 工作流。 |
 
 编辑与翻译约定见 [AGENTS.md](AGENTS.md)。

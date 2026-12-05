@@ -161,6 +161,74 @@
           "replies": 211
         }
       }
+    },
+    {
+      "slug": "audit-agent-facing-instructions-with-ablation-evaluations",
+      "title_en": "Audit agent-facing instructions with ablation evaluations",
+      "title_zh": "用消融评估审视智能体指令",
+      "title_origin": "editorial",
+      "author": "lauren",
+      "handle": "poteto",
+      "status_id": "2128595523787431957",
+      "article_id": null,
+      "published": "2026-12-03",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.harness-hub.org/x"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Replace mechanically enforceable prose with executable checks, then use controlled comparisons to decide which remaining instructions earn their context cost.",
+      "summary_zh": "将可机械执行的规则落实为代码与检查，再用盲评和对照实验判断哪些指令值得占用上下文。",
+      "url": "https://x.com/poteto/status/2128595523787431957",
+      "post_url": "https://x.com/poteto/status/2128595523787431957",
+      "selection_reason": "A substantial practitioner post with a concrete, controlled evaluation procedure for instruction and skill maintenance.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-05T02:39:12+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2128595523787431957",
+        "metrics": {
+          "likes": 12943,
+          "retweets": 918,
+          "views": 1103924,
+          "bookmarks": 32139,
+          "replies": 328
+        }
+      }
+    },
+    {
+      "slug": "giving-grok-bot-a-voice",
+      "title_en": "Giving Grok Bot a Voice",
+      "title_zh": "让 Grok Bot 拥有声音",
+      "title_origin": "source",
+      "author": "John Bai",
+      "handle": "johnbai",
+      "status_id": "2128551337625539043",
+      "article_id": "2127909413759356929",
+      "published": "2026-12-03",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.harness-hub.org/x"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "A design account of moving between dictation, live conversation, and delegated calls while retaining chat continuity, approvals, summaries, and transcripts.",
+      "summary_zh": "围绕听写、实时对话和代打电话，讨论聊天连续性、多任务处理、审批与会话记录如何共同支撑语音智能体体验。",
+      "url": "https://x.com/i/article/2127909413759356929",
+      "post_url": "https://x.com/johnbai/status/2128551337625539043",
+      "selection_reason": "An original design account explaining interaction and control trade-offs across several voice-agent workflows.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-05T02:39:12+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2128551337625539043",
+        "metrics": {
+          "likes": 460,
+          "retweets": 21,
+          "views": 201980,
+          "bookmarks": 312,
+          "replies": 49
+        }
+      }
     }
   ]
 }

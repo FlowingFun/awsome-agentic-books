@@ -229,6 +229,75 @@
           "replies": 49
         }
       }
+    },
+    {
+      "slug": "ticketing-systems-for-agents",
+      "title_en": "The unreasonable effectiveness of ticketing systems for agents",
+      "title_zh": "工单系统为何适合智能体协作",
+      "title_origin": "source",
+      "author": "Harrison Chase",
+      "handle": "hwchase17",
+      "status_id": "2129260263098679585",
+      "article_id": "2129254598766628864",
+      "published": "2026-12-05",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.techtwitter.com/articles/the-unreasonable-effectiveness-of-ticketing-systems-for-agents-2129260263098679585"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Harrison Chase uses three ticket handoffs to explain how agents can track long-running work, ask for human approval, and turn task outcomes into evaluation signals.",
+      "summary_zh": "用三种工单交接说明如何追踪长任务、异步请求人工审批，并把任务完成情况转化为评估信号。",
+      "url": "https://x.com/i/article/2129254598766628864",
+      "post_url": "https://x.com/hwchase17/status/2129260263098679585",
+      "selection_reason": "Original engineering account with examples of agent evaluation, asynchronous human approval, and work tracking across agents.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-06T03:01:43+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2129260263098679585",
+        "metrics": {
+          "likes": 528,
+          "retweets": 44,
+          "views": 61530,
+          "bookmarks": 1017,
+          "replies": 129
+        }
+      }
+    },
+    {
+      "slug": "copilot-fusion-coding-agent-index",
+      "title_en": "Copilot Fusion on the Coding Agent Index v2.1",
+      "title_zh": "Copilot Fusion 在编程智能体基准中的得分与成本",
+      "title_origin": "editorial",
+      "author": "Artificial Analysis",
+      "handle": "ArtificialAnlys",
+      "status_id": "2128897423720202341",
+      "article_id": null,
+      "published": "2026-12-04",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://thedailyfledgling.click/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Artificial Analysis compares coding agents across three benchmarks, separating scores from API cost and token use. Copilot Fusion (max) scored 60 and cost $4.13 per task in this evaluation.",
+      "summary_zh": "Artificial Analysis 在三项基准中比较编程智能体的得分、API 成本和 token 用量。Copilot Fusion（max）在本次评估中得 60 分，平均每项任务花费 4.13 美元。",
+      "url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+      "post_url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+      "selection_reason": "First-party results with a versioned benchmark, task cost, and differences across the three component benchmarks.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-06T03:01:42+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2128897423720202341",
+        "metrics": {
+          "likes": 950,
+          "retweets": 90,
+          "views": 455690,
+          "bookmarks": 306,
+          "replies": 153
+        }
+      },
+      "supporting_url": "https://artificialanalysis.ai/agents/coding-agents/copilot-cli"
     }
   ]
 }

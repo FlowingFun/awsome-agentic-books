@@ -298,6 +298,77 @@
         }
       },
       "supporting_url": "https://artificialanalysis.ai/agents/coding-agents/copilot-cli"
+    },
+    {
+      "slug": "two-frontiers-of-intelligence",
+      "title_en": "The Two Frontiers of Intelligence",
+      "title_zh": "智能的两条前沿",
+      "title_origin": "source",
+      "author": "Satya Nadella",
+      "handle": "satyanadella",
+      "status_id": "2129601701812592963",
+      "article_id": "2129600843364339713",
+      "published": "2026-12-06",
+      "published_at": "2026-12-06T15:39:46+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://aicoder.com/news",
+        "https://www.techtwitter.com/articles/the-two-frontiers-of-intelligence-2129601701812592963"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Nadella proposes evaluating AI systems against business outcomes, collecting traces from real runs, and routing tasks to models by difficulty. He describes how Unilever used its own claims-processing benchmark to compare models and reduce cost.",
+      "summary_zh": "纳德拉提出用业务结果评估 AI 系统，收集实际运行的轨迹，并按任务难度选择模型。他以联合利华为例，说明如何用自建的索赔处理基准比较模型、降低成本。",
+      "url": "https://x.com/i/article/2129600843364339713",
+      "post_url": "https://x.com/satyanadella/status/2129601701812592963",
+      "selection_reason": "Original framework for outcome-based evaluation and model routing, illustrated by a reported claims-processing benchmark and cost comparison.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-07T02:51:15+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2129601701812592963",
+        "metrics": {
+          "likes": 7771,
+          "retweets": 1239,
+          "views": 1588282,
+          "bookmarks": 8679,
+          "replies": 515
+        }
+      }
+    },
+    {
+      "slug": "scientific-agent-specialization-in-materials-simulation",
+      "title_en": "How scientific agents specialize in a materials simulation",
+      "title_zh": "科研智能体如何在材料模拟中形成分工",
+      "title_origin": "editorial",
+      "author": "Markus J. Buehler",
+      "handle": "ProfBuehlerMIT",
+      "status_id": "2129187884670373921",
+      "article_id": null,
+      "published": "2026-12-05",
+      "published_at": "2026-12-05T12:15:24+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-05/"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Buehler describes agents that share verified findings and update their own model adapters. He reports that the stress equation they discovered had a mean absolute error of 0.98 GPa on 280 unseen crystal configurations.",
+      "summary_zh": "比勒介绍了科研智能体如何共享经核验的发现，并各自更新模型适配器。据他报告，智能体发现的应力方程在 280 种未见过的晶体构型上平均绝对误差为 0.98 GPa。",
+      "url": "https://x.com/ProfBuehlerMIT/status/2129187884670373921",
+      "post_url": "https://x.com/ProfBuehlerMIT/status/2129187884670373921",
+      "selection_reason": "First-party account of agent specialization, shared and individual model updates, and held-out evaluation in a materials simulation.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-07T02:51:16+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2129187884670373921",
+        "metrics": {
+          "likes": 211,
+          "retweets": 38,
+          "views": 15995,
+          "bookmarks": 227,
+          "replies": 19
+        }
+      }
     }
   ]
 }

@@ -369,6 +369,115 @@
           "replies": 19
         }
       }
+    },
+    {
+      "slug": "anatomy-of-an-ai-software-factory",
+      "title_en": "Anatomy of an AI Software Factory",
+      "title_zh": "拆解 AI 软件工厂",
+      "title_origin": "source",
+      "author": "Akshay Pachaar",
+      "handle": "akshay_pachaar",
+      "status_id": "2129640314420052121",
+      "article_id": "2129588860137230336",
+      "published": "2026-12-06",
+      "published_at": "2026-12-06T18:13:12+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.harness-hub.org/x"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "A Claude Code case study follows a ticket from defining acceptance criteria through implementation in an isolated worktree, independent verification, and retesting the combined code in a merge queue.",
+      "summary_zh": "文章用一个 Claude Code 示例项目演示如何为工单设定验收标准、在独立工作树中实现改动、独立核验结果，并在合并队列中重新测试合并后的代码。",
+      "url": "https://x.com/i/article/2129588860137230336",
+      "post_url": "https://x.com/akshay_pachaar/status/2129640314420052121",
+      "selection_reason": "The author follows a real ticket in a demo project through implementation, independent verification, and integration, with a public reference implementation.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-08T02:51:35+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2129640314420052121",
+        "metrics": {
+          "likes": 726,
+          "retweets": 97,
+          "views": 87613,
+          "bookmarks": 1619,
+          "replies": 83
+        }
+      },
+      "supporting_url": "https://github.com/patchy631/ai-software-factory"
+    },
+    {
+      "slug": "gpt-6-2-sol-three-coding-agent-harnesses",
+      "title_en": "GPT-6.2 Sol across three coding agent harnesses",
+      "title_zh": "用 GPT-6.2 Sol 对比三种编程智能体执行框架",
+      "title_origin": "editorial",
+      "author": "Paweł Huryn",
+      "handle": "PawelHuryn",
+      "status_id": "2129898380646027420",
+      "article_id": null,
+      "published": "2026-12-07",
+      "published_at": "2026-12-07T11:18:40+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.harness-hub.org/x"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Huryn compared Freehand, Codex CLI, and Mini Harness using GPT-6.2 Sol (high) on 105 reintroduced bugs across two repositories. He ran each harness three times and reported blind-graded fix counts, time, and per-run costs.",
+      "summary_zh": "Huryn 使用 GPT-6.2 Sol（high），在两个仓库中重新引入 105 个缺陷，对比 Freehand、Codex CLI 和 Mini Harness。每种框架运行三次，作者通过盲评统计修复数量，并报告用时和单次运行成本。",
+      "url": "https://x.com/PawelHuryn/status/2129898380646027420",
+      "post_url": "https://x.com/PawelHuryn/status/2129898380646027420",
+      "selection_reason": "A same-model comparison on the same bug set, with three runs per harness and explicit fix counts, timing, and costing methodology.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-08T02:51:35+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2129898380646027420",
+        "metrics": {
+          "likes": 675,
+          "retweets": 34,
+          "views": 77796,
+          "bookmarks": 461,
+          "replies": 77
+        }
+      },
+      "supporting_url": "https://bughunt.productcompass.pm/"
+    },
+    {
+      "slug": "copilot-fusion-per-turn-model-routing",
+      "title_en": "How Copilot Fusion routes work across models",
+      "title_zh": "Copilot Fusion 如何在模型之间分配工作",
+      "title_origin": "editorial",
+      "author": "GitHub Staff",
+      "handle": "github",
+      "status_id": "2129988989159633268",
+      "article_id": null,
+      "published": "2026-12-07",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-08/"
+      ],
+      "topic": "agent-harnesses",
+      "summary_en": "GitHub describes how Fusion chooses between single-model, cascade, and critique workflows on each turn. On follow-up turns, it favors keeping the root model and workflow to reuse the prompt cache.",
+      "summary_zh": "据 GitHub 介绍，Fusion 每轮会在单模型、级联和评审三种工作流之间选择，后续轮次优先沿用主模型和工作流，以复用提示词缓存。",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "post_url": "https://x.com/github/status/2129988989159633268",
+      "selection_reason": "The engineering write-up adds original documentation on routing, prompt cache reuse, and production fallback beyond the previously catalogued benchmark results.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-08T02:51:35+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2129988989159633268",
+        "metrics": {
+          "likes": 293,
+          "retweets": 35,
+          "views": 47674,
+          "bookmarks": 108,
+          "replies": 54
+        }
+      },
+      "source_title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "post_published_at": "2026-12-07T17:18:42+00:00"
     }
   ]
 }

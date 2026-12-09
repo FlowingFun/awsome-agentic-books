@@ -478,6 +478,112 @@
       },
       "source_title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
       "post_published_at": "2026-12-07T17:18:42+00:00"
+    },
+    {
+      "slug": "engineering-practices-for-predictable-coding-agents",
+      "title_en": "Engineering practices for more predictable coding agents",
+      "title_zh": "让编程智能体更可预测的工程实践",
+      "title_origin": "editorial",
+      "author": "lauren",
+      "handle": "poteto",
+      "status_id": "2130046873268334977",
+      "article_id": null,
+      "published": "2026-12-07",
+      "published_at": "2026-12-07T21:08:43+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/poteto"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Lauren draws on her AI Engineer talk to explain how code structure, static analysis, tests, and CI gates make agent changes easier to verify. She recommends evaluating any remaining rules and skills that rely on model judgment.",
+      "summary_zh": "Lauren 整理了她在 AI Engineer 演讲中分享的方法，用代码结构、静态分析、测试和 CI 门禁让智能体的改动更易核验。对于仍需模型判断的规则和技能，她建议通过评估验证其效果。",
+      "url": "https://x.com/poteto/status/2130046873268334977",
+      "post_url": "https://x.com/poteto/status/2130046873268334977",
+      "selection_reason": "A practitioner checklist covering codebase structure through production checks, with broader coverage than the existing instruction ablation prompt.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-09T02:35:51+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2130046873268334977",
+        "metrics": {
+          "likes": 13360,
+          "retweets": 1080,
+          "views": 2297363,
+          "bookmarks": 23289,
+          "replies": 443
+        }
+      },
+      "supporting_url": "https://www.youtube.com/watch?v=O_zcc6Xl12g"
+    },
+    {
+      "slug": "unhobbling-agent-harnesses",
+      "title_en": "Unhobbling agent harnesses",
+      "title_zh": "避免智能体执行框架拖累模型",
+      "title_origin": "source",
+      "author": "Lance Martin",
+      "handle": "ClaudeDevs",
+      "status_id": "2130377920824877172",
+      "article_id": null,
+      "published": "2026-12-08",
+      "post_published_at": "2026-12-08T19:04:11+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/ClaudeDevs"
+      ],
+      "topic": "agent-harnesses",
+      "summary_en": "Martin examines how fixed workflows, repeated checks, and misleading resource limits can constrain Claude. In a support-desk benchmark, a reviewer that checked every tool call raised cost per ticket by about 89% without improving accuracy.",
+      "summary_zh": "Martin 分析了固定流程、重复检查和失真的资源限制如何约束 Claude。在一项客服工单基准中，让评审模型检查每次工具调用使单张工单的成本上升约 89%，准确率未提升。",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "post_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "selection_reason": "First-party experiments quantify costs and outcome changes from specific harness choices and distinguish final verification from redundant checks.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-09T02:35:51+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2130377920824877172",
+        "metrics": {
+          "likes": 8085,
+          "retweets": 484,
+          "views": 1129987,
+          "bookmarks": 14710,
+          "replies": 226
+        }
+      }
+    },
+    {
+      "slug": "building-persistent-agents",
+      "title_en": "Building Persistent Agents",
+      "title_zh": "构建持久化智能体",
+      "title_origin": "source",
+      "author": "Sydney Runkle, Victor Moreira, Harrison Chase & Nathan Drezner",
+      "handle": "LangChain",
+      "status_id": "2130360468778999901",
+      "article_id": null,
+      "published": "2026-12-08",
+      "post_published_at": "2026-12-08T17:54:50+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/LangChain"
+      ],
+      "topic": "agent-design",
+      "summary_en": "A LangChain white paper explains how agents pursue goals across runs by saving progress and pending approvals. It describes how to handle permissions for each user on a shared agent and evaluate behavior using production traces.",
+      "summary_zh": "LangChain 白皮书介绍如何保存进度和待处理的审批，让智能体跨多次运行继续推进同一目标。文章也说明如何为共享智能体按用户管理权限，并用生产环境的运行轨迹评估行为。",
+      "url": "https://www.langchain.com/blog/building-persistent-agents",
+      "post_url": "https://x.com/LangChain/status/2130360468778999901",
+      "selection_reason": "Detailed architecture for durable runs, approval resumption, user-scoped permissions, and continuous evaluation.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-09T02:35:51+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2130360468778999901",
+        "metrics": {
+          "likes": 2144,
+          "retweets": 199,
+          "views": 307416,
+          "bookmarks": 5522,
+          "replies": 74
+        }
+      }
     }
   ]
 }

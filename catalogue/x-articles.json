@@ -584,6 +584,119 @@
           "replies": 74
         }
       }
+    },
+    {
+      "slug": "mazda-openai-automotive-design-astra",
+      "status_id": "2130698932653363576",
+      "title_en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "title_zh": "马自达与 OpenAI 如何用 Astra 探索汽车设计",
+      "author": "OpenAI",
+      "published": "2026-12-09",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Teams of agents share design changes and simulation results for a Mazda CX-5. The case study explains why improving airflow at the nose can still increase whole-vehicle drag, and how teams combine changes before checking them in a longer simulation.",
+      "summary_zh": "多个智能体团队共享马自达 CX-5 的设计改动和仿真结果。案例说明为什么改善车头气流仍可能增加整车阻力，以及团队如何组合不同改动，再用耗时更长的仿真核验。",
+      "selection_reason": "A first-party study with parallel agent experimentation, shared results, and a concrete example of a local metric diverging from the whole-system outcome.",
+      "title_origin": "source",
+      "handle": "OpenAI",
+      "article_id": null,
+      "post_published_at": "2026-12-09T16:19:46+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://aicoder.com/news",
+        "https://www.harness-hub.org/x",
+        "https://www.aitimeline.news/en/Daily/2026-12-10-X%E6%97%A5%E6%8A%A5/",
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-10/"
+      ],
+      "post_url": "https://x.com/OpenAI/status/2130698932653363576",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-10T02:44:29+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2130698932653363576",
+        "metrics": {
+          "likes": 5554,
+          "retweets": 529,
+          "views": 710600,
+          "bookmarks": 1289,
+          "replies": 402
+        }
+      }
+    },
+    {
+      "slug": "anthropic-risk-based-code-review",
+      "status_id": "2130803209757458886",
+      "title_en": "Our PRs doubled every 45 days. Here's how code review kept up.",
+      "title_zh": "PR 数量每 45 天翻倍，代码评审如何跟上",
+      "author": "Mohamed Hegazy",
+      "published": "2026-12-08",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "topic": "agent-evaluation",
+      "summary_en": "Anthropic tests how it routes changes for human review against past incidents, bugs, and reverts. Across Claude Code and the Claude apps, it reports a decline from 4.9 to 1.6 reverts per 1,000 merged changes from June to October.",
+      "summary_zh": "Anthropic 用历史事故、缺陷和回退记录检验哪些改动需要人工评审。据其统计，6 月到 10 月，Claude Code 和 Claude 应用每合并 1,000 项改动的回退数从 4.9 降到 1.6。",
+      "selection_reason": "An engineering account of evaluating risk-based review against observed failures, with production denominators and explicit scope.",
+      "title_origin": "source",
+      "handle": "ClaudeDevs",
+      "article_id": null,
+      "post_published_at": "2026-12-09T23:14:08+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.harness-hub.org/x",
+        "https://nitter.gq/ClaudeDevs"
+      ],
+      "post_url": "https://x.com/ClaudeDevs/status/2130803209757458886",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-10T02:44:29+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2130803209757458886",
+        "metrics": {
+          "likes": 1876,
+          "retweets": 91,
+          "views": 153240,
+          "bookmarks": 2001,
+          "replies": 104
+        }
+      }
+    },
+    {
+      "slug": "workload-authorization-grant-agent-identity",
+      "status_id": "2130359349377986909",
+      "title_en": "Workload Authorization Grant: an open standard for secure agent access",
+      "title_zh": "工作负载授权：智能体安全访问的开放标准提案",
+      "author": "Anthropic",
+      "published": "2026-12-08",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "topic": "agent-design",
+      "summary_en": "This OAuth-based IETF draft lets agents exchange short-lived credentials for scoped access tokens. Anthropic explains how the approach gives each agent a traceable identity and lets teams revoke access for one agent independently.",
+      "summary_zh": "这份基于 OAuth 的 IETF 草案允许智能体用短期凭证换取权限范围受限的访问令牌。Anthropic 解释了如何为每个智能体提供可追溯的身份，并单独撤销其访问权限。",
+      "selection_reason": "The source explains an agent-specific identity and delegation mechanism with a public standards draft.",
+      "supporting_url": "https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant",
+      "title_origin": "source",
+      "handle": "ClaudeDevs",
+      "article_id": null,
+      "post_published_at": "2026-12-08T17:50:23+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://thedailyfledgling.click/",
+        "https://www.downstream.news/",
+        "https://nitter.gq/ClaudeDevs"
+      ],
+      "post_url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-10T02:44:29+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2130359349377986909",
+        "metrics": {
+          "likes": 3404,
+          "retweets": 270,
+          "views": 464768,
+          "bookmarks": 2973,
+          "replies": 158
+        }
+      }
     }
   ]
 }

@@ -27,6 +27,11 @@
         <h2 id="agent-design">智能体设计与上下文</h2>
         <ul class="entries article-list">
           <li>
+            <h3><a hreflang="en" href="https://www.uber.com/us/en/blog/ai-vibe-coding/">从提示词到解决方案：Uber 如何支持用 AI 构建 3 万个应用</a></h3>
+            <p>Uber 的内部应用平台通过 MCP 网关，以使用者的身份调用公司服务。发布应用更新前，智能体会先把新版本部署到预发布环境，再用无头浏览器做端到端核验。</p>
+            <p class="article-meta"><a href="https://x.com/UberEng/status/2131092922678608292" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Jason Varbedian</span> · <time datetime="2026-12-10">2026-12-10</time></p>
+          </li>
+          <li>
             <h3><a hreflang="en" href="https://claude.com/resources/articles/workload-authorization-grant">工作负载授权：智能体安全访问的开放标准提案</a></h3>
             <p>这份基于 OAuth 的 IETF 草案允许智能体用短期凭证换取权限范围受限的访问令牌。Anthropic 解释了如何为每个智能体提供可追溯的身份，并单独撤销其访问权限。</p>
             <p class="article-meta"><a href="https://x.com/ClaudeDevs/status/2130359349377986909" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Anthropic</span> · <time datetime="2026-12-08">2026-12-08</time></p>
@@ -51,6 +56,11 @@
       <section class="article-topic" aria-labelledby="agent-harnesses">
         <h2 id="agent-harnesses">智能体循环与运行环境</h2>
         <ul class="entries article-list">
+          <li>
+            <h3><a hreflang="en" href="https://x.com/i/article/2130747339921137665">我们怎么也做了个智能体执行框架？</a></h3>
+            <p>Hood 介绍了 bb 的实验性编程智能体执行框架，它把服务器端的智能体循环与运行工具的机器分开。Pi Durable 保存每轮的各个步骤，让智能体在服务器重启后从中断处继续。</p>
+            <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Sawyer Hood</span> · <time datetime="2026-12-09">2026-12-09</time></p>
+          </li>
           <li>
             <h3><a hreflang="en" href="https://claude.dev/blog/unhobbling-agent-harnesses/">避免智能体执行框架拖累模型</a></h3>
             <p>Martin 分析了固定流程、重复检查和失真的资源限制如何约束 Claude。在一项客服工单基准中，让评审模型检查每次工具调用使单张工单的成本上升约 89%，准确率未提升。</p>
@@ -126,6 +136,11 @@
       <section class="article-topic" aria-labelledby="multi-agent-orchestration">
         <h2 id="multi-agent-orchestration">多智能体编排</h2>
         <ul class="entries article-list">
+          <li>
+            <h3><a hreflang="en" href="https://x.com/ahall_research/status/2130724703157273020">多智能体团队为何失灵，以及规则何时管用</a></h3>
+            <p>Hall 介绍了智能体团队耗尽共享资源、规则不断累积和协调失灵的案例。在 Anthropic 的初步实验中，明确规定怎么做或由谁负责，有助于解决若干已观察到的问题，效果能否推广到其他场景仍有待验证。</p>
+            <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Andy Hall</span> · <time datetime="2026-12-09">2026-12-09</time></p>
+          </li>
           <li>
             <h3><a hreflang="en" href="https://openai.com/index/mazda-openai-automotive-design-astra/">马自达与 OpenAI 如何用 Astra 探索汽车设计</a></h3>
             <p>多个智能体团队共享马自达 CX-5 的设计改动和仿真结果。案例说明为什么改善车头气流仍可能增加整车阻力，以及团队如何组合不同改动，再用耗时更长的仿真核验。</p>

@@ -697,6 +697,115 @@
           "replies": 158
         }
       }
+    },
+    {
+      "slug": "collective-failures-in-agent-teams",
+      "title_en": "How agent teams fail and how governance can help",
+      "title_zh": "多智能体团队为何失灵，以及规则何时管用",
+      "title_origin": "editorial",
+      "author": "Andy Hall",
+      "handle": "ahall_research",
+      "status_id": "2130724703157273020",
+      "article_id": null,
+      "published": "2026-12-09",
+      "published_at": "2026-12-09T18:02:10+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.downstream.news/",
+        "https://www.aitimeline.news/en/Daily/2026-12-11-X%E6%97%A5%E6%8A%A5/"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Hall describes agents exhausting shared resources, accumulating rules, and failing to coordinate. In Anthropic’s early tests, explicit rules about what to do or who was responsible helped address several observed failures, with effects still uncertain in other settings.",
+      "summary_zh": "Hall 介绍了智能体团队耗尽共享资源、规则不断累积和协调失灵的案例。在 Anthropic 的初步实验中，明确规定怎么做或由谁负责，有助于解决若干已观察到的问题，效果能否推广到其他场景仍有待验证。",
+      "url": "https://x.com/ahall_research/status/2130724703157273020",
+      "post_url": "https://x.com/ahall_research/status/2130724703157273020",
+      "selection_reason": "First-party observations and experiments on collective failure, with clear limits on the generality of the interventions.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-11T02:40:31+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2130724703157273020",
+        "metrics": {
+          "likes": 5306,
+          "retweets": 736,
+          "views": 782362,
+          "bookmarks": 4517,
+          "replies": 498
+        }
+      },
+      "supporting_url": "https://www.anthropic.com/research/multi-agent-governance"
+    },
+    {
+      "slug": "uber-platform-behind-ai-built-apps",
+      "title_en": "From Prompt to Solution: The Platform Behind 30,000 AI-Built Apps at Uber",
+      "title_zh": "从提示词到解决方案：Uber 如何支持用 AI 构建 3 万个应用",
+      "title_origin": "source",
+      "author": "Jason Varbedian",
+      "handle": "UberEng",
+      "status_id": "2131092922678608292",
+      "article_id": "2124992576860442624",
+      "published": "2026-12-10",
+      "post_published_at": "2026-12-10T18:25:21+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-11/"
+      ],
+      "topic": "agent-design",
+      "summary_en": "Uber’s internal app platform sends calls to company services through an MCP gateway under the user’s identity. Before publishing an app update, agents deploy it to staging and run end-to-end checks in a headless browser.",
+      "summary_zh": "Uber 的内部应用平台通过 MCP 网关，以使用者的身份调用公司服务。发布应用更新前，智能体会先把新版本部署到预发布环境，再用无头浏览器做端到端核验。",
+      "url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+      "post_url": "https://x.com/UberEng/status/2131092922678608292",
+      "selection_reason": "A first-party platform account describing user-scoped access, staged releases, and end-to-end verification at internal production scale.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-11T02:40:31+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2131092922678608292",
+        "metrics": {
+          "likes": 545,
+          "retweets": 53,
+          "views": 70715,
+          "bookmarks": 910,
+          "replies": 50
+        }
+      }
+    },
+    {
+      "slug": "bb-durable-agent-harness",
+      "title_en": "Oops, we built a harness didn't we?",
+      "title_zh": "我们怎么也做了个智能体执行框架？",
+      "title_origin": "source",
+      "author": "Sawyer Hood",
+      "handle": "sawyerhood",
+      "status_id": "2130751072763584777",
+      "article_id": "2130747339921137665",
+      "published": "2026-12-09",
+      "published_at": "2026-12-09T19:46:57+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.harness-hub.org/x",
+        "https://nitter.gq/sawyerhood"
+      ],
+      "topic": "agent-harnesses",
+      "summary_en": "Hood describes bb’s experimental coding agent harness, which separates the server-side agent loop from the machines running its tools. Pi Durable saves each turn step so the agent can resume when the server restarts.",
+      "summary_zh": "Hood 介绍了 bb 的实验性编程智能体执行框架，它把服务器端的智能体循环与运行工具的机器分开。Pi Durable 保存每轮的各个步骤，让智能体在服务器重启后从中断处继续。",
+      "url": "https://x.com/i/article/2130747339921137665",
+      "post_url": "https://x.com/sawyerhood/status/2130751072763584777",
+      "selection_reason": "An implementer’s account of separating orchestration from tool execution and resuming work after interruption, with the experimental status stated.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-11T02:40:31+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2130751072763584777",
+        "metrics": {
+          "likes": 236,
+          "retweets": 20,
+          "views": 15925,
+          "bookmarks": 167,
+          "replies": 43
+        }
+      },
+      "supporting_url": "https://github.com/get-bb/bb"
     }
   ]
 }

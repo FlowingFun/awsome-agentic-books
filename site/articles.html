@@ -57,6 +57,11 @@
         <h2 id="agent-harnesses">Agent loops &amp; harnesses</h2>
         <ul class="entries article-list">
           <li>
+            <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/#persistent-mode">GPT-6.3 Astra persistent mode in Codex and the Responses API</a></h3>
+            <p>OpenAI explains how persistent mode gives Codex and Responses API tasks more time to iterate. On an internal set of difficult math problems, it reports 78.5% with up to 24 hours per problem, compared with 67.3% at max reasoning effort.</p>
+            <p class="article-meta"><a href="https://x.com/OpenAI/status/2131466959531442389" aria-label="View post on X"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a>OpenAI · <time datetime="2026-12-11">2026-12-11</time> <a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/#persistent-mode">Official Chinese edition</a></p>
+          </li>
+          <li>
             <h3><a href="https://x.com/i/article/2130747339921137665">Oops, we built a harness didn't we?</a></h3>
             <p>Hood describes bb’s experimental coding agent harness, which separates the server-side agent loop from the machines running its tools. Pi Durable saves each turn step so the agent can resume when the server restarts.</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X">Sawyer Hood · <time datetime="2026-12-09">2026-12-09</time></p>
@@ -91,6 +96,11 @@
       <section class="article-topic" aria-labelledby="agent-evaluation">
         <h2 id="agent-evaluation">Evaluation</h2>
         <ul class="entries article-list">
+          <li>
+            <h3><a href="https://research.meta.ai/blog/psival">PSIVal: Measuring Personal Superintelligence Over Long Horizons</a></h3>
+            <p>PSIVal evaluates personal agents in scenarios spanning simulated weeks or months, grading outcomes as well as behavior. Meta reports that its strongest tested model passed 27.6% of runs across 37 scenarios.</p>
+            <p class="article-meta"><a href="https://x.com/AIatMeta/status/2131450635992412449" aria-label="View post on X"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a>Meta Superintelligence Labs · <time datetime="2026-12-11">2026-12-11</time></p>
+          </li>
           <li>
             <h3><a href="https://claude.dev/blog/our-prs-doubled-every-45-days/">Our PRs doubled every 45 days. Here's how code review kept up.</a></h3>
             <p>Anthropic tests how it routes changes for human review against past incidents, bugs, and reverts. Across Claude Code and the Claude apps, it reports a decline from 4.9 to 1.6 reverts per 1,000 merged changes from June to October.</p>
@@ -136,6 +146,11 @@
       <section class="article-topic" aria-labelledby="multi-agent-orchestration">
         <h2 id="multi-agent-orchestration">Multi-agent orchestration</h2>
         <ul class="entries article-list">
+          <li>
+            <h3><a href="https://x.com/yifanxu_ephai/status/2131705629085499741">How LayerFS shares filesystem history across agents</a></h3>
+            <p>Xu describes how LayerFS uses PostgreSQL to share a branch across machines and checks for conflicts when changes are committed after tool calls. The release notes say the 2.0.0 release gates were waived.</p>
+            <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X">Yifan Xu · <time datetime="2026-12-12">2026-12-12</time></p>
+          </li>
           <li>
             <h3><a href="https://x.com/ahall_research/status/2130724703157273020">How agent teams fail and how governance can help</a></h3>
             <p>Hall describes agents exhausting shared resources, accumulating rules, and failing to coordinate. In Anthropic’s early tests, explicit rules about what to do or who was responsible helped address several observed failures, with effects still uncertain in other settings.</p>

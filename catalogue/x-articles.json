@@ -806,6 +806,122 @@
         }
       },
       "supporting_url": "https://github.com/get-bb/bb"
+    },
+    {
+      "slug": "psival-long-horizon-personal-agent-evaluation",
+      "title_en": "PSIVal: Measuring Personal Superintelligence Over Long Horizons",
+      "title_zh": "PSIVal：用长周期场景评估个人智能体",
+      "title_origin": "source",
+      "author": "Meta Superintelligence Labs",
+      "handle": "AIatMeta",
+      "status_id": "2131450635992412449",
+      "article_id": null,
+      "published": "2026-12-11",
+      "post_published_at": "2026-12-11T18:06:46+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://thedailyfledgling.click/",
+        "https://aicoder.com/news",
+        "https://www.aitimeline.news/en/Daily/2026-12-13-X%E6%97%A5%E6%8A%A5/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "PSIVal evaluates personal agents in scenarios spanning simulated weeks or months, grading outcomes as well as behavior. Meta reports that its strongest tested model passed 27.6% of runs across 37 scenarios.",
+      "summary_zh": "PSIVal 在持续数周或数月的模拟场景中评估个人智能体，同时考察任务结果和执行过程。据 Meta 报告，在 37 个场景的测试中，表现最好的模型有 27.6% 的运行达到通过标准。",
+      "url": "https://research.meta.ai/blog/psival",
+      "post_url": "https://x.com/AIatMeta/status/2131450635992412449",
+      "selection_reason": "A first-party benchmark report describing event-driven simulation, behavior-sensitive scoring, and reliability across repeated long-horizon runs.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-13T02:23:27+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2131450635992412449",
+        "metrics": {
+          "likes": 514,
+          "retweets": 51,
+          "views": 45101,
+          "bookmarks": 142,
+          "replies": 81
+        }
+      }
+    },
+    {
+      "slug": "layerfs-shared-agent-filesystem-history",
+      "title_en": "How LayerFS shares filesystem history across agents",
+      "title_zh": "LayerFS 如何让多个智能体共享文件历史",
+      "title_origin": "editorial",
+      "author": "Yifan Xu",
+      "handle": "yifanxu_ephai",
+      "status_id": "2131705629085499741",
+      "article_id": null,
+      "published": "2026-12-12",
+      "published_at": "2026-12-12T11:00:01+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-13/"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Xu describes how LayerFS uses PostgreSQL to share a branch across machines and checks for conflicts when changes are committed after tool calls. The release notes say the 2.0.0 release gates were waived.",
+      "summary_zh": "Xu 介绍了 LayerFS 如何用 PostgreSQL 在不同机器之间共享分支，并在工具调用后的提交阶段检查冲突。发布说明记录了 2.0.0 跳过发布门禁的情况。",
+      "url": "https://x.com/yifanxu_ephai/status/2131705629085499741",
+      "post_url": "https://x.com/yifanxu_ephai/status/2131705629085499741",
+      "selection_reason": "An implementer explains versioned filesystem state and conflict handling for agents working across machines, with verification limits documented in the release notes.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-13T02:23:27+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2131705629085499741",
+        "metrics": {
+          "likes": 395,
+          "retweets": 79,
+          "views": 37960,
+          "bookmarks": 329,
+          "replies": 51
+        }
+      },
+      "supporting_url": "https://github.com/Ephemeral-AI-Lab/layerfs/releases/tag/v2.0.0"
+    },
+    {
+      "slug": "gpt-6-3-astra-persistent-mode",
+      "title_en": "GPT-6.3 Astra persistent mode in Codex and the Responses API",
+      "title_zh": "GPT-6.3 Astra 的持续模式",
+      "title_origin": "editorial",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "status_id": "2131466959531442389",
+      "article_id": null,
+      "published": "2026-12-11",
+      "post_published_at": "2026-12-11T19:11:38+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://thedailyfledgling.click/",
+        "https://aicoder.com/news",
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-12/",
+        "https://www.aitimeline.news/en/Daily/2026-12-13-X%E6%97%A5%E6%8A%A5/",
+        "https://nitter.gq/OpenAI"
+      ],
+      "topic": "agent-harnesses",
+      "summary_en": "OpenAI explains how persistent mode gives Codex and Responses API tasks more time to iterate. On an internal set of difficult math problems, it reports 78.5% with up to 24 hours per problem, compared with 67.3% at max reasoning effort.",
+      "summary_zh": "OpenAI 介绍了持续模式如何让 Codex 和 Responses API 中的任务有更多时间反复尝试。在一组内部高难度数学题上，持续模式每题最多用时 24 小时，得分为 78.5%，最高推理强度下的得分为 67.3%。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "post_url": "https://x.com/OpenAI/status/2131466959531442389",
+      "selection_reason": "The persistent-mode section explains a concrete execution option and distinguishes time budgets and observed outcomes in the provider’s internal comparison.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-13T02:23:27+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2131466959531442389",
+        "metrics": {
+          "likes": 87556,
+          "retweets": 8592,
+          "views": 17429070,
+          "bookmarks": 21633,
+          "replies": 3392
+        }
+      },
+      "source_title": "GPT-6.3 Astra",
+      "official_zh_url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/",
+      "section": "persistent-mode",
+      "supporting_url": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
     }
   ]
 }

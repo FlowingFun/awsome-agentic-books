@@ -922,6 +922,78 @@
       "official_zh_url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/",
       "section": "persistent-mode",
       "supporting_url": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+    },
+    {
+      "slug": "gpt-6-3-astra-on-agent-arena-index",
+      "title_en": "GPT-6.3 Astra on the Agent Arena Index",
+      "title_zh": "GPT-6.3 Astra 在 Agent Arena Index 的表现",
+      "title_origin": "editorial",
+      "author": "Arena.ai",
+      "handle": "arena",
+      "status_id": "2131844160198148415",
+      "article_id": null,
+      "published": "2026-12-12",
+      "published_at": "2026-12-12T20:10:30+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-13/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Arena.ai reports that GPT-6.3 Astra (Max) debuted at 1,385 points and ranked second in the Agent Arena Index, based on about 3,400 real-world agent sessions. Its reported median cost was $4.00 per task.",
+      "summary_zh": "Arena.ai 基于约 3,400 次真实用户的智能体会话，报告 GPT-6.3 Astra（Max）首次登上 Agent Arena Index 时得 1,385 分、排名第二，单项任务成本的中位数为 4.00 美元。",
+      "url": "https://x.com/arena/status/2131844160198148415",
+      "post_url": "https://x.com/arena/status/2131844160198148415",
+      "selection_reason": "First-party leaderboard results with a stated sample size, model effort setting, and median task cost.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-14T02:39:40+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2131844160198148415",
+        "metrics": {
+          "likes": 718,
+          "retweets": 60,
+          "views": 224263,
+          "bookmarks": 81,
+          "replies": 58
+        }
+      },
+      "supporting_url": "https://arena.ai/leaderboard/agent"
+    },
+    {
+      "slug": "runtime-gpt-6-3-astra-embodied-first-exam",
+      "title_en": "GPT-6.3 Astra on seven difficult Embodied First Exam tasks",
+      "title_zh": "GPT-6.3 Astra 在七项高难度机器人任务中的表现",
+      "title_origin": "editorial",
+      "author": "Runtime",
+      "handle": "runtimesi",
+      "status_id": "2131592184004755529",
+      "article_id": null,
+      "published": "2026-12-12",
+      "published_at": "2026-12-12T03:29:14+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-13/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Runtime reports that GPT-6.3 Astra solved four of seven selected difficult Embodied First Exam tasks. In its comparison with GPT-6.2, the team describes how Astra used a tool to move rows of cubes and reduced the control steps needed to plug in a USB connector.",
+      "summary_zh": "Runtime 从 Embodied First Exam 中选了七项高难度任务，报告 GPT-6.3 Astra 完成了其中四项。与 GPT-6.2 的对照中，团队记录了新版模型利用工具成排移动方块，以及插入 USB 接头所需的控制步数减少。",
+      "url": "https://x.com/runtimesi/status/2131592184004755529",
+      "post_url": "https://x.com/runtimesi/status/2131592184004755529",
+      "selection_reason": "An original small-sample robotics agent evaluation that describes task outcomes and concrete differences in behavior and control steps.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-14T02:39:40+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2131592184004755529",
+        "metrics": {
+          "likes": 363,
+          "retweets": 45,
+          "views": 33696,
+          "bookmarks": 130,
+          "replies": 19
+        }
+      },
+      "supporting_url": "https://www.embodied-first-exam.ai/"
     }
   ]
 }

@@ -994,6 +994,112 @@
         }
       },
       "supporting_url": "https://www.embodied-first-exam.ai/"
+    },
+    {
+      "slug": "interactive-prototypes-before-agent-implementation",
+      "title_en": "Prototyping complex projects before building with agents",
+      "title_zh": "用智能体开发复杂项目，先做可交互原型",
+      "title_origin": "editorial",
+      "author": "Thariq Shihipar",
+      "handle": "trq212",
+      "status_id": "2132202069406994826",
+      "article_id": null,
+      "published": "2026-12-13",
+      "published_at": "2026-12-13T19:52:42+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://thedailyfledgling.click/"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Shihipar has the model ask questions to refine the specification, then iterates on interactive HTML prototypes for the main user flows. He gives the specification and prototypes to the agent and builds the project in pieces.",
+      "summary_zh": "Shihipar 先让模型通过提问完善规格，再为主要用户流程制作并迭代可交互的 HTML 原型。随后，他把规格和原型一并交给智能体，分块实现项目。",
+      "url": "https://x.com/trq212/status/2132202069406994826",
+      "post_url": "https://x.com/trq212/status/2132202069406994826",
+      "selection_reason": "A first-person design and implementation workflow that uses interactive prototypes as shared context for incremental agent work.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-15T02:16:17+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2132202069406994826",
+        "metrics": {
+          "likes": 19405,
+          "retweets": 1174,
+          "views": 1497040,
+          "bookmarks": 21241,
+          "replies": 820
+        }
+      }
+    },
+    {
+      "slug": "preserving-human-understanding-in-ai-assisted-research",
+      "title_en": "Preserving human understanding in the age of superintelligence",
+      "title_zh": "在超级智能时代保持人类的理解能力",
+      "title_origin": "source",
+      "author": "Kai Chen & OpenAI",
+      "handle": "OpenAI",
+      "status_id": "2132612939320553826",
+      "article_id": null,
+      "published": "2026-12-14",
+      "post_published_at": "2026-12-14T23:05:21+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://aicoder.com/news",
+        "https://nitter.gq/OpenAI"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Chen and OpenAI propose keeping each agent’s work and the overall research process inspectable, tracing results back to evidence, and assigning responsibility for consequential decisions to people. They identify measuring gaps in human understanding as an open problem.",
+      "summary_zh": "Kai Chen 与 OpenAI 提出，让每个智能体的工作和整体研究过程都可审查，让结论可追溯到证据，并由人对重要决定负责。文章将如何衡量人类理解上的缺口列为尚待解决的问题。",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "post_url": "https://x.com/OpenAI/status/2132612939320553826",
+      "selection_reason": "First-party discussion of practical research oversight, including inspectable multi-agent work, traceable evidence, and human accountability.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-15T02:16:17+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2132612939320553826",
+        "metrics": {
+          "likes": 2698,
+          "retweets": 263,
+          "views": 340532,
+          "bookmarks": 1046,
+          "replies": 222
+        }
+      }
+    },
+    {
+      "slug": "perplexity-collaboration-beats-routing",
+      "title_en": "Collaboration beats routing",
+      "title_zh": "多模型协作何时优于路由",
+      "title_origin": "source",
+      "author": "Perplexity Frontier Research",
+      "handle": "perplexity_ai",
+      "status_id": "2132549608811421988",
+      "article_id": null,
+      "published": "2026-12-14",
+      "post_published_at": "2026-12-14T18:53:42+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.aitimeline.news/en/Daily/2026-12-15-X%E6%97%A5%E6%8A%A5/"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Perplexity lets Gemini 4 Neon delegate subtasks to DeepSeek-V4.1-Flash. Across 158 tasks on three equally weighted benchmarks, this pair scored 11.7 to 12.2 percentage points higher than two hosted routers using the same models, at 47% to 48% of their cost.",
+      "summary_zh": "Perplexity 让 Gemini 4 Neon 把子任务交给 DeepSeek-V4.1-Flash。三项基准共 158 个任务，按基准等权汇总后，该组合比使用相同模型的两款托管路由器高 11.7 至 12.2 个百分点，成本为各自的 47% 至 48%。",
+      "url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+      "post_url": "https://x.com/perplexity_ai/status/2132549608811421988",
+      "selection_reason": "A first-party experiment compares subtask delegation with two hosted routers restricted to the same models and reports both quality and cost.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-15T02:16:17+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2132549608811421988",
+        "metrics": {
+          "likes": 316,
+          "retweets": 31,
+          "views": 70959,
+          "bookmarks": 274,
+          "replies": 39
+        }
+      }
     }
   ]
 }

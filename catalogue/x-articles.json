@@ -1100,6 +1100,114 @@
           "replies": 39
         }
       }
+    },
+    {
+      "slug": "addy-osmani-building-apps-with-claude-code",
+      "title_en": "How I use Claude Code to build apps",
+      "title_zh": "我如何用 Claude Code 构建应用",
+      "title_origin": "source",
+      "author": "Addy Osmani",
+      "handle": "addyosmani",
+      "status_id": "2132737146096353512",
+      "article_id": "2132665966761062400",
+      "published": "2026-12-15",
+      "published_at": "2026-12-15T07:18:54+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/addyosmani"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Osmani uses a snowboarding game to show how seeded randomness, a controllable clock, and headless playtests let an agent reproduce and check behavior. He also describes modeling the game’s state transitions in TLA+ to check when a finished run gets saved.",
+      "summary_zh": "Osmani 以一款单板滑雪游戏为例，说明如何用可设种子的随机数、可逐步推进的时钟和无渲染试玩，让智能体复现并核验游戏行为。他还介绍了如何用 TLA+ 对状态转换建模，检查一次滑行结束后，结果何时会被保存。",
+      "url": "https://x.com/i/article/2132665966761062400",
+      "post_url": "https://x.com/addyosmani/status/2132737146096353512",
+      "selection_reason": "A first-party implementation account with concrete tools for reproducible behavior checks and state-machine verification.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-16T02:40:20+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2132737146096353512",
+        "metrics": {
+          "likes": 3819,
+          "retweets": 377,
+          "views": 383210,
+          "bookmarks": 7979,
+          "replies": 165
+        }
+      }
+    },
+    {
+      "slug": "atlas-finance-aa-pass-rate-and-rubric-score",
+      "title_en": "ATLAS-Finance-AA: when a high rubric score still fails",
+      "title_zh": "ATLAS-Finance-AA：金融建模得分与通过率",
+      "title_origin": "editorial",
+      "author": "Artificial Analysis",
+      "handle": "ArtificialAnlys",
+      "status_id": "2132551570894344620",
+      "article_id": null,
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T19:01:30+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://thedailyfledgling.click/",
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-15/",
+        "https://noid.one/day/2026-12-15/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Artificial Analysis tests agents on 100 financial modeling tasks in a simulated firm. GPT-6.3 Astra (max) averaged 73.6% on the weighted rubric and passed 29.3% of attempts, with a pass requiring every critical check to succeed and no penalty.",
+      "summary_zh": "Artificial Analysis 在模拟公司环境中用 100 项金融建模任务测试智能体。GPT-6.3 Astra（max）的加权评分平均为 73.6%，尝试通过率为 29.3%。通过要求满足所有关键检查且未触发扣分项。",
+      "url": "https://x.com/ArtificialAnlys/status/2132551570894344620",
+      "post_url": "https://x.com/ArtificialAnlys/status/2132551570894344620",
+      "selection_reason": "An original evaluation gives the task count and a concrete example of the gap between partial rubric credit and strict completion.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-16T02:40:20+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2132551570894344620",
+        "metrics": {
+          "likes": 321,
+          "retweets": 16,
+          "views": 63027,
+          "bookmarks": 62,
+          "replies": 34
+        }
+      },
+      "supporting_url": "https://artificialanalysis.ai/evaluations/atlas-finance-aa"
+    },
+    {
+      "slug": "multi-agent-systems-and-concurrency-control",
+      "title_en": "Why Your Multi-Agent System Loses to a Single Agent?",
+      "title_zh": "为什么多智能体系统会输给单个智能体？",
+      "title_origin": "source",
+      "author": "Erwin",
+      "handle": "ErwinWu000",
+      "status_id": "2132495996567572641",
+      "article_id": "2130875818863984640",
+      "published": "2026-12-14",
+      "published_at": "2026-12-14T15:20:40+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/ErwinWu000"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Erwin explains how inference latency can leave agents working from stale shared state. He proposes versioned state updates and different interruption policies for work that can be retried cheaply and for work that is costly to redo.",
+      "summary_zh": "Erwin 分析了推理延迟如何让智能体基于过时的共享状态继续工作。他提出给状态更新加版本，并根据返工成本采用不同的中断策略。",
+      "url": "https://x.com/i/article/2130875818863984640",
+      "post_url": "https://x.com/ErwinWu000/status/2132495996567572641",
+      "selection_reason": "A detailed practitioner analysis of concurrency and state invalidation, extending earlier coding-orchestration articles into general shared-state workflows.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-16T02:40:20+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2132495996567572641",
+        "metrics": {
+          "likes": 155,
+          "retweets": 21,
+          "views": 15052,
+          "bookmarks": 276,
+          "replies": 32
+        }
+      }
     }
   ]
 }

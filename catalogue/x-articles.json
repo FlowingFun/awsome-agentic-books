@@ -1033,7 +1033,7 @@
     {
       "slug": "preserving-human-understanding-in-ai-assisted-research",
       "title_en": "Preserving human understanding in the age of superintelligence",
-      "title_zh": "在超级智能时代保持人类的理解能力",
+      "title_zh": "在超级智能时代保有人类的理解能力",
       "title_origin": "source",
       "author": "Kai Chen & OpenAI",
       "handle": "OpenAI",
@@ -1050,6 +1050,7 @@
       "summary_en": "Chen and OpenAI propose keeping each agent’s work and the overall research process inspectable, tracing results back to evidence, and assigning responsibility for consequential decisions to people. They identify measuring gaps in human understanding as an open problem.",
       "summary_zh": "Kai Chen 与 OpenAI 提出，让每个智能体的工作和整体研究过程都可审查，让结论可追溯到证据，并由人对重要决定负责。文章将如何衡量人类理解上的缺口列为尚待解决的问题。",
       "url": "https://openai.com/index/preserving-human-understanding/",
+      "official_zh_url": "https://openai.com/zh-Hans-CN/index/preserving-human-understanding/",
       "post_url": "https://x.com/OpenAI/status/2132612939320553826",
       "selection_reason": "First-party discussion of practical research oversight, including inspectable multi-agent work, traceable evidence, and human accountability.",
       "rights_status": "redistribution-not-confirmed",

@@ -1209,6 +1209,116 @@
           "replies": 32
         }
       }
+    },
+    {
+      "slug": "claude-code-evals-hill-climbing",
+      "title_en": "Using Claude Code to build evals and hill-climb",
+      "title_zh": "用 Claude Code 构建评估并逐步优化",
+      "title_origin": "editorial",
+      "author": "Addy Osmani",
+      "handle": "addyosmani",
+      "status_id": "2132929517748642068",
+      "article_id": null,
+      "published": "2026-12-15",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.downstream.news/",
+        "https://nitter.gq/addyosmani",
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-16/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Osmani suggests replaying pull requests that introduced known bugs and checking for false alarms on similar changes. Hold back some examples to see whether a new review rule helps beyond the cases used to write it.",
+      "summary_zh": "Osmani 建议用曾引入已知缺陷的拉取请求测试代码评审，再用相似的改动检查误报。预留一部分样例不参与调优，可以检验新规则对未见过的案例是否也有效。",
+      "url": "https://x.com/addyosmani/status/2132929517748642068",
+      "post_url": "https://x.com/addyosmani/status/2132929517748642068",
+      "selection_reason": "Connects historical bugs, false alarms and held-out examples in a repeatable review experiment.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-17T02:48:48+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2132929517748642068",
+        "metrics": {
+          "likes": 1427,
+          "retweets": 109,
+          "views": 96996,
+          "bookmarks": 1973,
+          "replies": 124
+        }
+      },
+      "published_at": "2026-12-15T20:03:19+00:00"
+    },
+    {
+      "slug": "uber-swe-benchmark",
+      "title_en": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+      "title_zh": "Uber SWE Benchmark：用已合并的拉取请求评估编程智能体",
+      "title_origin": "source",
+      "author": "Uday Kiran Medisetty, Johannes Gehrke, Qiushen Wang, Peng Liu, Zheng Tang, Daniel Yao",
+      "handle": "UberEng",
+      "status_id": "2133247173173408237",
+      "article_id": "2124992042837442560",
+      "published": "2026-12-16",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/UberEng",
+        "https://ai-on-x.takushio2525.com/en/topics/2026-12-17/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Uber replayed 1,075 tasks from three repositories to compare 19 models. On its Go benchmark, the internal cost per task varied more than fivefold among models whose top scores were statistically indistinguishable.",
+      "summary_zh": "Uber 从三个代码仓库中提取并重放了 1,075 项任务，比较了 19 个模型。在 Go 基准测试中，排名居前的多个模型得分没有显著差异，但按 Uber 内部核算，单项任务成本最高值是最低值的五倍多。",
+      "url": "https://www.uber.com/us/en/blog/uber-swe-benchmark/",
+      "post_url": "https://x.com/UberEng/status/2133247173173408237",
+      "selection_reason": "Measures task cost alongside patch quality using real merged changes and hidden tests.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-17T02:48:40+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2133247173173408237",
+        "metrics": {
+          "likes": 399,
+          "retweets": 28,
+          "views": 81759,
+          "bookmarks": 456,
+          "replies": 70
+        }
+      },
+      "post_published_at": "2026-12-16T17:05:34+00:00",
+      "post_author": "Uber Engineering",
+      "source_note": "The Uber blog uses December 15 dashboard data, while the X Article cites November 7. The summaries use findings common to both versions."
+    },
+    {
+      "slug": "divergent-prototypes-with-agents",
+      "title_en": "Exploring design alternatives with disposable prototypes",
+      "title_zh": "用一次性原型探索不同设计方案",
+      "title_origin": "editorial",
+      "author": "lauren",
+      "handle": "poteto",
+      "status_id": "2132991639727849748",
+      "article_id": null,
+      "published": "2026-12-16",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/poteto"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Lauren borrows a technique from speedpainting. Ask agents to rule out ten familiar designs, then put five deliberately different prototypes behind one switcher so you can compare them and refine the ideas worth keeping.",
+      "summary_zh": "lauren 从快速绘画中借来一个思路。先让智能体列出并排除十种常见设计，再做出五个尽量彼此不同的粗略原型。用同一个切换器逐一比较，挑出值得打磨的创意。",
+      "url": "https://x.com/poteto/status/2132991639727849748",
+      "post_url": "https://x.com/poteto/status/2132991639727849748",
+      "selection_reason": "Provides a concrete prompt for generating and comparing deliberately divergent prototypes.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-17T02:48:44+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2132991639727849748",
+        "metrics": {
+          "likes": 2960,
+          "retweets": 129,
+          "views": 339226,
+          "bookmarks": 2124,
+          "replies": 169
+        }
+      },
+      "published_at": "2026-12-16T00:10:10+00:00"
     }
   ]
 }

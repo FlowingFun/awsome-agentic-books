@@ -1319,6 +1319,115 @@
         }
       },
       "published_at": "2026-12-16T00:10:10+00:00"
+    },
+    {
+      "slug": "rethinking-claude-code-best-practices",
+      "title_en": "Rethinking Claude Code best practices",
+      "title_zh": "重新思考 Claude Code 的最佳实践",
+      "title_origin": "source",
+      "author": "Lydia Hallie",
+      "handle": "ClaudeDevs",
+      "status_id": "2133677663692947473",
+      "article_id": null,
+      "published": "2026-12-16",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/ClaudeDevs"
+      ],
+      "topic": "agent-harnesses",
+      "summary_en": "Hallie shows how to run repository checks when Claude tries to stop. A Stop hook that exits with code 2 sends the failure details back to Claude for another attempt. Exit code 1 signals a hook error and lets the session finish.",
+      "summary_zh": "Hallie 介绍了如何在 Claude 准备结束任务时运行仓库检查。Stop 钩子返回退出码 2 时，Claude 会读取标准错误输出中的失败信息并重试。返回 1 时，Claude Code 会视为钩子自身出错，允许会话结束。",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "post_url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "selection_reason": "Explains a consequential distinction between check failures and hook errors in long-running coding sessions.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-18T02:21:52+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2133677663692947473",
+        "metrics": {
+          "likes": 7434,
+          "retweets": 413,
+          "views": 698113,
+          "bookmarks": 12895,
+          "replies": 218
+        }
+      },
+      "post_published_at": "2026-12-17T21:36:11+00:00",
+      "post_author": "ClaudeDevs"
+    },
+    {
+      "slug": "claude-code-team-artifacts",
+      "title_en": "How the Claude Code team uses Artifacts",
+      "title_zh": "Claude Code 团队如何使用 Artifacts",
+      "title_origin": "source",
+      "author": "Kevin Martin",
+      "handle": "ClaudeDevs",
+      "status_id": "2133640119160598638",
+      "article_id": null,
+      "published": "2026-12-16",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/ClaudeDevs"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Martin distinguishes one-off review briefs from tools that need an owner. For a recurring review queue, scheduled tasks refresh the same page with before-and-after views of pending changes, including short videos of user flows.",
+      "summary_zh": "Martin 区分了一次性评审简报和需要专人维护的长期工具。以个人评审队列为例，定时任务会在同一页面更新待审改动，展示修改前后的差异，还附上用户操作流程的短视频。",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "post_url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+      "selection_reason": "Shows how a team decides what to maintain and how it keeps a review queue useful across sessions.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-18T02:21:53+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2133640119160598638",
+        "metrics": {
+          "likes": 2594,
+          "retweets": 139,
+          "views": 376590,
+          "bookmarks": 4189,
+          "replies": 74
+        }
+      },
+      "post_published_at": "2026-12-17T19:07:00+00:00",
+      "post_author": "ClaudeDevs"
+    },
+    {
+      "slug": "context-compaction-rolling-summaries",
+      "title_en": "What I know about context compaction",
+      "title_zh": "ok,这是我关于上下文压缩所知道的一切",
+      "title_origin": "source",
+      "author": "chengyongru",
+      "handle": "chengyongru",
+      "status_id": "2133118826011357482",
+      "article_id": "2133114708140191744",
+      "published": "2026-12-16",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://nitter.gq/ErwinWu000",
+        "https://nitter.gq/chengyongru"
+      ],
+      "topic": "agent-design",
+      "summary_en": "Chengyongru describes appending a summary request to a conversation to reuse a cached prefix when available. When switching to a model with a smaller context window, the author suggests summarizing older turns in stages and keeping the original history searchable.",
+      "summary_zh": "作者介绍了如何在对话末尾追加摘要请求，以便在缓存命中时复用已有前缀。切换到上下文窗口更小的模型时，可以分批压缩较早的对话，保留可检索的完整历史，以便找回摘要遗漏的细节。",
+      "url": "https://x.com/i/article/2133114708140191744",
+      "post_url": "https://x.com/chengyongru/status/2133118826011357482",
+      "selection_reason": "Connects prefix caching, message boundaries and recovery of omitted details during model changes.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-18T02:22:08+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2133118826011357482",
+        "metrics": {
+          "likes": 2062,
+          "retweets": 259,
+          "views": 233765,
+          "bookmarks": 3754,
+          "replies": 88
+        }
+      },
+      "published_at": "2026-12-16T08:35:34+00:00",
+      "source_language": "zh-CN"
     }
   ]
 }

@@ -1428,6 +1428,116 @@
       },
       "published_at": "2026-12-16T08:35:34+00:00",
       "source_language": "zh-CN"
+    },
+    {
+      "slug": "auditing-ai-benchmarks-with-traces",
+      "title_en": "Lies, Damned Lies, and AI Benchmarks",
+      "title_zh": "谎言、弥天大谎与 AI 基准测试",
+      "title_origin": "source",
+      "author": "Hamel Husain, Antaripa Saha",
+      "handle": "HamelHusain",
+      "status_id": "2133598108437316080",
+      "article_id": "2133441926883864576",
+      "published": "2026-12-17",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.downstream.news/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Husain and Saha trace unexpected scores back to the task instructions, agent actions and grading code. In one DeepSWE example, the agent passed all 52 hidden tests but scored zero because the grader overwrote a test file that other tests depended on.",
+      "summary_zh": "Husain 和 Saha 对照任务说明、智能体执行轨迹和评分代码，追查异常分数的来源。在一个 DeepSWE 案例中，智能体通过了全部 52 项隐藏测试，却因评分程序覆盖了其他测试依赖的一个测试文件而得了零分。",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "post_url": "https://x.com/HamelHusain/status/2133598108437316080",
+      "selection_reason": "Shows how to distinguish an agent failure from a flawed task or grader using public traces.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-19T02:12:48+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2133598108437316080",
+        "metrics": {
+          "likes": 479,
+          "retweets": 71,
+          "views": 53947,
+          "bookmarks": 548,
+          "replies": 128
+        }
+      },
+      "post_published_at": "2026-12-17T16:20:04+00:00",
+      "post_author": "Hamel Husain"
+    },
+    {
+      "slug": "tinkerbench-agent-fine-tuning",
+      "title_en": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+      "title_zh": "TinkerBench：评估智能体完成模型微调任务的能力",
+      "title_origin": "source",
+      "author": "Thinking Machines Lab",
+      "handle": "thinkymachines",
+      "status_id": "2134054258844795086",
+      "article_id": null,
+      "published": "2026-12-18",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.aitimeline.news/en/Daily/2026-12-19-X%E6%97%A5%E6%8A%A5/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Across 20 tasks, TinkerBench asks agents to select a base model, prepare data and run training. The score measures how far the resulting model improves on the starting models’ trade-off between performance and cost.",
+      "summary_zh": "TinkerBench 设置了 20 项任务，让智能体选择基础模型、准备数据并执行训练。评分既看微调后模型的表现，也看使用成本，衡量两者的组合比起始模型改善了多少。",
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "post_url": "https://x.com/thinkymachines/status/2134054258844795086",
+      "selection_reason": "Evaluates an end-to-end training workflow by the performance and cost of the resulting model.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-19T02:12:41+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2134054258844795086",
+        "metrics": {
+          "likes": 624,
+          "retweets": 55,
+          "views": 95373,
+          "bookmarks": 379,
+          "replies": 24
+        }
+      },
+      "post_published_at": "2026-12-18T22:32:38+00:00",
+      "post_author": "Thinking Machines"
+    },
+    {
+      "slug": "perplexity-cli-critic-cost",
+      "title_en": "What a second model costs in Perplexity CLI",
+      "title_zh": "Perplexity CLI 用第二个模型做评审，成本有多高？",
+      "title_origin": "editorial",
+      "author": "Artificial Analysis",
+      "handle": "ArtificialAnlys",
+      "status_id": "2133622264377847972",
+      "article_id": null,
+      "published": "2026-12-17",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://thedailyfledgling.click/",
+        "https://www.downstream.news/",
+        "https://noid.one/day/2026-12-18/",
+        "https://www.aitimeline.news/en/Daily/2026-12-18-X%E6%97%A5%E6%8A%A5/"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Artificial Analysis reports that Perplexity CLI paired Gemini 4 Carbon with Claude Opus 5.5 as a critic. The critic accounted for $2.79 of the $10.92 per task. The pair matched GitHub Copilot Fusion’s score of 60 at about 2.6 times the cost.",
+      "summary_zh": "据 Artificial Analysis 测评，Perplexity CLI 让 Claude Opus 5.5 评审 Gemini 4 Carbon 的工作。每项任务的 10.92 美元成本中，评审占 2.79 美元。该组合与 GitHub Copilot Fusion 同得 60 分，单项任务成本约为后者的 2.6 倍。",
+      "url": "https://x.com/ArtificialAnlys/status/2133622264377847972",
+      "post_url": "https://x.com/ArtificialAnlys/status/2133622264377847972",
+      "selection_reason": "Separates critic spend from total task cost and compares two systems at the same index score.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-19T02:12:46+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2133622264377847972",
+        "metrics": {
+          "likes": 411,
+          "retweets": 24,
+          "views": 92620,
+          "bookmarks": 111,
+          "replies": 50
+        }
+      },
+      "published_at": "2026-12-17T17:56:03+00:00"
     }
   ]
 }

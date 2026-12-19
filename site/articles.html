@@ -107,6 +107,16 @@
         <h2 id="agent-evaluation">Evaluation</h2>
         <ul class="entries article-list">
           <li>
+            <h3><a href="https://thinkingmachines.ai/news/tinkerbench/">TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks</a></h3>
+            <p>Across 20 tasks, TinkerBench asks agents to select a base model, prepare data and run training. The score measures how far the resulting model improves on the starting models’ trade-off between performance and cost.</p>
+            <p class="article-meta"><a href="https://x.com/thinkymachines/status/2134054258844795086" aria-label="View post on X"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a>Thinking Machines Lab · <time datetime="2026-12-18">2026-12-18</time></p>
+          </li>
+          <li>
+            <h3><a href="https://hamel.dev/blog/posts/benchmarks/">Lies, Damned Lies, and AI Benchmarks</a></h3>
+            <p>Husain and Saha trace unexpected scores back to the task instructions, agent actions and grading code. In one DeepSWE example, the agent passed all 52 hidden tests but scored zero because the grader overwrote a test file that other tests depended on.</p>
+            <p class="article-meta"><a href="https://x.com/HamelHusain/status/2133598108437316080" aria-label="View post on X"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a>Hamel Husain, Antaripa Saha · <time datetime="2026-12-17">2026-12-17</time></p>
+          </li>
+          <li>
             <h3><a href="https://www.uber.com/us/en/blog/uber-swe-benchmark/">Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests</a></h3>
             <p>Uber replayed 1,075 tasks from three repositories to compare 19 models. On its Go benchmark, the internal cost per task varied more than fivefold among models whose top scores were statistically indistinguishable.</p>
             <p class="article-meta"><a href="https://x.com/UberEng/status/2133247173173408237" aria-label="View post on X"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a>Uday Kiran Medisetty, Johannes Gehrke, Qiushen Wang, Peng Liu, Zheng Tang, Daniel Yao · <time datetime="2026-12-16">2026-12-16</time></p>
@@ -181,6 +191,11 @@
       <section class="article-topic" aria-labelledby="multi-agent-orchestration">
         <h2 id="multi-agent-orchestration">Multi-agent orchestration</h2>
         <ul class="entries article-list">
+          <li>
+            <h3><a href="https://x.com/ArtificialAnlys/status/2133622264377847972">What a second model costs in Perplexity CLI</a></h3>
+            <p>Artificial Analysis reports that Perplexity CLI paired Gemini 4 Carbon with Claude Opus 5.5 as a critic. The critic accounted for $2.79 of the $10.92 per task. The pair matched GitHub Copilot Fusion’s score of 60 at about 2.6 times the cost.</p>
+            <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X">Artificial Analysis · <time datetime="2026-12-17">2026-12-17</time></p>
+          </li>
           <li>
             <h3><a href="https://x.com/i/article/2130875818863984640">Why Your Multi-Agent System Loses to a Single Agent?</a></h3>
             <p>Erwin explains how inference latency can leave agents working from stale shared state. He proposes versioned state updates and different interruption policies for work that can be retried cheaply and for work that is costly to redo.</p>

@@ -1538,6 +1538,38 @@
         }
       },
       "published_at": "2026-12-17T17:56:03+00:00"
+    },
+    {
+      "slug": "elad-gil-ai-acceleration-2027",
+      "title_en": "AI 10X acceleration in 2027",
+      "title_zh": "2027 年，AI 将十倍加速",
+      "title_origin": "source",
+      "author": "Elad Gil",
+      "handle": "eladgil",
+      "status_id": "2133665154470683001",
+      "article_id": "2133660391771426816",
+      "published": "2026-12-17",
+      "discovery": "user-provided",
+      "topic": "working-with-agents",
+      "summary_en": "Gil predicts that tech companies will increasingly assemble teams of agents on demand. He asks how smaller teams can keep information flowing and whether evaluations could replace product roadmaps.",
+      "summary_zh": "Gil 预测，科技公司将越来越多地按需组建智能体团队。他提出了两个问题：团队规模缩小后，如何保持信息畅通？能否用评估结果取代产品路线图来指引工作？",
+      "url": "https://x.com/i/article/2133660391771426816",
+      "post_url": "https://x.com/eladgil/status/2133665154470683001",
+      "selection_reason": "A perspective on how on-demand teams of agents could change organizational design and planning.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "original-summary-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-19T08:11:17+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2133665154470683001",
+        "metrics": {
+          "likes": 29439,
+          "retweets": 4486,
+          "views": 15604781,
+          "bookmarks": 68839,
+          "replies": 1165
+        }
+      },
+      "published_at": "2026-12-17T20:46:29+00:00"
     }
   ]
 }

@@ -1,16 +1,9 @@
-.appearance {
-  display: inline-flex;
+button.appearance {
   flex: none;
-  align-items: center;
-  color: inherit;
-  border-radius: 22px;
-  padding: 0;
-}
-.appearance button, .appearance label {
   display: grid;
   place-items: center;
   position: relative;
-  width: 36px;
+  width: 40px;
   height: 40px;
   padding: 0;
   margin: 0;
@@ -20,19 +13,8 @@
   border: 0;
   border-radius: 20px;
 }
-.appearance label { width: 24px; }
-.appearance label svg { width: 14px; }
-.appearance select {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  cursor: pointer;
-  font-size: 16px;
-}
-.appearance :is(button,label):hover { background: color-mix(in srgb, currentColor 9%, transparent); }
-.appearance :is(button:focus-visible,label:focus-within) { outline: 2px solid currentColor; }
+button.appearance:hover { background: color-mix(in srgb, currentColor 9%, transparent); }
+button.appearance:focus-visible { outline: 2px solid currentColor; }
 @media (max-width: 480px) {
   .library-header .nav-tools { gap: 0; }
   .nav-tools .language-switch > * { min-width: 0; }
@@ -46,4 +28,4 @@
   .nav-tools .github-link { width: 32px; }
   .volume .masthead > div:first-child { width: 100%; }
 }
-@media print { .appearance { display: none; } }
+@media print { button.appearance { display: none; } }

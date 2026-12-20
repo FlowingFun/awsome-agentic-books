@@ -1,20 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="sunset" x1=".16" y1="0" x2=".78" y2="1">
-      <stop stop-color="#ffb565"/>
-      <stop offset=".52" stop-color="#ff824b"/>
-      <stop offset="1" stop-color="#f35e55"/>
+    <linearGradient id="sky" x1=".16" y1="0" x2=".78" y2="1">
+      <stop stop-color="#8edbf9"/>
+      <stop offset=".52" stop-color="#67a7fb"/>
+      <stop offset="1" stop-color="#777bea"/>
     </linearGradient>
     <linearGradient id="fold">
-      <stop stop-color="#ffdda7"/>
-      <stop offset=".54" stop-color="#fff1ca"/>
-      <stop offset="1" stop-color="#fffbef"/>
+      <stop stop-color="#c9e2ff"/>
+      <stop offset=".54" stop-color="#e8f5ff"/>
+      <stop offset="1" stop-color="#fcfdff"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="url(#sunset)"/>
-  <path fill="#ce4938" d="M8 22q14-2 24 5 10-7 24-5v28q-13-2-24 4-11-6-24-4z"/>
-  <path fill="#ffcc80" d="M8 19q14-1 24 6 10-7 24-6v28q-13-1-24 5-11-6-24-5z"/>
-  <path fill="#fffbef" d="M13 12q11 0 18 8v30q-6-7-18-9z"/>
-  <path fill="url(#fold)" d="M51 12q-11 0-18 8v30q6-7 18-9z"/>
-  <path fill="#c9462e" d="M31 20h2v30l-1 2-1-2z"/>
+  <rect width="64" height="64" rx="14" fill="url(#sky)"/>
+  <path stroke="#fcfdff" stroke-width="3.5" d="M32 13v10"/>
+  <circle cx="32" cy="11" r="4" fill="#fcfdff"/>
+  <path fill="#4558bc" d="M7 23Q20 21 32 27Q44 21 57 23V50Q44 49 32 55Q20 49 7 50Z"/>
+  <path fill="#fcfdff" d="M10 19Q10 16 13 16Q23 16 31 21V49Q23 44 13 44Q10 44 10 41Z"/>
+  <path fill="url(#fold)" d="M54 19Q54 16 51 16Q41 16 33 21V49Q41 44 51 44Q54 44 54 41Z"/>
+  <path stroke="#243570" stroke-linecap="round" stroke-width="5.4" d="M22 29v5m20-5v5"/>
 </svg>

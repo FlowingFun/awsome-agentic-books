@@ -222,8 +222,8 @@ def add_site_metadata(output):
             '<meta name="color-scheme" content="light dark">',
             '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">',
             '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">',
-            f'<link rel="icon" type="image/svg+xml" href="{prefix}book-icon.svg?v=sand">',
-            f'<link rel="apple-touch-icon" sizes="180x180" href="{prefix}apple-touch-icon.png?v=sand">',
+            f'<link rel="icon" type="image/svg+xml" href="{prefix}book-icon.svg?v=sunset">',
+            f'<link rel="apple-touch-icon" sizes="180x180" href="{prefix}apple-touch-icon.png?v=sunset">',
         ]
         if 'data-md-component="palette"' in body:
             links.append(f'<script defer src="{prefix}mage-theme.js"></script>')

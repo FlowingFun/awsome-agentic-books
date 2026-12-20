@@ -7,57 +7,75 @@
   <title>全部技术文章 · 智能体工程书库</title>
   <link rel="alternate" hreflang="en" href="articles.html">
   <link rel="icon" type="image/svg+xml" href="book-icon.svg">
-  <link rel="stylesheet" href="library.css?v=paper">
+  <link rel="stylesheet" href="library.css?v=directory-1">
+  <script defer src="directory.js"></script>
 </head>
-<body>
+<body class="home">
   <div class="library">
-    <header class="library-header">
-      <h1>全部技术文章</h1>
+    <header class="library-header library-masthead">
+      <div class="masthead-intro">
+        <a class="brand" href="zh.html">智能体工程书库</a>
+      </div>
       <nav aria-label="站点导航">
-        <a href="zh.html#articles">返回书库首页</a>
-        <div class="language-switch" role="group" aria-label="站点语言">
-          <a lang="en" hreflang="en" href="articles.html">English</a>
-          <span class="language-divider" aria-hidden="true">/</span>
-          <span aria-current="page">中文</span>
+        <a href="zh.html#books">书籍</a>
+        <a href="#directory" aria-current="page">文章</a>
+        <div class="nav-tools">
+          <div class="language-switch" role="group" aria-label="站点语言">
+            <a lang="en" hreflang="en" href="articles.html">English</a>
+            <span class="language-divider" aria-hidden="true">/</span>
+            <span aria-current="page">中文</span>
+          </div>
+          <a class="github-link" href="https://github.com/FlowingFun/awsome-agentic-books" aria-label="在 GitHub 查看仓库" title="在 GitHub 查看仓库">
+            <img src="github-mark.svg" width="98" height="96" alt="">
+          </a>
         </div>
       </nav>
     </header>
-    <main class="article-directory">
+    <main id="directory" class="article-directory">
+      <div class="directory-toolbar">
+        <h1>全部技术文章</h1>
+        <div class="topic-controls" hidden>
+          <span role="status"></span>
+          <select aria-label="按主题筛选">
+            <option value="">全部主题</option>
+          </select>
+        </div>
+      </div>
       <section class="article-topic" aria-labelledby="agent-design">
         <h2 id="agent-design">智能体设计与上下文</h2>
         <ul class="entries article-list">
           <li>
-            <h3><a hreflang="en" href="https://openai.com/index/how-we-built-intelligent-ui/">我们如何在 ChatGPT 中构建 Intelligent UI</a></h3>
+            <h3><a hreflang="en" href="https://openai.com/index/how-we-built-intelligent-ui/"><img class="article-art" src="art/interface.svg" width="640" height="360" loading="lazy" alt="">我们如何在 ChatGPT 中构建 Intelligent UI</a></h3>
             <p>OpenAI 介绍了如何把 Markdown、JSX 和 JavaScript 编译成能在各端运行的程序。以滑块为例，用户在回答生成途中调整数值后，客户端会保留这一选择，同时继续渲染后续内容。</p>
             <p class="article-meta"><img class="publisher-logo publisher-logo--openai" src="openai-logo.svg" width="30" height="30" alt="">Andrew Chen, Ethan Kay · OpenAI · <time datetime="2026-12-18">2026-12-18</time></p>
           </li>
           <li>
-            <h3><a hreflang="zh-CN" href="https://x.com/i/article/2133114708140191744">ok,这是我关于上下文压缩所知道的一切</a></h3>
+            <h3><a hreflang="zh-CN" href="https://x.com/i/article/2133114708140191744"><img class="article-art" src="art/compact.svg" width="640" height="360" loading="lazy" alt="">ok,这是我关于上下文压缩所知道的一切</a></h3>
             <p>作者介绍了如何在对话末尾追加摘要请求，以便在缓存命中时复用已有前缀。切换到上下文窗口更小的模型时，可以分批压缩较早的对话，保留可检索的完整历史，以便找回摘要遗漏的细节。</p>
             <p class="article-meta"><a href="https://x.com/chengyongru/status/2133118826011357482" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">chengyongru</span> · <time datetime="2026-12-16">2026-12-16</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.uber.com/us/en/blog/ai-vibe-coding/">从提示词到解决方案：Uber 如何支持用 AI 构建 3 万个应用</a></h3>
+            <h3><a hreflang="en" href="https://www.uber.com/us/en/blog/ai-vibe-coding/"><img class="article-art" src="art/apps.svg" width="640" height="360" loading="lazy" alt="">从提示词到解决方案：Uber 如何支持用 AI 构建 3 万个应用</a></h3>
             <p>Uber 的内部应用平台通过 MCP 网关，以使用者的身份调用公司服务。发布应用更新前，智能体会先把新版本部署到预发布环境，再用无头浏览器做端到端核验。</p>
             <p class="article-meta"><a href="https://x.com/UberEng/status/2131092922678608292" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Jason Varbedian</span> · <time datetime="2026-12-10">2026-12-10</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://claude.com/resources/articles/workload-authorization-grant">工作负载授权：智能体安全访问的开放标准提案</a></h3>
+            <h3><a hreflang="en" href="https://claude.com/resources/articles/workload-authorization-grant"><img class="article-art" src="art/access.svg" width="640" height="360" loading="lazy" alt="">工作负载授权：智能体安全访问的开放标准提案</a></h3>
             <p>这份基于 OAuth 的 IETF 草案允许智能体用短期凭证换取权限范围受限的访问令牌。Anthropic 解释了如何为每个智能体提供可追溯的身份，并单独撤销其访问权限。</p>
             <p class="article-meta"><a href="https://x.com/ClaudeDevs/status/2130359349377986909" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Anthropic</span> · <time datetime="2026-12-08">2026-12-08</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.langchain.com/blog/building-persistent-agents">构建持久化智能体</a></h3>
+            <h3><a hreflang="en" href="https://www.langchain.com/blog/building-persistent-agents"><img class="article-art" src="art/persistent.svg" width="640" height="360" loading="lazy" alt="">构建持久化智能体</a></h3>
             <p>LangChain 白皮书介绍如何保存进度和待处理的审批，让智能体跨多次运行继续推进同一目标。文章也说明如何为共享智能体按用户管理权限，并用生产环境的运行轨迹评估行为。</p>
             <p class="article-meta"><a href="https://x.com/LangChain/status/2130360468778999901" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Sydney Runkle, Victor Moreira, Harrison Chase &amp; Nathan Drezner</span> · <time datetime="2026-12-08">2026-12-08</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.anthropic.com/research/building-effective-agents">构建有效的 AI 智能体</a></h3>
+            <h3><a hreflang="en" href="https://www.anthropic.com/research/building-effective-agents"><img class="article-art" src="art/workflow.svg" width="640" height="360" loading="lazy" alt="">构建有效的 AI 智能体</a></h3>
             <p>步骤能事先写清，就先用固定工作流；下一步必须看执行结果再决定时，才让模型接管。</p>
             <p class="article-meta"><img class="publisher-logo" src="anthropic-logo.svg" width="18" height="13" alt=""><span lang="en">Anthropic Engineering</span></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">如何为 AI 智能体设计上下文</a></h3>
+            <h3><a hreflang="en" href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents"><img class="article-art" src="art/context.svg" width="640" height="360" loading="lazy" alt="">如何为 AI 智能体设计上下文</a></h3>
             <p>任务开始时只给必要信息，其余按需查询。下一个会话还用得上的进度，另外保存。</p>
             <p class="article-meta"><img class="publisher-logo" src="anthropic-logo.svg" width="18" height="13" alt=""><span lang="en">Anthropic Engineering</span></p>
           </li>
@@ -67,42 +85,42 @@
         <h2 id="agent-harnesses">智能体循环与运行环境</h2>
         <ul class="entries article-list">
           <li>
-            <h3><a hreflang="en" href="https://claude.dev/blog/rethinking-claude-code-best-practices/">重新思考 Claude Code 的最佳实践</a></h3>
+            <h3><a hreflang="en" href="https://claude.dev/blog/rethinking-claude-code-best-practices/"><img class="article-art" src="art/terminal.svg" width="640" height="360" loading="lazy" alt="">重新思考 Claude Code 的最佳实践</a></h3>
             <p>Hallie 介绍了如何在 Claude 准备结束任务时运行仓库检查。Stop 钩子返回退出码 2 时，Claude 会读取标准错误输出中的失败信息并重试。返回 1 时，Claude Code 会视为钩子自身出错，允许会话结束。</p>
             <p class="article-meta"><a href="https://x.com/ClaudeDevs/status/2133677663692947473" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Lydia Hallie</span> · <time datetime="2026-12-16">2026-12-16</time></p>
           </li>
           <li>
-            <h3><a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/#persistent-mode">GPT-6.3 Astra 的持续模式</a></h3>
+            <h3><a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/#persistent-mode"><img class="article-art" src="art/assistant.svg" width="640" height="360" loading="lazy" alt="">GPT-6.3 Astra 的持续模式</a></h3>
             <p>OpenAI 介绍了持续模式如何让 Codex 和 Responses API 中的任务有更多时间反复尝试。在一组内部高难度数学题上，持续模式每题最多用时 24 小时，得分为 78.5%，最高推理强度下的得分为 67.3%。</p>
             <p class="article-meta"><a href="https://x.com/OpenAI/status/2131466959531442389" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">OpenAI</span> · <time datetime="2026-12-11">2026-12-11</time> <a hreflang="en" href="https://openai.com/index/introducing-gpt-6-3-astra/#persistent-mode">英文原文</a></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2130747339921137665">我们怎么也做了个智能体执行框架？</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2130747339921137665"><img class="article-art" src="art/toolbox.svg" width="640" height="360" loading="lazy" alt="">我们怎么也做了个智能体执行框架？</a></h3>
             <p>Hood 介绍了 bb 的实验性编程智能体执行框架，它把服务器端的智能体循环与运行工具的机器分开。Pi Durable 保存每轮的各个步骤，让智能体在服务器重启后从中断处继续。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Sawyer Hood</span> · <time datetime="2026-12-09">2026-12-09</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://claude.dev/blog/unhobbling-agent-harnesses/">避免智能体执行框架拖累模型</a></h3>
+            <h3><a hreflang="en" href="https://claude.dev/blog/unhobbling-agent-harnesses/"><img class="article-art" src="art/release.svg" width="640" height="360" loading="lazy" alt="">避免智能体执行框架拖累模型</a></h3>
             <p>Martin 分析了固定流程、重复检查和失真的资源限制如何约束 Claude。在一项客服工单基准中，让评审模型检查每次工具调用使单张工单的成本上升约 89%，准确率未提升。</p>
             <p class="article-meta"><a href="https://x.com/ClaudeDevs/status/2130377920824877172" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Lance Martin</span> · <time datetime="2026-12-08">2026-12-08</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">Copilot Fusion 如何在模型之间分配工作</a></h3>
+            <h3><a hreflang="en" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"><img class="article-art" src="art/routing.svg" width="640" height="360" loading="lazy" alt="">Copilot Fusion 如何在模型之间分配工作</a></h3>
             <p>据 GitHub 介绍，Fusion 每轮会在单模型、级联和评审三种工作流之间选择，后续轮次优先沿用主模型和工作流，以复用提示词缓存。</p>
             <p class="article-meta"><a href="https://x.com/github/status/2129988989159633268" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">GitHub Staff</span> · <time datetime="2026-12-07">2026-12-07</time></p>
           </li>
           <li>
-            <h3><a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/unrolling-the-codex-agent-loop/">拆解 Codex 的智能体循环</a></h3>
+            <h3><a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/unrolling-the-codex-agent-loop/"><img class="article-art" src="art/loop.svg" width="640" height="360" loading="lazy" alt="">拆解 Codex 的智能体循环</a></h3>
             <p>跟着 Codex CLI 的一轮交互走一遍：准备上下文、调用模型、执行工具，再把结果交给模型。</p>
             <p class="article-meta"><img class="publisher-logo publisher-logo--openai" src="openai-logo.svg" width="30" height="30" alt="">OpenAI <a hreflang="en" href="https://openai.com/index/unrolling-the-codex-agent-loop/">英文原文</a></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.anthropic.com/research/effective-harnesses-for-long-running-agents">让智能体在多个会话中接着干活</a></h3>
+            <h3><a hreflang="en" href="https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"><img class="article-art" src="art/clock.svg" width="640" height="360" loading="lazy" alt="">让智能体在多个会话中接着干活</a></h3>
             <p>把工作拆成能验收的小步，留下进度和提交；接手时先确认项目还能运行。</p>
             <p class="article-meta"><img class="publisher-logo" src="anthropic-logo.svg" width="18" height="13" alt=""><span lang="en">Anthropic Engineering</span></p>
           </li>
           <li>
-            <h3><a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/harness-engineering/">Harness Engineering：为 Codex 搭建工程环境</a></h3>
+            <h3><a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/harness-engineering/"><img class="article-art" src="art/gears.svg" width="640" height="360" loading="lazy" alt="">Harness Engineering：为 Codex 搭建工程环境</a></h3>
             <p>适合和 MAGE 对照读：怎样让智能体读懂仓库、运行应用、看日志并验证改动。</p>
             <p class="article-meta"><img class="publisher-logo publisher-logo--openai" src="openai-logo.svg" width="30" height="30" alt="">OpenAI <a hreflang="en" href="https://openai.com/index/harness-engineering/">英文原文</a></p>
           </li>
@@ -112,82 +130,82 @@
         <h2 id="agent-evaluation">智能体评估</h2>
         <ul class="entries article-list">
           <li>
-            <h3><a hreflang="en" href="https://thinkingmachines.ai/news/tinkerbench/">TinkerBench：评估智能体完成模型微调任务的能力</a></h3>
+            <h3><a hreflang="en" href="https://thinkingmachines.ai/news/tinkerbench/"><img class="article-art" src="art/tuning.svg" width="640" height="360" loading="lazy" alt="">TinkerBench：评估智能体完成模型微调任务的能力</a></h3>
             <p>TinkerBench 设置了 20 项任务，让智能体选择基础模型、准备数据并执行训练。评分既看微调后模型的表现，也看使用成本，衡量两者的组合比起始模型改善了多少。</p>
             <p class="article-meta"><a href="https://x.com/thinkymachines/status/2134054258844795086" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Thinking Machines Lab</span> · <time datetime="2026-12-18">2026-12-18</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://hamel.dev/blog/posts/benchmarks/">谎言、弥天大谎与 AI 基准测试</a></h3>
+            <h3><a hreflang="en" href="https://hamel.dev/blog/posts/benchmarks/"><img class="article-art" src="art/distortion.svg" width="640" height="360" loading="lazy" alt="">谎言、弥天大谎与 AI 基准测试</a></h3>
             <p>Husain 和 Saha 对照任务说明、智能体执行轨迹和评分代码，追查异常分数的来源。在一个 DeepSWE 案例中，智能体通过了全部 52 项隐藏测试，却因评分程序覆盖了其他测试依赖的一个测试文件而得了零分。</p>
             <p class="article-meta"><a href="https://x.com/HamelHusain/status/2133598108437316080" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Hamel Husain, Antaripa Saha</span> · <time datetime="2026-12-17">2026-12-17</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.uber.com/us/en/blog/uber-swe-benchmark/">Uber SWE Benchmark：用已合并的拉取请求评估编程智能体</a></h3>
+            <h3><a hreflang="en" href="https://www.uber.com/us/en/blog/uber-swe-benchmark/"><img class="article-art" src="art/merge.svg" width="640" height="360" loading="lazy" alt="">Uber SWE Benchmark：用已合并的拉取请求评估编程智能体</a></h3>
             <p>Uber 从三个代码仓库中提取并重放了 1,075 项任务，比较了 19 个模型。在 Go 基准测试中，排名居前的多个模型得分没有显著差异，但按 Uber 内部核算，单项任务成本最高值是最低值的五倍多。</p>
             <p class="article-meta"><a href="https://x.com/UberEng/status/2133247173173408237" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Uday Kiran Medisetty, Johannes Gehrke, Qiushen Wang, Peng Liu, Zheng Tang, Daniel Yao</span> · <time datetime="2026-12-16">2026-12-16</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/addyosmani/status/2132929517748642068">用 Claude Code 构建评估并逐步优化</a></h3>
+            <h3><a hreflang="en" href="https://x.com/addyosmani/status/2132929517748642068"><img class="article-art" src="art/climb.svg" width="640" height="360" loading="lazy" alt="">用 Claude Code 构建评估并逐步优化</a></h3>
             <p>Osmani 建议用曾引入已知缺陷的拉取请求测试代码评审，再用相似的改动检查误报。预留一部分样例不参与调优，可以检验新规则对未见过的案例是否也有效。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Addy Osmani</span> · <time datetime="2026-12-15">2026-12-15</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/ArtificialAnlys/status/2132551570894344620">ATLAS-Finance-AA：金融建模得分与通过率</a></h3>
+            <h3><a hreflang="en" href="https://x.com/ArtificialAnlys/status/2132551570894344620"><img class="article-art" src="art/finance.svg" width="640" height="360" loading="lazy" alt="">ATLAS-Finance-AA：金融建模得分与通过率</a></h3>
             <p>Artificial Analysis 在模拟公司环境中用 100 项金融建模任务测试智能体。GPT-6.3 Astra（max）的加权评分平均为 73.6%，尝试通过率为 29.3%。通过要求满足所有关键检查且未触发扣分项。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Artificial Analysis</span> · <time datetime="2026-12-14">2026-12-14</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/runtimesi/status/2131592184004755529">GPT-6.3 Astra 在七项高难度机器人任务中的表现</a></h3>
+            <h3><a hreflang="en" href="https://x.com/runtimesi/status/2131592184004755529"><img class="article-art" src="art/robotics.svg" width="640" height="360" loading="lazy" alt="">GPT-6.3 Astra 在七项高难度机器人任务中的表现</a></h3>
             <p>Runtime 从 Embodied First Exam 中选了七项高难度任务，报告 GPT-6.3 Astra 完成了其中四项。与 GPT-6.2 的对照中，团队记录了新版模型利用工具成排移动方块，以及插入 USB 接头所需的控制步数减少。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Runtime</span> · <time datetime="2026-12-12">2026-12-12</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/arena/status/2131844160198148415">GPT-6.3 Astra 在 Agent Arena Index 的表现</a></h3>
+            <h3><a hreflang="en" href="https://x.com/arena/status/2131844160198148415"><img class="article-art" src="art/arena.svg" width="640" height="360" loading="lazy" alt="">GPT-6.3 Astra 在 Agent Arena Index 的表现</a></h3>
             <p>Arena.ai 基于约 3,400 次真实用户的智能体会话，报告 GPT-6.3 Astra（Max）首次登上 Agent Arena Index 时得 1,385 分、排名第二，单项任务成本的中位数为 4.00 美元。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Arena.ai</span> · <time datetime="2026-12-12">2026-12-12</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://research.meta.ai/blog/psival">PSIVal：用长周期场景评估个人智能体</a></h3>
+            <h3><a hreflang="en" href="https://research.meta.ai/blog/psival"><img class="article-art" src="art/calendar.svg" width="640" height="360" loading="lazy" alt="">PSIVal：用长周期场景评估个人智能体</a></h3>
             <p>PSIVal 在持续数周或数月的模拟场景中评估个人智能体，同时考察任务结果和执行过程。据 Meta 报告，在 37 个场景的测试中，表现最好的模型有 27.6% 的运行达到通过标准。</p>
             <p class="article-meta"><a href="https://x.com/AIatMeta/status/2131450635992412449" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Meta Superintelligence Labs</span> · <time datetime="2026-12-11">2026-12-11</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://claude.dev/blog/our-prs-doubled-every-45-days/">PR 数量每 45 天翻倍，代码评审如何跟上</a></h3>
+            <h3><a hreflang="en" href="https://claude.dev/blog/our-prs-doubled-every-45-days/"><img class="article-art" src="art/review.svg" width="640" height="360" loading="lazy" alt="">PR 数量每 45 天翻倍，代码评审如何跟上</a></h3>
             <p>Anthropic 用历史事故、缺陷和回退记录检验哪些改动需要人工评审。据其统计，6 月到 10 月，Claude Code 和 Claude 应用每合并 1,000 项改动的回退数从 4.9 降到 1.6。</p>
             <p class="article-meta"><a href="https://x.com/ClaudeDevs/status/2130803209757458886" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Mohamed Hegazy</span> · <time datetime="2026-12-08">2026-12-08</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/PawelHuryn/status/2129898380646027420">用 GPT-6.2 Sol 对比三种编程智能体执行框架</a></h3>
+            <h3><a hreflang="en" href="https://x.com/PawelHuryn/status/2129898380646027420"><img class="article-art" src="art/compare.svg" width="640" height="360" loading="lazy" alt="">用 GPT-6.2 Sol 对比三种编程智能体执行框架</a></h3>
             <p>Huryn 使用 GPT-6.2 Sol（high），在两个仓库中重新引入 105 个缺陷，对比 Freehand、Codex CLI 和 Mini Harness。每种框架运行三次，作者通过盲评统计修复数量，并报告用时和单次运行成本。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Paweł Huryn</span> · <time datetime="2026-12-07">2026-12-07</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2129600843364339713">智能的两条前沿</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2129600843364339713"><img class="article-art" src="art/horizons.svg" width="640" height="360" loading="lazy" alt="">智能的两条前沿</a></h3>
             <p>纳德拉提出用业务结果评估 AI 系统，收集实际运行的轨迹，并按任务难度选择模型。他以联合利华为例，说明如何用自建的索赔处理基准比较模型、降低成本。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Satya Nadella</span> · <time datetime="2026-12-06">2026-12-06</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/ArtificialAnlys/status/2128897423720202341">Copilot Fusion 在编程智能体基准中的得分与成本</a></h3>
+            <h3><a hreflang="en" href="https://x.com/ArtificialAnlys/status/2128897423720202341"><img class="article-art" src="art/benchmark.svg" width="640" height="360" loading="lazy" alt="">Copilot Fusion 在编程智能体基准中的得分与成本</a></h3>
             <p>Artificial Analysis 在三项基准中比较编程智能体的得分、API 成本和 token 用量。Copilot Fusion（max）在本次评估中得 60 分，平均每项任务花费 4.13 美元。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Artificial Analysis</span> · <time datetime="2026-12-04">2026-12-04</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/poteto/status/2128595523787431957">用消融评估审视智能体指令</a></h3>
+            <h3><a hreflang="en" href="https://x.com/poteto/status/2128595523787431957"><img class="article-art" src="art/instructions.svg" width="640" height="360" loading="lazy" alt="">用消融评估审视智能体指令</a></h3>
             <p>将可机械执行的规则落实为代码与检查，再用盲评和对照实验判断哪些指令值得占用上下文。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">lauren</span> · <time datetime="2026-12-03">2026-12-03</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/">Uber 如何评估每月百万次智能体技能调用</a></h3>
+            <h3><a hreflang="en" href="https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills/"><img class="article-art" src="art/skills.svg" width="640" height="360" loading="lazy" alt="">Uber 如何评估每月百万次智能体技能调用</a></h3>
             <p>以真实使用数据和工作流回放评估技能，通过有无技能的消融对比衡量收益，再把智能体报告的问题纳入改进闭环。</p>
             <p class="article-meta"><a href="https://x.com/UberEng/status/2125008806249930999" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Uber Engineering</span> · <time datetime="2026-11-23">2026-11-23</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents">怎样评估 AI 智能体</a></h3>
+            <h3><a hreflang="en" href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents"><img class="article-art" src="art/microscope.svg" width="640" height="360" loading="lazy" alt="">怎样评估 AI 智能体</a></h3>
             <p>「已修复」不算通过，测试通过才算。已解决的任务留作回归测试，难题另用来衡量进步。</p>
             <p class="article-meta"><img class="publisher-logo" src="anthropic-logo.svg" width="18" height="13" alt=""><span lang="en">Anthropic Engineering</span></p>
           </li>
           <li>
-            <h3><a hreflang="zh-CN" href="reading/macro-evals/index.html">智能体系统的整体评估</a></h3>
+            <h3><a hreflang="zh-CN" href="reading/macro-evals/index.html"><img class="article-art" src="art/overview.svg" width="640" height="360" loading="lazy" alt="">智能体系统的整体评估</a></h3>
             <p>对比多次运行的记录，找出哪些工具容易选错，哪些任务总是交接得太晚。</p>
             <p class="article-meta"><img class="publisher-logo publisher-logo--openai" src="openai-logo.svg" width="30" height="30" alt=""><span lang="en">OpenAI Cookbook</span> <a hreflang="en" href="https://developers.openai.com/cookbook/examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems">英文原文</a></p>
           </li>
@@ -197,57 +215,57 @@
         <h2 id="multi-agent-orchestration">多智能体编排</h2>
         <ul class="entries article-list">
           <li>
-            <h3><a hreflang="en" href="https://x.com/ArtificialAnlys/status/2133622264377847972">Perplexity CLI 用第二个模型做评审，成本有多高？</a></h3>
+            <h3><a hreflang="en" href="https://x.com/ArtificialAnlys/status/2133622264377847972"><img class="article-art" src="art/cost.svg" width="640" height="360" loading="lazy" alt="">Perplexity CLI 用第二个模型做评审，成本有多高？</a></h3>
             <p>据 Artificial Analysis 测评，Perplexity CLI 让 Claude Opus 5.5 评审 Gemini 4 Carbon 的工作。每项任务的 10.92 美元成本中，评审占 2.79 美元。该组合与 GitHub Copilot Fusion 同得 60 分，单项任务成本约为后者的 2.6 倍。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Artificial Analysis</span> · <time datetime="2026-12-17">2026-12-17</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2130875818863984640">为什么多智能体系统会输给单个智能体？</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2130875818863984640"><img class="article-art" src="art/overload.svg" width="640" height="360" loading="lazy" alt="">为什么多智能体系统会输给单个智能体？</a></h3>
             <p>Erwin 分析了推理延迟如何让智能体基于过时的共享状态继续工作。他提出给状态更新加版本，并根据返工成本采用不同的中断策略。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Erwin</span> · <time datetime="2026-12-14">2026-12-14</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://www.perplexity.ai/hub/blog/collaboration-beats-routing">多模型协作何时优于路由</a></h3>
+            <h3><a hreflang="en" href="https://www.perplexity.ai/hub/blog/collaboration-beats-routing"><img class="article-art" src="art/collaboration.svg" width="640" height="360" loading="lazy" alt="">多模型协作何时优于路由</a></h3>
             <p>Perplexity 让 Gemini 4 Neon 把子任务交给 DeepSeek-V4.1-Flash。三项基准共 158 个任务，按基准等权汇总后，该组合比使用相同模型的两款托管路由器高 11.7 至 12.2 个百分点，成本为各自的 47% 至 48%。</p>
             <p class="article-meta"><a href="https://x.com/perplexity_ai/status/2132549608811421988" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Perplexity Frontier Research</span> · <time datetime="2026-12-14">2026-12-14</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/yifanxu_ephai/status/2131705629085499741">LayerFS 如何让多个智能体共享文件历史</a></h3>
+            <h3><a hreflang="en" href="https://x.com/yifanxu_ephai/status/2131705629085499741"><img class="article-art" src="art/history.svg" width="640" height="360" loading="lazy" alt="">LayerFS 如何让多个智能体共享文件历史</a></h3>
             <p>Xu 介绍了 LayerFS 如何用 PostgreSQL 在不同机器之间共享分支，并在工具调用后的提交阶段检查冲突。发布说明记录了 2.0.0 跳过发布门禁的情况。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Yifan Xu</span> · <time datetime="2026-12-12">2026-12-12</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/ahall_research/status/2130724703157273020">多智能体团队为何失灵，以及规则何时管用</a></h3>
+            <h3><a hreflang="en" href="https://x.com/ahall_research/status/2130724703157273020"><img class="article-art" src="art/rules.svg" width="640" height="360" loading="lazy" alt="">多智能体团队为何失灵，以及规则何时管用</a></h3>
             <p>Hall 介绍了智能体团队耗尽共享资源、规则不断累积和协调失灵的案例。在 Anthropic 的初步实验中，明确规定怎么做或由谁负责，有助于解决若干已观察到的问题，效果能否推广到其他场景仍有待验证。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Andy Hall</span> · <time datetime="2026-12-09">2026-12-09</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://openai.com/index/mazda-openai-automotive-design-astra/">马自达与 OpenAI 如何用 Astra 探索汽车设计</a></h3>
+            <h3><a hreflang="en" href="https://openai.com/index/mazda-openai-automotive-design-astra/"><img class="article-art" src="art/car.svg" width="640" height="360" loading="lazy" alt="">马自达与 OpenAI 如何用 Astra 探索汽车设计</a></h3>
             <p>多个智能体团队共享马自达 CX-5 的设计改动和仿真结果。案例说明为什么改善车头气流仍可能增加整车阻力，以及团队如何组合不同改动，再用耗时更长的仿真核验。</p>
             <p class="article-meta"><a href="https://x.com/OpenAI/status/2130698932653363576" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">OpenAI</span> · <time datetime="2026-12-09">2026-12-09</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2129588860137230336">拆解 AI 软件工厂</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2129588860137230336"><img class="article-art" src="art/factory.svg" width="640" height="360" loading="lazy" alt="">拆解 AI 软件工厂</a></h3>
             <p>文章用一个 Claude Code 示例项目演示如何为工单设定验收标准、在独立工作树中实现改动、独立核验结果，并在合并队列中重新测试合并后的代码。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Akshay Pachaar</span> · <time datetime="2026-12-06">2026-12-06</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/ProfBuehlerMIT/status/2129187884670373921">科研智能体如何在材料模拟中形成分工</a></h3>
+            <h3><a hreflang="en" href="https://x.com/ProfBuehlerMIT/status/2129187884670373921"><img class="article-art" src="art/molecule.svg" width="640" height="360" loading="lazy" alt="">科研智能体如何在材料模拟中形成分工</a></h3>
             <p>比勒介绍了科研智能体如何共享经核验的发现，并各自更新模型适配器。据他报告，智能体发现的应力方程在 280 种未见过的晶体构型上平均绝对误差为 0.98 GPa。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Markus J. Buehler</span> · <time datetime="2026-12-05">2026-12-05</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2129254598766628864">工单系统为何适合智能体协作</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2129254598766628864"><img class="article-art" src="art/tickets.svg" width="640" height="360" loading="lazy" alt="">工单系统为何适合智能体协作</a></h3>
             <p>用三种工单交接说明如何追踪长任务、异步请求人工审批，并把任务完成情况转化为评估信号。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Harrison Chase</span> · <time datetime="2026-12-05">2026-12-05</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2126531226655936512">从零构建多智能体编排器</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2126531226655936512"><img class="article-art" src="art/orchestra.svg" width="640" height="360" loading="lazy" alt="">从零构建多智能体编排器</a></h3>
             <p>从能力注入、消息通信、状态容错和上下文交接四层，理解不同智能体执行框架如何协作。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Erwin</span> · <time datetime="2026-11-30">2026-11-30</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2127766374751825920">从零构建多智能体编排器（第二篇）</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2127766374751825920"><img class="article-art" src="art/sandbox.svg" width="640" height="360" loading="lazy" alt="">从零构建多智能体编排器（第二篇）</a></h3>
             <p>从 ACP 驱动到并发开发：用 worktree 隔离工作区，以共享接口契约和工作流关卡组织并行任务的集成。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Erwin</span> · <time datetime="2026-12-02">2026-12-02</time></p>
           </li>
@@ -257,57 +275,57 @@
         <h2 id="working-with-agents">与智能体协作</h2>
         <ul class="entries article-list">
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2133660391771426816">2027 年，AI 将十倍加速</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2133660391771426816"><img class="article-art" src="art/acceleration.svg" width="640" height="360" loading="lazy" alt="">2027 年，AI 将十倍加速</a></h3>
             <p>Gil 预测，科技公司将越来越多地按需组建智能体团队。他提出了两个问题：团队规模缩小后，如何保持信息畅通？能否用评估结果取代产品路线图来指引工作？</p>
             <p class="article-meta"><a href="https://x.com/eladgil/status/2133665154470683001" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Elad Gil</span> · <time datetime="2026-12-17">2026-12-17</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts">Claude Code 团队如何使用 Artifacts</a></h3>
+            <h3><a hreflang="en" href="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"><img class="article-art" src="art/artifact.svg" width="640" height="360" loading="lazy" alt="">Claude Code 团队如何使用 Artifacts</a></h3>
             <p>Martin 区分了一次性评审简报和需要专人维护的长期工具。以个人评审队列为例，定时任务会在同一页面更新待审改动，展示修改前后的差异，还附上用户操作流程的短视频。</p>
             <p class="article-meta"><a href="https://x.com/ClaudeDevs/status/2133640119160598638" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Kevin Martin</span> · <time datetime="2026-12-16">2026-12-16</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/poteto/status/2132991639727849748">用一次性原型探索不同设计方案</a></h3>
+            <h3><a hreflang="en" href="https://x.com/poteto/status/2132991639727849748"><img class="article-art" src="art/variants.svg" width="640" height="360" loading="lazy" alt="">用一次性原型探索不同设计方案</a></h3>
             <p>lauren 从快速绘画中借来一个思路。先让智能体列出并排除十种常见设计，再做出五个尽量彼此不同的粗略原型。用同一个切换器逐一比较，挑出值得打磨的创意。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">lauren</span> · <time datetime="2026-12-16">2026-12-16</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2132665966761062400">我如何用 Claude Code 构建应用</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2132665966761062400"><img class="article-art" src="art/mobile.svg" width="640" height="360" loading="lazy" alt="">我如何用 Claude Code 构建应用</a></h3>
             <p>Osmani 以一款单板滑雪游戏为例，说明如何用可设种子的随机数、可逐步推进的时钟和无渲染试玩，让智能体复现并核验游戏行为。他还介绍了如何用 TLA+ 对状态转换建模，检查一次滑行结束后，结果何时会被保存。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Addy Osmani</span> · <time datetime="2026-12-15">2026-12-15</time></p>
           </li>
           <li>
-            <h3><a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/preserving-human-understanding/">在超级智能时代保有人类的理解能力</a></h3>
+            <h3><a hreflang="zh-CN" href="https://openai.com/zh-Hans-CN/index/preserving-human-understanding/"><img class="article-art" src="art/understand.svg" width="640" height="360" loading="lazy" alt="">在超级智能时代保有人类的理解能力</a></h3>
             <p>Kai Chen 与 OpenAI 提出，让每个智能体的工作和整体研究过程都可审查，让结论可追溯到证据，并由人对重要决定负责。文章将如何衡量人类理解上的缺口列为尚待解决的问题。</p>
             <p class="article-meta"><a href="https://x.com/OpenAI/status/2132612939320553826" aria-label="查看 X 推文"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"></a><span lang="en">Kai Chen &amp; OpenAI</span> · <time datetime="2026-12-14">2026-12-14</time> <a hreflang="en" href="https://openai.com/index/preserving-human-understanding/">英文原文</a></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/trq212/status/2132202069406994826">用智能体开发复杂项目，先做可交互原型</a></h3>
+            <h3><a hreflang="en" href="https://x.com/trq212/status/2132202069406994826"><img class="article-art" src="art/prototype.svg" width="640" height="360" loading="lazy" alt="">用智能体开发复杂项目，先做可交互原型</a></h3>
             <p>Shihipar 先让模型通过提问完善规格，再为主要用户流程制作并迭代可交互的 HTML 原型。随后，他把规格和原型一并交给智能体，分块实现项目。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Thariq Shihipar</span> · <time datetime="2026-12-13">2026-12-13</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/poteto/status/2130046873268334977">让编程智能体更可预测的工程实践</a></h3>
+            <h3><a hreflang="en" href="https://x.com/poteto/status/2130046873268334977"><img class="article-art" src="art/predict.svg" width="640" height="360" loading="lazy" alt="">让编程智能体更可预测的工程实践</a></h3>
             <p>Lauren 整理了她在 AI Engineer 演讲中分享的方法，用代码结构、静态分析、测试和 CI 门禁让智能体的改动更易核验。对于仍需模型判断的规则和技能，她建议通过评估验证其效果。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">lauren</span> · <time datetime="2026-12-07">2026-12-07</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2127909413759356929">让 Grok Bot 拥有声音</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2127909413759356929"><img class="article-art" src="art/voice.svg" width="640" height="360" loading="lazy" alt="">让 Grok Bot 拥有声音</a></h3>
             <p>围绕听写、实时对话和代打电话，讨论聊天连续性、多任务处理、审批与会话记录如何共同支撑语音智能体体验。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">John Bai</span> · <time datetime="2026-12-03">2026-12-03</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2128540039353139200">如何把 AI 智能体用到出神入化（Claude、Grok Bot、Gemini 等）</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2128540039353139200"><img class="article-art" src="art/craft.svg" width="640" height="360" loading="lazy" alt="">如何把 AI 智能体用到出神入化（Claude、Grok Bot、Gemini 等）</a></h3>
             <p>以清晰任务说明、文件型记忆、可复用技能和评估建立稳定工作流，再逐步加入并行协作与定时任务。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Greg Isenberg</span> · <time datetime="2026-12-03">2026-12-03</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2116367635365695488">把工作交给智能体后，如何保持批判性思维</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2116367635365695488"><img class="article-art" src="art/thinking.svg" width="640" height="360" loading="lazy" alt="">把工作交给智能体后，如何保持批判性思维</a></h3>
             <p>委派前先形成自己的假设，定好怎么验证结果，交付前再审视智能体做了哪些决定。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Addy Osmani</span> · <time datetime="2026-11-03">2026-11-03</time></p>
           </li>
           <li>
-            <h3><a hreflang="en" href="https://x.com/i/article/2127631642999336960">你的雄心，是智能体的瓶颈</a></h3>
+            <h3><a hreflang="en" href="https://x.com/i/article/2127631642999336960"><img class="article-art" src="art/ambition.svg" width="640" height="360" loading="lazy" alt="">你的雄心，是智能体的瓶颈</a></h3>
             <p>实现成本下降后，重新审视目标和计划，同时补齐核验、决策与实验终止标准，让更大的目标有可靠的交付基础。</p>
             <p class="article-meta"><img class="publisher-logo" src="x-logo.svg" width="18" height="18" alt="X"><span lang="en">Addy Osmani</span> · <time datetime="2026-12-02">2026-12-02</time></p>
           </li>
@@ -317,7 +335,7 @@
         <h2 id="systems-programming">系统编程</h2>
         <ul class="entries article-list">
           <li>
-            <h3><a hreflang="en" href="https://planetscale.com/blog/go-vs-rust">Go 与 Rust：底层机制有何不同？</a></h3>
+            <h3><a hreflang="en" href="https://planetscale.com/blog/go-vs-rust"><img class="article-art" src="art/memory.svg" width="640" height="360" loading="lazy" alt="">Go 与 Rust：底层机制有何不同？</a></h3>
             <p>Darwich 以两个并发任务写入同一字段为例，说明 Rust 在编译时能拦截哪些数据竞争，以及如何用 <code>go test -race</code> 在运行时检测这类问题。他建议在内存或 P99 延迟要求严格时考虑 Rust，在看重构建速度和并发开发便利性时考虑 Go。</p>
             <p class="article-meta">Ahmed Darwich · PlanetScale · <time datetime="2026-12-16">2026-12-16</time></p>
           </li>

@@ -1,0 +1,28 @@
+{
+  "title": "交互式讲解",
+  "author": "Simon Willison",
+  "original": "https://simonwillison.net/guides/agentic-engineering-patterns/interactive-explanations/",
+  "blocks": [
+    "<p>当我们忘记智能体编写的代码如何运行时，我们就会产生认知债。</p>",
+    "<p>对于许多情况来说，这一点并不重要：如果代码只是从数据库中获取一些数据，并将其以 JSON 格式输出，那么实现细节通常都相当简单，我们无需过于担心。我们可以尝试使用新功能，并对其工作原理做出合理的猜测，然后只需快速浏览一下代码即可确认其正确性。</p>",
+    "<p>不过，细节确实非常重要。如果我们应用程序的核心部分变成了一个我们无法完全理解的“黑箱”，那么我们就无法再自信地对其进行设计了。这样一来，规划新功能就会变得更加困难，最终会阻碍我们的进展，就像累积的技术债务一样，会拖慢我们的发展速度。</p>",
+    "<p>我们如何偿还认知债呢？通过提高我们对代码运作方式的理解来实现。</p>",
+    "<p>我最喜欢的方法之一就是创建互动式的解释方式。</p>",
+    "<h2>理解词云的含义</h2>",
+    "<p>Max Woolf 在《一名对智能体编程持怀疑态度的人尝试用智能体编程，超详细记录》中提到，他用这样一条提示词测试大语言模型的 Rust 编程能力：“创建一个 Rust 应用，输入一段长文本，就能生成词云数据可视化图。”</p>",
+    "<p>这激发了我的想象力：我一直想了解词云的工作原理，于是我启动了一个异步研究项目——在这里给出初始的提示词，在这里编写代码并撰写报告——以探索这个想法。</p>",
+    "<p>这个方法非常有效：Claude Code 为网页构建了一个 Rust CLI 工具，能够生成像这样的图片。</p>",
+    "<p>但是，它究竟是如何运作的呢？</p>",
+    "<p>Claude 的报告中提到，他们使用了“阿基米德螺旋排列方式，并对每个单词进行随机角度偏移处理，以打造自然美观的布局”。不过，这一方法并没有给我带来太多帮助！</p>",
+    "<p>我请求了一次对代码库的线性浏览，这帮助我更详细地理解了 Rust 代码——这就是那个浏览过程（以及提示词）。这确实让我理解了 Rust 代码的结构，但我仍然无法直观地理解那种“阿基米德螺旋排列”机制究竟是如何工作的。</p>",
+    "<p>所以我请求了一个动画化的解释。我是通过将那个现有的 walkthrough.md 文档的链接粘贴到 Claude Code 会话中来实现的，同时还添加了以下内容：</p>",
+    "<p>使用 `curl` 将文件 https://raw.githubusercontent.com/simonw/research/refs/heads/main/rust-wordcloud/walkthrough.md 下载到 `/tmp` 文件夹中，这样你就可以完整阅读该文件的内容了。受此启发，请构建 `animated-word-cloud.html` 这个网页——该网页可以接受粘贴的文本，并将这些文本存储在 URL 的 `#fragment` 字段中。当用户加载包含这些文本的页面时，系统会将这些文本作为输入并自动提交。这样，当用户提交文本时，系统会使用该算法生成词云，但整个过程是动画化的，从而让算法更加易于理解。此外，该网页还应包含动画功能，用户可以暂停动画、调整速度，甚至在暂停状态下逐帧播放动画。在任意阶段，都可以下载正在生成中的词云文件，格式为 PNG 图片。</p>",
+    "<p>你可以在这里尝试查看最终效果。这里有一个动画 GIF 演示：</p>",
+    "<p>这是使用 Claude Opus 4.6 实现的，在制作解释性动画方面表现相当出色。</p>",
+    "<p>如果你仔细观察这个动画，你会发现，对于每个单词，系统都会尝试将其放置在页面的某个位置，同时会显示一个框来指示该位置是否与已有的单词有交集。如果确实有交集，系统会继续尝试寻找一个合适的位置，以从中心向外扩散的方式放置单词。</p>",
+    "<p>我发现，这个动画确实有助于让我更好地理解算法的运作方式。</p>",
+    "<p>我一直非常喜欢使用动画和交互式界面来辅助解释各种概念。优秀的编程智能体能够根据需求生成这些内容，从而帮助解释代码——无论是自己的代码还是他人编写的代码。</p>",
+    "<details class=\"references\"><summary>原文中的链接</summary><ul><li><a href=\"https://minimaxir.com/2026/02/ai-agent-coding/\" rel=\"noreferrer\" target=\"_blank\">An AI agent coding skeptic tries AI agent coding, in excessive detail</a></li><li><a href=\"https://simonwillison.net/2025/Nov/6/async-code-research/\" rel=\"noreferrer\" target=\"_blank\">asynchronous research project</a></li><li><a href=\"https://github.com/simonw/research/pull/91#issue-4002426963\" rel=\"noreferrer\" target=\"_blank\">initial prompt here</a></li><li><a href=\"https://github.com/simonw/research/tree/main/rust-wordcloud\" rel=\"noreferrer\" target=\"_blank\">code and report here</a></li><li><a href=\"https://simonwillison.net/guides/agentic-engineering-patterns/linear-walkthroughs/\" rel=\"noreferrer\" target=\"_blank\">linear walkthrough</a></li><li><a href=\"https://github.com/simonw/research/blob/main/rust-wordcloud/walkthrough.md\" rel=\"noreferrer\" target=\"_blank\">that walkthrough</a></li><li><a href=\"https://github.com/simonw/research/commit/2cb8c62477173ef6a4c2e274be9f712734df6126\" rel=\"noreferrer\" target=\"_blank\">the prompt</a></li><li><a href=\"https://tools.simonwillison.net/animated-word-cloud\" rel=\"noreferrer\" target=\"_blank\">play with the result here</a></li></ul></details>"
+  ],
+  "chapter": 13
+}

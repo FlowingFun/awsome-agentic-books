@@ -12,6 +12,7 @@ from bs4 import NavigableString
 
 from build_agentic_system import build_agentic_system
 from build_macro_evals import build_macro_evals
+from build_articles import build_articles
 from mage_text import apply, extract, page
 from snapshot_mage import BASE, check_html, references
 
@@ -241,6 +242,7 @@ def build(output):
         shutil.copytree(notices, book / 'notices', dirs_exist_ok=True)
     build_agentic_system(output)
     build_macro_evals(output)
+    build_articles(output)
     upstream_issues = verify_links(output)
     print(f'{progress}；{len(raw) - len(articles)} 个原始静态资源；'
           f'{upstream_issues} 个原书已有的无效锚点，未新增。')

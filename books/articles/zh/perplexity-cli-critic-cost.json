@@ -1,0 +1,15 @@
+{
+  "title": "Perplexity CLI 用第二个模型做评审，成本有多高？",
+  "author": "Artificial Analysis",
+  "original": "https://x.com/ArtificialAnlys/status/2133622264377847972",
+  "blocks": [
+    "<p>Perplexity CLI 将 Gemini 4 Carbon 与担任“评审者”的 Claude Opus 5.5 搭配使用，在 Artificial Analysis 编程智能体指数中获得 60 分，与 GitHub Copilot Fusion 并列第一。</p>",
+    "<p>Perplexity CLI 运行 Gemini 4 Carbon（high），由 Claude Opus 5.5（max）负责评审。与在 Antigravity CLI 中单独运行 Gemini 4 Carbon（high）相比，得分提高了 5 分，每项任务的成本增加了 12%。其成本约为同样得到 60 分的 GitHub Copilot Fusion（max）的 2.6 倍。</p>",
+    "<p>主要结果如下。</p>",
+    "<p>➤ 得分提升主要来自 FrontierCode-AA 2.0。两者搭配时得分为 46%，单用 Gemini 4 Carbon 时为 38%。前者仅次于在 Claude Code 中运行的 Claude Fable 5.2（49%）。</p>",
+    "<p>➤ 这一组合获得 60 分，超过了两个模型各自在其原生智能体执行框架中的得分。Claude Opus 5.5（max）在 Claude Code 中得了 58 分，Gemini 4 Carbon（high）在 Antigravity CLI 中得了 55 分。</p>",
+    "<p>➤ 评审者 Claude Opus 5.5 的成本约占四分之一。每项任务共花费 10.92 美元，其中 2.79 美元花在评审上。</p>",
+    "<p>祝贺 @perplexity_ai 发布新产品！🧵</p>",
+    "<a class=\"illustration\" href=\"illustrations/68-7.jpg\"><img alt=\"Perplexity CLI 用第二个模型做评审，成本有多高？\" loading=\"lazy\" src=\"illustrations/68-7.jpg\"/></a>"
+  ]
+}

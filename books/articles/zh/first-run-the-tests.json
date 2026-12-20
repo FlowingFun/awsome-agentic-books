@@ -1,0 +1,23 @@
+{
+  "title": "先运行测试",
+  "author": "Simon Willison",
+  "original": "https://simonwillison.net/guides/agentic-engineering-patterns/first-run-the-tests/",
+  "blocks": [
+    "<p>在使用编程智能体时，自动化测试已不再是可选择的选项。</p>",
+    "<p>那些过去用来拒绝编写智能体的借口——比如编写过程耗时且成本高昂，而且代码库在不断演变的情况下需要频繁重写——这些借口在智能体能够在短短几分钟内就完成这些任务时就不成立了。</p>",
+    "<p>它们对于确保由人工智能生成的代码能够履行其承诺的功能也至关重要。如果这段代码从未被实际执行过，那么它在正式部署后能否正常工作就纯属偶然了。</p>",
+    "<p>测试也是帮助智能体快速熟悉现有代码库的有效工具。观察一下当你向 Claude Code 或类似工具询问某个现有功能时会发生什么——很有可能他们会找到并阅读相关的测试代码。</p>",
+    "<p>智能体已经倾向于进行测试，但是拥有现有的测试套件几乎肯定会让智能体更倾向于对它们所做的新的更改进行测试。</p>",
+    "<p>每次我与智能体开始一个新的会话，针对现有的项目时，我都会先提出类似以下的提问：</p>",
+    "<p>首先运行这些测试。</p>",
+    "<p>对于我的 Python 项目，我设置了 pyproject.toml 文件，这样我就可以使用提示词来进行操作了。</p>",
+    "<p>运行命令“uv run pytest”</p>",
+    "<p>这四个提示词具有多种用途：</p>",
+    "<p>它会通知智能体存在一个测试套件，并迫使智能体自行找出如何执行这些测试的方法。这样一来，几乎可以肯定智能体会在未来执行这些测试，以确保没有出现任何问题。</p>",
+    "<p>大多数测试框架都会向智能体提供关于它们包含多少测试的大致信息。这可以作为该项目规模和复杂程度的参考依据，同时也会提示智能体如果希望了解更多相关信息，应该自行搜索这些测试。</p>",
+    "<p>这会让智能体处于一种测试的心态中。在运行了测试之后，它自然会继续通过自己的测试来扩展这些测试。</p>",
+    "<p>类似于“使用红色/绿色 TDD”，“首先运行测试”提供了一个包含大量软件工程原理的提示词，这些原理已经融入到模型中了。</p>",
+    "<details class=\"references\"><summary>原文中的链接</summary><ul><li><a href=\"https://til.simonwillison.net/uv/dependency-groups\" rel=\"noreferrer\" target=\"_blank\">pyproject.toml set up</a></li><li><a href=\"https://simonwillison.net/guides/agentic-engineering-patterns/red-green-tdd/\" rel=\"noreferrer\" target=\"_blank\">\"Use red/green TDD\"</a></li></ul></details>"
+  ],
+  "chapter": 10
+}

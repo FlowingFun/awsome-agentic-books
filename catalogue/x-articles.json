@@ -18,8 +18,9 @@
       "url": "https://x.com/i/article/2126531226655936512",
       "post_url": "https://x.com/ErwinWu000/status/2127418399672463751",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
-      "engagement": null
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": null,
+      "translation_url": "reading/multi-agent-orchestrator-from-scratch.html"
     },
     {
       "slug": "multi-agent-orchestrator-from-scratch-part-2",
@@ -37,7 +38,7 @@
       "url": "https://x.com/i/article/2127766374751825920",
       "post_url": "https://x.com/ErwinWu000/status/2128133510900883789",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-04T04:11:39+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2128133510900883789",
@@ -48,7 +49,8 @@
           "bookmarks": 1224,
           "replies": 35
         }
-      }
+      },
+      "translation_url": "reading/multi-agent-orchestrator-from-scratch-part-2.html"
     },
     {
       "slug": "critical-thinking-when-agents-do-the-work",
@@ -66,8 +68,9 @@
       "url": "https://x.com/i/article/2116367635365695488",
       "post_url": "https://x.com/addyosmani/status/2117512471930167377",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
-      "engagement": null
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": null,
+      "translation_url": "reading/critical-thinking-when-agents-do-the-work.html"
     },
     {
       "slug": "your-ambition-is-your-agents-bottleneck",
@@ -85,7 +88,7 @@
       "url": "https://x.com/i/article/2127631642999336960",
       "post_url": "https://x.com/addyosmani/status/2128026328871952420",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-04T04:12:24+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2128026328871952420",
@@ -96,7 +99,8 @@
           "bookmarks": 29884,
           "replies": 485
         }
-      }
+      },
+      "translation_url": "reading/your-ambition-is-your-agents-bottleneck.html"
     },
     {
       "slug": "optimizing-ubers-agent-skills",
@@ -120,7 +124,7 @@
       "post_url": "https://x.com/UberEng/status/2125008806249930999",
       "x_article_url": "https://x.com/i/article/2120222611070500864",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-04T11:28:07+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2125008806249930999",
@@ -131,7 +135,8 @@
           "bookmarks": 34425,
           "replies": 213
         }
-      }
+      },
+      "translation_url": "reading/optimizing-ubers-agent-skills.html"
     },
     {
       "slug": "how-to-get-dangerously-good-with-ai-agents",
@@ -149,7 +154,7 @@
       "url": "https://x.com/i/article/2128540039353139200",
       "post_url": "https://x.com/gregisenberg/status/2128546860163879229",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-04T15:20:41+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2128546860163879229",
@@ -160,7 +165,8 @@
           "bookmarks": 22284,
           "replies": 211
         }
-      }
+      },
+      "translation_url": "reading/how-to-get-dangerously-good-with-ai-agents.html"
     },
     {
       "slug": "audit-agent-facing-instructions-with-ablation-evaluations",
@@ -183,7 +189,7 @@
       "post_url": "https://x.com/poteto/status/2128595523787431957",
       "selection_reason": "A substantial practitioner post with a concrete, controlled evaluation procedure for instruction and skill maintenance.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-05T02:39:12+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2128595523787431957",
@@ -194,7 +200,8 @@
           "bookmarks": 32139,
           "replies": 328
         }
-      }
+      },
+      "translation_url": "reading/audit-agent-facing-instructions-with-ablation-evaluations.html"
     },
     {
       "slug": "giving-grok-bot-a-voice",
@@ -217,7 +224,7 @@
       "post_url": "https://x.com/johnbai/status/2128551337625539043",
       "selection_reason": "An original design account explaining interaction and control trade-offs across several voice-agent workflows.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-05T02:39:12+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2128551337625539043",
@@ -228,7 +235,8 @@
           "bookmarks": 312,
           "replies": 49
         }
-      }
+      },
+      "translation_url": "reading/giving-grok-bot-a-voice.html"
     },
     {
       "slug": "ticketing-systems-for-agents",
@@ -251,7 +259,7 @@
       "post_url": "https://x.com/hwchase17/status/2129260263098679585",
       "selection_reason": "Original engineering account with examples of agent evaluation, asynchronous human approval, and work tracking across agents.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-06T03:01:43+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2129260263098679585",
@@ -262,7 +270,8 @@
           "bookmarks": 1017,
           "replies": 129
         }
-      }
+      },
+      "translation_url": "reading/ticketing-systems-for-agents.html"
     },
     {
       "slug": "copilot-fusion-coding-agent-index",
@@ -285,7 +294,7 @@
       "post_url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
       "selection_reason": "First-party results with a versioned benchmark, task cost, and differences across the three component benchmarks.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-06T03:01:42+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2128897423720202341",
@@ -297,7 +306,8 @@
           "replies": 153
         }
       },
-      "supporting_url": "https://artificialanalysis.ai/agents/coding-agents/copilot-cli"
+      "supporting_url": "https://artificialanalysis.ai/agents/coding-agents/copilot-cli",
+      "translation_url": "reading/copilot-fusion-coding-agent-index.html"
     },
     {
       "slug": "two-frontiers-of-intelligence",
@@ -322,7 +332,7 @@
       "post_url": "https://x.com/satyanadella/status/2129601701812592963",
       "selection_reason": "Original framework for outcome-based evaluation and model routing, illustrated by a reported claims-processing benchmark and cost comparison.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-07T02:51:15+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2129601701812592963",
@@ -333,7 +343,8 @@
           "bookmarks": 8679,
           "replies": 515
         }
-      }
+      },
+      "translation_url": "reading/two-frontiers-of-intelligence.html"
     },
     {
       "slug": "scientific-agent-specialization-in-materials-simulation",
@@ -357,7 +368,7 @@
       "post_url": "https://x.com/ProfBuehlerMIT/status/2129187884670373921",
       "selection_reason": "First-party account of agent specialization, shared and individual model updates, and held-out evaluation in a materials simulation.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-07T02:51:16+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2129187884670373921",
@@ -368,7 +379,8 @@
           "bookmarks": 227,
           "replies": 19
         }
-      }
+      },
+      "translation_url": "reading/scientific-agent-specialization-in-materials-simulation.html"
     },
     {
       "slug": "anatomy-of-an-ai-software-factory",
@@ -392,7 +404,7 @@
       "post_url": "https://x.com/akshay_pachaar/status/2129640314420052121",
       "selection_reason": "The author follows a real ticket in a demo project through implementation, independent verification, and integration, with a public reference implementation.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-08T02:51:35+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2129640314420052121",
@@ -404,7 +416,8 @@
           "replies": 83
         }
       },
-      "supporting_url": "https://github.com/patchy631/ai-software-factory"
+      "supporting_url": "https://github.com/patchy631/ai-software-factory",
+      "translation_url": "reading/anatomy-of-an-ai-software-factory.html"
     },
     {
       "slug": "gpt-6-2-sol-three-coding-agent-harnesses",
@@ -428,7 +441,7 @@
       "post_url": "https://x.com/PawelHuryn/status/2129898380646027420",
       "selection_reason": "A same-model comparison on the same bug set, with three runs per harness and explicit fix counts, timing, and costing methodology.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-08T02:51:35+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2129898380646027420",
@@ -440,7 +453,8 @@
           "replies": 77
         }
       },
-      "supporting_url": "https://bughunt.productcompass.pm/"
+      "supporting_url": "https://bughunt.productcompass.pm/",
+      "translation_url": "reading/gpt-6-2-sol-three-coding-agent-harnesses.html"
     },
     {
       "slug": "copilot-fusion-per-turn-model-routing",
@@ -464,7 +478,7 @@
       "post_url": "https://x.com/github/status/2129988989159633268",
       "selection_reason": "The engineering write-up adds original documentation on routing, prompt cache reuse, and production fallback beyond the previously catalogued benchmark results.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-08T02:51:35+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2129988989159633268",
@@ -477,7 +491,8 @@
         }
       },
       "source_title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "post_published_at": "2026-12-07T17:18:42+00:00"
+      "post_published_at": "2026-12-07T17:18:42+00:00",
+      "translation_url": "reading/copilot-fusion-per-turn-model-routing.html"
     },
     {
       "slug": "engineering-practices-for-predictable-coding-agents",
@@ -501,7 +516,7 @@
       "post_url": "https://x.com/poteto/status/2130046873268334977",
       "selection_reason": "A practitioner checklist covering codebase structure through production checks, with broader coverage than the existing instruction ablation prompt.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-09T02:35:51+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2130046873268334977",
@@ -513,7 +528,8 @@
           "replies": 443
         }
       },
-      "supporting_url": "https://www.youtube.com/watch?v=O_zcc6Xl12g"
+      "supporting_url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+      "translation_url": "reading/engineering-practices-for-predictable-coding-agents.html"
     },
     {
       "slug": "unhobbling-agent-harnesses",
@@ -537,7 +553,7 @@
       "post_url": "https://x.com/ClaudeDevs/status/2130377920824877172",
       "selection_reason": "First-party experiments quantify costs and outcome changes from specific harness choices and distinguish final verification from redundant checks.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-09T02:35:51+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2130377920824877172",
@@ -548,7 +564,8 @@
           "bookmarks": 14710,
           "replies": 226
         }
-      }
+      },
+      "translation_url": "reading/unhobbling-agent-harnesses.html"
     },
     {
       "slug": "building-persistent-agents",
@@ -572,7 +589,7 @@
       "post_url": "https://x.com/LangChain/status/2130360468778999901",
       "selection_reason": "Detailed architecture for durable runs, approval resumption, user-scoped permissions, and continuous evaluation.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-09T02:35:51+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2130360468778999901",
@@ -583,7 +600,8 @@
           "bookmarks": 5522,
           "replies": 74
         }
-      }
+      },
+      "translation_url": "reading/building-persistent-agents.html"
     },
     {
       "slug": "mazda-openai-automotive-design-astra",
@@ -610,7 +628,7 @@
       ],
       "post_url": "https://x.com/OpenAI/status/2130698932653363576",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-10T02:44:29+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2130698932653363576",
@@ -621,7 +639,8 @@
           "bookmarks": 1289,
           "replies": 402
         }
-      }
+      },
+      "translation_url": "reading/mazda-openai-automotive-design-astra.html"
     },
     {
       "slug": "anthropic-risk-based-code-review",
@@ -647,7 +666,7 @@
       ],
       "post_url": "https://x.com/ClaudeDevs/status/2130803209757458886",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-10T02:44:29+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2130803209757458886",
@@ -658,7 +677,8 @@
           "bookmarks": 2001,
           "replies": 104
         }
-      }
+      },
+      "translation_url": "reading/anthropic-risk-based-code-review.html"
     },
     {
       "slug": "workload-authorization-grant-agent-identity",
@@ -685,7 +705,7 @@
       ],
       "post_url": "https://x.com/ClaudeDevs/status/2130359349377986909",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-10T02:44:29+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2130359349377986909",
@@ -696,7 +716,8 @@
           "bookmarks": 2973,
           "replies": 158
         }
-      }
+      },
+      "translation_url": "reading/workload-authorization-grant-agent-identity.html"
     },
     {
       "slug": "collective-failures-in-agent-teams",
@@ -721,7 +742,7 @@
       "post_url": "https://x.com/ahall_research/status/2130724703157273020",
       "selection_reason": "First-party observations and experiments on collective failure, with clear limits on the generality of the interventions.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-11T02:40:31+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2130724703157273020",
@@ -733,7 +754,8 @@
           "replies": 498
         }
       },
-      "supporting_url": "https://www.anthropic.com/research/multi-agent-governance"
+      "supporting_url": "https://www.anthropic.com/research/multi-agent-governance",
+      "translation_url": "reading/collective-failures-in-agent-teams.html"
     },
     {
       "slug": "uber-platform-behind-ai-built-apps",
@@ -757,7 +779,7 @@
       "post_url": "https://x.com/UberEng/status/2131092922678608292",
       "selection_reason": "A first-party platform account describing user-scoped access, staged releases, and end-to-end verification at internal production scale.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-11T02:40:31+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2131092922678608292",
@@ -768,7 +790,8 @@
           "bookmarks": 910,
           "replies": 50
         }
-      }
+      },
+      "translation_url": "reading/uber-platform-behind-ai-built-apps.html"
     },
     {
       "slug": "bb-durable-agent-harness",
@@ -793,7 +816,7 @@
       "post_url": "https://x.com/sawyerhood/status/2130751072763584777",
       "selection_reason": "An implementer’s account of separating orchestration from tool execution and resuming work after interruption, with the experimental status stated.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-11T02:40:31+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2130751072763584777",
@@ -805,7 +828,8 @@
           "replies": 43
         }
       },
-      "supporting_url": "https://github.com/get-bb/bb"
+      "supporting_url": "https://github.com/get-bb/bb",
+      "translation_url": "reading/bb-durable-agent-harness.html"
     },
     {
       "slug": "psival-long-horizon-personal-agent-evaluation",
@@ -831,7 +855,7 @@
       "post_url": "https://x.com/AIatMeta/status/2131450635992412449",
       "selection_reason": "A first-party benchmark report describing event-driven simulation, behavior-sensitive scoring, and reliability across repeated long-horizon runs.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-13T02:23:27+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2131450635992412449",
@@ -842,7 +866,8 @@
           "bookmarks": 142,
           "replies": 81
         }
-      }
+      },
+      "translation_url": "reading/psival-long-horizon-personal-agent-evaluation.html"
     },
     {
       "slug": "layerfs-shared-agent-filesystem-history",
@@ -866,7 +891,7 @@
       "post_url": "https://x.com/yifanxu_ephai/status/2131705629085499741",
       "selection_reason": "An implementer explains versioned filesystem state and conflict handling for agents working across machines, with verification limits documented in the release notes.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-13T02:23:27+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2131705629085499741",
@@ -878,7 +903,8 @@
           "replies": 51
         }
       },
-      "supporting_url": "https://github.com/Ephemeral-AI-Lab/layerfs/releases/tag/v2.0.0"
+      "supporting_url": "https://github.com/Ephemeral-AI-Lab/layerfs/releases/tag/v2.0.0",
+      "translation_url": "reading/layerfs-shared-agent-filesystem-history.html"
     },
     {
       "slug": "gpt-6-3-astra-persistent-mode",
@@ -945,7 +971,7 @@
       "post_url": "https://x.com/arena/status/2131844160198148415",
       "selection_reason": "First-party leaderboard results with a stated sample size, model effort setting, and median task cost.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-14T02:39:40+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2131844160198148415",
@@ -957,7 +983,8 @@
           "replies": 58
         }
       },
-      "supporting_url": "https://arena.ai/leaderboard/agent"
+      "supporting_url": "https://arena.ai/leaderboard/agent",
+      "translation_url": "reading/gpt-6-3-astra-on-agent-arena-index.html"
     },
     {
       "slug": "runtime-gpt-6-3-astra-embodied-first-exam",
@@ -981,7 +1008,7 @@
       "post_url": "https://x.com/runtimesi/status/2131592184004755529",
       "selection_reason": "An original small-sample robotics agent evaluation that describes task outcomes and concrete differences in behavior and control steps.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-14T02:39:40+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2131592184004755529",
@@ -993,7 +1020,8 @@
           "replies": 19
         }
       },
-      "supporting_url": "https://www.embodied-first-exam.ai/"
+      "supporting_url": "https://www.embodied-first-exam.ai/",
+      "translation_url": "reading/runtime-gpt-6-3-astra-embodied-first-exam.html"
     },
     {
       "slug": "interactive-prototypes-before-agent-implementation",
@@ -1017,7 +1045,7 @@
       "post_url": "https://x.com/trq212/status/2132202069406994826",
       "selection_reason": "A first-person design and implementation workflow that uses interactive prototypes as shared context for incremental agent work.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-15T02:16:17+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2132202069406994826",
@@ -1028,7 +1056,8 @@
           "bookmarks": 21241,
           "replies": 820
         }
-      }
+      },
+      "translation_url": "reading/interactive-prototypes-before-agent-implementation.html"
     },
     {
       "slug": "preserving-human-understanding-in-ai-assisted-research",
@@ -1089,7 +1118,7 @@
       "post_url": "https://x.com/perplexity_ai/status/2132549608811421988",
       "selection_reason": "A first-party experiment compares subtask delegation with two hosted routers restricted to the same models and reports both quality and cost.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-15T02:16:17+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2132549608811421988",
@@ -1100,7 +1129,8 @@
           "bookmarks": 274,
           "replies": 39
         }
-      }
+      },
+      "translation_url": "reading/perplexity-collaboration-beats-routing.html"
     },
     {
       "slug": "addy-osmani-building-apps-with-claude-code",
@@ -1124,7 +1154,7 @@
       "post_url": "https://x.com/addyosmani/status/2132737146096353512",
       "selection_reason": "A first-party implementation account with concrete tools for reproducible behavior checks and state-machine verification.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-16T02:40:20+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2132737146096353512",
@@ -1135,7 +1165,8 @@
           "bookmarks": 7979,
           "replies": 165
         }
-      }
+      },
+      "translation_url": "reading/addy-osmani-building-apps-with-claude-code.html"
     },
     {
       "slug": "atlas-finance-aa-pass-rate-and-rubric-score",
@@ -1161,7 +1192,7 @@
       "post_url": "https://x.com/ArtificialAnlys/status/2132551570894344620",
       "selection_reason": "An original evaluation gives the task count and a concrete example of the gap between partial rubric credit and strict completion.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-16T02:40:20+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2132551570894344620",
@@ -1173,7 +1204,8 @@
           "replies": 34
         }
       },
-      "supporting_url": "https://artificialanalysis.ai/evaluations/atlas-finance-aa"
+      "supporting_url": "https://artificialanalysis.ai/evaluations/atlas-finance-aa",
+      "translation_url": "reading/atlas-finance-aa-pass-rate-and-rubric-score.html"
     },
     {
       "slug": "multi-agent-systems-and-concurrency-control",
@@ -1197,7 +1229,7 @@
       "post_url": "https://x.com/ErwinWu000/status/2132495996567572641",
       "selection_reason": "A detailed practitioner analysis of concurrency and state invalidation, extending earlier coding-orchestration articles into general shared-state workflows.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-16T02:40:20+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2132495996567572641",
@@ -1208,7 +1240,8 @@
           "bookmarks": 276,
           "replies": 32
         }
-      }
+      },
+      "translation_url": "reading/multi-agent-systems-and-concurrency-control.html"
     },
     {
       "slug": "claude-code-evals-hill-climbing",
@@ -1233,7 +1266,7 @@
       "post_url": "https://x.com/addyosmani/status/2132929517748642068",
       "selection_reason": "Connects historical bugs, false alarms and held-out examples in a repeatable review experiment.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-17T02:48:48+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2132929517748642068",
@@ -1245,7 +1278,8 @@
           "replies": 124
         }
       },
-      "published_at": "2026-12-15T20:03:19+00:00"
+      "published_at": "2026-12-15T20:03:19+00:00",
+      "translation_url": "reading/claude-code-evals-hill-climbing.html"
     },
     {
       "slug": "uber-swe-benchmark",
@@ -1269,7 +1303,7 @@
       "post_url": "https://x.com/UberEng/status/2133247173173408237",
       "selection_reason": "Measures task cost alongside patch quality using real merged changes and hidden tests.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-17T02:48:40+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2133247173173408237",
@@ -1283,7 +1317,8 @@
       },
       "post_published_at": "2026-12-16T17:05:34+00:00",
       "post_author": "Uber Engineering",
-      "source_note": "The Uber blog uses December 15 dashboard data, while the X Article cites November 7. The summaries use findings common to both versions."
+      "source_note": "The Uber blog uses December 15 dashboard data, while the X Article cites November 7. The summaries use findings common to both versions.",
+      "translation_url": "reading/uber-swe-benchmark.html"
     },
     {
       "slug": "divergent-prototypes-with-agents",
@@ -1306,7 +1341,7 @@
       "post_url": "https://x.com/poteto/status/2132991639727849748",
       "selection_reason": "Provides a concrete prompt for generating and comparing deliberately divergent prototypes.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-17T02:48:44+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2132991639727849748",
@@ -1318,7 +1353,8 @@
           "replies": 169
         }
       },
-      "published_at": "2026-12-16T00:10:10+00:00"
+      "published_at": "2026-12-16T00:10:10+00:00",
+      "translation_url": "reading/divergent-prototypes-with-agents.html"
     },
     {
       "slug": "rethinking-claude-code-best-practices",
@@ -1341,7 +1377,7 @@
       "post_url": "https://x.com/ClaudeDevs/status/2133677663692947473",
       "selection_reason": "Explains a consequential distinction between check failures and hook errors in long-running coding sessions.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-18T02:21:52+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2133677663692947473",
@@ -1354,7 +1390,8 @@
         }
       },
       "post_published_at": "2026-12-17T21:36:11+00:00",
-      "post_author": "ClaudeDevs"
+      "post_author": "ClaudeDevs",
+      "translation_url": "reading/rethinking-claude-code-best-practices.html"
     },
     {
       "slug": "claude-code-team-artifacts",
@@ -1377,7 +1414,7 @@
       "post_url": "https://x.com/ClaudeDevs/status/2133640119160598638",
       "selection_reason": "Shows how a team decides what to maintain and how it keeps a review queue useful across sessions.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-18T02:21:53+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2133640119160598638",
@@ -1390,7 +1427,8 @@
         }
       },
       "post_published_at": "2026-12-17T19:07:00+00:00",
-      "post_author": "ClaudeDevs"
+      "post_author": "ClaudeDevs",
+      "translation_url": "reading/claude-code-team-artifacts.html"
     },
     {
       "slug": "context-compaction-rolling-summaries",
@@ -1450,7 +1488,7 @@
       "post_url": "https://x.com/HamelHusain/status/2133598108437316080",
       "selection_reason": "Shows how to distinguish an agent failure from a flawed task or grader using public traces.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-19T02:12:48+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2133598108437316080",
@@ -1463,7 +1501,8 @@
         }
       },
       "post_published_at": "2026-12-17T16:20:04+00:00",
-      "post_author": "Hamel Husain"
+      "post_author": "Hamel Husain",
+      "translation_url": "reading/auditing-ai-benchmarks-with-traces.html"
     },
     {
       "slug": "tinkerbench-agent-fine-tuning",
@@ -1486,7 +1525,7 @@
       "post_url": "https://x.com/thinkymachines/status/2134054258844795086",
       "selection_reason": "Evaluates an end-to-end training workflow by the performance and cost of the resulting model.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-19T02:12:41+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2134054258844795086",
@@ -1499,7 +1538,8 @@
         }
       },
       "post_published_at": "2026-12-18T22:32:38+00:00",
-      "post_author": "Thinking Machines"
+      "post_author": "Thinking Machines",
+      "translation_url": "reading/tinkerbench-agent-fine-tuning.html"
     },
     {
       "slug": "perplexity-cli-critic-cost",
@@ -1525,7 +1565,7 @@
       "post_url": "https://x.com/ArtificialAnlys/status/2133622264377847972",
       "selection_reason": "Separates critic spend from total task cost and compares two systems at the same index score.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-19T02:12:46+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2133622264377847972",
@@ -1537,7 +1577,8 @@
           "replies": 50
         }
       },
-      "published_at": "2026-12-17T17:56:03+00:00"
+      "published_at": "2026-12-17T17:56:03+00:00",
+      "translation_url": "reading/perplexity-cli-critic-cost.html"
     },
     {
       "slug": "elad-gil-ai-acceleration-2027",
@@ -1557,7 +1598,7 @@
       "post_url": "https://x.com/eladgil/status/2133665154470683001",
       "selection_reason": "A perspective on how on-demand teams of agents could change organizational design and planning.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-translation-and-source-link",
       "engagement": {
         "captured_at": "2026-12-19T08:11:17+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2133665154470683001",
@@ -1569,7 +1610,8 @@
           "replies": 1165
         }
       },
-      "published_at": "2026-12-17T20:46:29+00:00"
+      "published_at": "2026-12-17T20:46:29+00:00",
+      "translation_url": "reading/elad-gil-ai-acceleration-2027.html"
     }
   ]
 }

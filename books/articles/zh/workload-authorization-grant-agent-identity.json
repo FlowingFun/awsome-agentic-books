@@ -1,0 +1,29 @@
+{
+  "title": "工作负载授权：智能体安全访问的开放标准提案",
+  "author": "Anthropic",
+  "original": "https://claude.com/resources/articles/workload-authorization-grant",
+  "blocks": [
+    "<p>今天，我们将推出对 Workload Authorization Grant（WAG）的支持。这是一种基于 OAuth 标准的开放标准，它允许智能体通过可追踪的身份和具有范围的访问权限来访问工具和系统。这为企业提供了对智能体的更多控制权和可见性，从而更容易地安全地扩展智能体。</p>",
+    "<p>《WAG》由 Anthropic 联合编写，并在 Claude Tag 和 Claude Managed Agents 的测试版中得到了支持。</p>",
+    "<h2>智能体需要自己的认证信息，以实现对系统的可扩展且安全的访问。</h2>",
+    "<p>目前，授权机制通常假设每个请求都由单个智能体负责处理。当智能体代表某个个人进行操作，并可以使用该人的登录信息时，这种机制是可行的。但是，当智能体代表团队或组织进行操作时，这种机制就失效了，因为此时它们通常需要依赖共享的 API 密钥或服务账户。当凭据并不与单个智能体绑定时，这种机制就无法正常工作了。</p>",
+    "<p>系统无法判断是哪个智能体在调用</p>",
+    "<p>智能体往往获得超出其需求的访问权限。</p>",
+    "<p>切断一个智能体的连接意味着需要为所有智能体更换相应的密钥</p>",
+    "<p>在 WAG 系统中，每个智能体都会从平台获得自己的短生命周期凭证，例如 Claude Tag 或 Claude Managed Agents。智能体将这些凭证提交给系统的授权服务器，授权服务器会验证这些凭证来自可信平台，然后返回一个访问词元。系统中不存在共享密钥，访问权限仅限于智能体的权限范围。</p>",
+    "<p>这种方法为企业提供了更多的可见性和控制能力。每个智能体都可以被追踪，并且只能获得所需的访问权限。由于没有共享密钥，访问权限可以很容易地被撤销，而不会影响其他部署。</p>",
+    "<h2>智能体平台、MCP 服务器以及身份提供者提供了支持</h2>",
+    "<p>WAG 是一个开放标准，因此任何智能体平台、MCP 服务器或身份提供者都可以采用它。</p>",
+    "<p>智能体平台会生成 WAGs，这样智能体就可以在组织内进行操作，其权限可以被安全团队查看和控制。Claude 管理的智能体则通过凭证存储库来生成 WAGs，因此长期运行的智能体可以访问 MCP 服务器，而无需使用存储的 API 密钥。在 Claude 标签中，管理员可以使用联合智能体访问权限来决定哪些 Slack 频道可以访问该系统。</p>",
+    "<p>MCP 服务器支持 WAG，因此智能体可以在其中执行操作，每个请求都与特定的智能体相关联。Datadog 和 PostHog 的 MCP 服务器也支持 WAG。Datadog 的智能体基于 Claude Managed Agents 构建，它们使用 WAG 登录到 MCP 服务器，为用户完成任务。</p>",
+    "<p>身份提供程序位于智能体与 MCP 服务器之间，因此服务器只需要信任一家公司的身份提供程序，而无需分别信任每一家智能体平台。Defakto 是一家智能体型身份提供程序，目前支持 WAG 协议；Okta 也在积极开发对 WAG 协议的支持。</p>",
+    "<p>CVS Health 使用 WAG 来将基于 Claude Managed Agents 构建的智能体连接到其内部 MCP 服务器上。通过将这一设置添加到其支持的参考架构中，整个组织的团队可以无需管理员手动设置即可构建智能体。</p>",
+    "<h2>作为一种开放标准而构建出来</h2>",
+    "<p>WAG 被提议作为 IETF 的草案，由 Anthropic、Defakto、Okta、OpenAI 和 Ping Identity 的工程师共同编写。该标准基于 OAuth 标准，而大多数应用程序都使用 OAuth 来授予访问权限。我们鼓励智能体平台和 MCP 服务器的开发者了解如何支持 WAG。</p>",
+    "<h2>从哪里开始</h2>",
+    "<p>WAG 目前已在 Claude Tag 中作为公开测试版提供，并且在 Claude Managed Agents 中作为私有测试版提供，适用于托管和自托管的部署环境。要开始使用，请查阅 Claude Tag 的相关文档，或请求访问 Claude Managed Agents 的权限。</p>",
+    "<p>如果你正在构建 MCP 服务器，你可以学习如何接受来自 Claude 智能体的 WAG 请求，或者使用协议扩展为任何智能体平台提供支持。</p>",
+    "<p>要在智能体平台或其他工具中采用 WAG，请阅读相关规范，并关注其在 GitHub 上的开发进展。</p>",
+    "<details class=\"references\"><summary>原文中的链接</summary><ul><li><a href=\"https://claude.com/docs/claude-tag/admins/federated-access/overview\" rel=\"noreferrer\" target=\"_blank\">federated agent access</a></li><li><a href=\"https://datatracker.ietf.org/doc/html/draft-carleton-workload-authz-grant\" rel=\"noreferrer\" target=\"_blank\">IETF draft</a></li><li><a href=\"https://platform.claude.com/docs/en/managed-agents/overview\" rel=\"noreferrer\" target=\"_blank\">hosted</a></li><li><a href=\"https://platform.claude.com/docs/en/managed-agents/self-hosted\" rel=\"noreferrer\" target=\"_blank\">self-hosted</a></li><li><a href=\"https://claude.com/docs/claude-tag/admins/federated-access/authorization-server\" rel=\"noreferrer\" target=\"_blank\">explore the docs</a></li><li><a href=\"https://claude.com/form/workload-authorization-grants\" rel=\"noreferrer\" target=\"_blank\">request access</a></li><li><a href=\"https://platform.claude.com/docs/en/managed-agents/accept-workload-authorization-grants\" rel=\"noreferrer\" target=\"_blank\">accept WAGs</a></li><li><a href=\"https://github.com/modelcontextprotocol/ext-auth/blob/main/specification/experimental/workload-identity-federation.mdx\" rel=\"noreferrer\" target=\"_blank\">protocol extension</a></li><li><a href=\"https://datatracker.ietf.org/doc/draft-carleton-workload-authz-grant/\" rel=\"noreferrer\" target=\"_blank\">specification</a></li><li><a href=\"https://github.com/pcarleton/draft-carleton-workload-authz-grant\" rel=\"noreferrer\" target=\"_blank\">GitHub</a></li></ul></details>"
+  ]
+}

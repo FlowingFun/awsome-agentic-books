@@ -1,0 +1,258 @@
+{
+  "adding-a-new-content-type": {
+    "blocks": 28,
+    "sha256": "173baa1bb104f67f5a4431c6dca8bbbf273ccbf5ff646dd49f23d74a957609a4"
+  },
+  "addy-osmani-building-apps-with-claude-code": {
+    "blocks": 101,
+    "sha256": "bbb780ef1c1dc8e41742d079686385549ad47b6643745499c50505c8c55359a7"
+  },
+  "agentic-manual-testing": {
+    "blocks": 50,
+    "sha256": "78bb7cd045fd99e59266a8fd25b2b2a1a0a9927dbbd156ada0bdf0fc6d341e25"
+  },
+  "anatomy-of-an-ai-software-factory": {
+    "blocks": 135,
+    "sha256": "831b2230f646bf8823d9ea3ab6aa074a8c3b79706d18ab361b6489026502debc"
+  },
+  "anthropic-risk-based-code-review": {
+    "blocks": 120,
+    "sha256": "3f8ae7b13a4fcb9ed2aa27e1efeb7a29ed3bdee3bef1cb0478042802c9dbed86"
+  },
+  "anti-patterns": {
+    "blocks": 14,
+    "sha256": "a1471ceb089fbae65bc2e9b59d95088adab76a4ecab1dc312b5f8de08b5e336a"
+  },
+  "atlas-finance-aa-pass-rate-and-rubric-score": {
+    "blocks": 8,
+    "sha256": "8ef200c10011ec238cd0bfd7dc7e50d7be2424d8649d6abbb2c74f2d3f12119f"
+  },
+  "audit-agent-facing-instructions-with-ablation-evaluations": {
+    "blocks": 17,
+    "sha256": "7dba573b830a22cca19431b341e2c2633890b41446c199010f6578b8f869431f"
+  },
+  "auditing-ai-benchmarks-with-traces": {
+    "blocks": 188,
+    "sha256": "84422b663e01f1dfeb596a1f38379211ba4f6cdea11fa500d03cb24c32a8d1b8"
+  },
+  "bb-durable-agent-harness": {
+    "blocks": 33,
+    "sha256": "634633ff59148479981f7a26bb8a80c4be7f42fbfb405c95ec3147ea50de707d"
+  },
+  "better-code": {
+    "blocks": 31,
+    "sha256": "2acb426481b1fd19165f381afbdbb6cfc1173745a8e80ba7fc9f590ce0b5fe83"
+  },
+  "building-effective-agents": {
+    "blocks": 120,
+    "sha256": "c3c0817efa7b935806bda21a557fecdedd44a2d147b6693b64ff802112f83e26"
+  },
+  "building-persistent-agents": {
+    "blocks": 246,
+    "sha256": "33ce58b8e1b45816b346ffb9de661e19713334d45d1d2c3ae94662b411836394"
+  },
+  "claude-code-evals-hill-climbing": {
+    "blocks": 10,
+    "sha256": "a4e583df8675a9939bb1e9eb565ab6199757bc190ff21e5789bea0583f6fa414"
+  },
+  "claude-code-team-artifacts": {
+    "blocks": 90,
+    "sha256": "a38a2249fde3edfdd23e170ef517dbe081e3d62435a416e47a53bd0a587cdb58"
+  },
+  "code-is-cheap": {
+    "blocks": 24,
+    "sha256": "a951b336e38b7a4455a933842d48cd74f8261d43871fb1c55723d63062a1102f"
+  },
+  "collective-failures-in-agent-teams": {
+    "blocks": 8,
+    "sha256": "719917f537713737ae429e10fc84ac387f0d738f7483d9ff797fd4c76aedaf64"
+  },
+  "copilot-fusion-coding-agent-index": {
+    "blocks": 6,
+    "sha256": "c28985f2429c3ba37c8b08a8bf68c4abf17533542523891de1738634f04f7f67"
+  },
+  "copilot-fusion-per-turn-model-routing": {
+    "blocks": 85,
+    "sha256": "1efc6b21b6b81dcf2701f680867bc522c75bc47ba3a2eb281d5fe472b8c6e12f"
+  },
+  "critical-thinking-when-agents-do-the-work": {
+    "blocks": 73,
+    "sha256": "c110f4bb7dc95f447b36d5ccf702ab6b16e01b260c48c61171d4ae89d05ed543"
+  },
+  "demystifying-evals-for-ai-agents": {
+    "blocks": 234,
+    "sha256": "a733554f5e938678bf4422b527e4086d5e913ee6a91bed58b4eee471342a1cc5"
+  },
+  "divergent-prototypes-with-agents": {
+    "blocks": 7,
+    "sha256": "842963faa76798ac676e2a4ce5fcf7f6737a12d927c7c08bac087ce98635a447"
+  },
+  "effective-context-engineering-for-ai-agents": {
+    "blocks": 66,
+    "sha256": "bdc8cf657f12bfd68ee05be4c112bd6e484d4f83963676f00a199821c29b66ac"
+  },
+  "effective-harnesses-for-long-running-agents": {
+    "blocks": 66,
+    "sha256": "522341e6838840be7177bd2cbf26826d0e4f9e460db8012d8b65b26c3fba4a3d"
+  },
+  "elad-gil-ai-acceleration-2027": {
+    "blocks": 112,
+    "sha256": "774fdcbc6912092aa8037165fb03900c0e5b4a0b17a14e0a0fb60aaeccf54065"
+  },
+  "engineering-practices-for-predictable-coding-agents": {
+    "blocks": 35,
+    "sha256": "44a0079fc192ce2a73557b4b56f6e97e5b841feaca078824e6dc0eed6698b492"
+  },
+  "first-run-the-tests": {
+    "blocks": 15,
+    "sha256": "a2fcafbf2c908d4221e00f99e787247b59e4450a9a6965c10773ab7fab8e0bca"
+  },
+  "gif-optimization": {
+    "blocks": 49,
+    "sha256": "0daf0b9f7c4ed7a1b2b8efb6024cd9c6a8ed3d1c618b81fcdaccd6c3294d5e3d"
+  },
+  "giving-grok-bot-a-voice": {
+    "blocks": 37,
+    "sha256": "a926a73c62aed85fc076d92346fc6e3c093c47b1d4851b7abbaefb89d92c8ba1"
+  },
+  "go-vs-rust": {
+    "blocks": 97,
+    "sha256": "638ea9ffe5ceea023703c2024e389f20bd5e330502e1ee6cb5d19011aa135ba9"
+  },
+  "gpt-6-2-sol-three-coding-agent-harnesses": {
+    "blocks": 6,
+    "sha256": "b82718c41e5c3f021d2ba7a6140184bd33524d3cc98344385f051c888053352e"
+  },
+  "gpt-6-3-astra-on-agent-arena-index": {
+    "blocks": 10,
+    "sha256": "7c616b01461e5408c431a64d22c212be0d6706079877ad7fc4210a8d5756b686"
+  },
+  "hoard-things-you-know-how-to-do": {
+    "blocks": 37,
+    "sha256": "5f4ce2693c8415586aea8d6f9d2225dc5ae4821bf24ec6af0f677238e8a35419"
+  },
+  "how-coding-agents-work": {
+    "blocks": 50,
+    "sha256": "d08003dd1f5c89b418611ddfce58636b14ff8143ec324ae73145bee26cbc4f38"
+  },
+  "how-to-get-dangerously-good-with-ai-agents": {
+    "blocks": 153,
+    "sha256": "ab8c68c03c88bc0af02f56c416c02331ecd7d605907cbd5a8acd8e64889d1b7f"
+  },
+  "how-we-built-intelligent-ui": {
+    "blocks": 63,
+    "sha256": "c1174379ca8ad5be73000c0aa7177efc864c14ab47ee63956ba13d43fac1f668"
+  },
+  "interactive-explanations": {
+    "blocks": 20,
+    "sha256": "8e67e337af13416c7d2c00b4b765cec6f5fb06188fe461c62fc607b4f2620e68"
+  },
+  "interactive-prototypes-before-agent-implementation": {
+    "blocks": 7,
+    "sha256": "bd4898e0efd62237877d6292b09af111d29afe95301653794dfae783d0a358e1"
+  },
+  "layerfs-shared-agent-filesystem-history": {
+    "blocks": 9,
+    "sha256": "c3e65e9f6b8a19300e007f9a5f53ea205da157bd17814109ebe298fa03883548"
+  },
+  "linear-walkthroughs": {
+    "blocks": 16,
+    "sha256": "377fb52df197677db54cbfac0072337b39ed13f2cb3bc88139bf689c0fc3b7c2"
+  },
+  "mazda-openai-automotive-design-astra": {
+    "blocks": 53,
+    "sha256": "98c34eb3c8e79ca8afe5b844a3c163d717b8d3804b31fc8c0269cc7a16412e5f"
+  },
+  "multi-agent-orchestrator-from-scratch-part-2": {
+    "blocks": 61,
+    "sha256": "4721883e8a48185ed7ad2160b7d987da353e819221c73dd64c2376b480a0dbb9"
+  },
+  "multi-agent-orchestrator-from-scratch": {
+    "blocks": 99,
+    "sha256": "02430a68866088695550d0e18990577dea5d87ea24c8900a4ac339d91e583d84"
+  },
+  "multi-agent-systems-and-concurrency-control": {
+    "blocks": 150,
+    "sha256": "6b8f45101cf6b5c7f13d82ac0040abc67c1d2623cef8531bb46bff4807321ff0"
+  },
+  "optimizing-ubers-agent-skills": {
+    "blocks": 121,
+    "sha256": "caaeacf014bb40f33a07b9ac45436a4d48ddf3471d3848d18586e6ea8d135537"
+  },
+  "perplexity-cli-critic-cost": {
+    "blocks": 8,
+    "sha256": "d99223f384d85f29025a22524f9a4360c422c9661d22f7db5dc6cfe2ce071339"
+  },
+  "perplexity-collaboration-beats-routing": {
+    "blocks": 233,
+    "sha256": "12ededc014aedbb70e5f7089d5c0e17ae3423dcadfd188087671b6dcaf211883"
+  },
+  "prompts": {
+    "blocks": 24,
+    "sha256": "cefd29c081870658c66ecfa4a17a0a599a0ee564d787b201344197b0f21cdd64"
+  },
+  "psival-long-horizon-personal-agent-evaluation": {
+    "blocks": 179,
+    "sha256": "ba4271339217331fefd7a5c538b5022858f405b9d89901b057ae8d87fbccddd5"
+  },
+  "red-green-tdd": {
+    "blocks": 10,
+    "sha256": "1975a8cb97ec44c29c0a5a295ddd14de51af52e9591d89cd8aec30ea9d48ea44"
+  },
+  "rethinking-claude-code-best-practices": {
+    "blocks": 321,
+    "sha256": "518ec5199ed62535541c47db122e48322e93047e5faf6ea2d98db4260503cad4"
+  },
+  "runtime-gpt-6-3-astra-embodied-first-exam": {
+    "blocks": 25,
+    "sha256": "eb64537cb91e4a4cead2234bba8a84348b903270a8ee9bc2a812048691164c26"
+  },
+  "scientific-agent-specialization-in-materials-simulation": {
+    "blocks": 16,
+    "sha256": "9af7f5844bbc35766be472b86b72bcf1b6b8533305d98368b755b0d3dfac5a69"
+  },
+  "subagents": {
+    "blocks": 49,
+    "sha256": "b732de11e6cfc33c972ab84a4e0f72e91aa4003a187f52827657828edfc95f29"
+  },
+  "ticketing-systems-for-agents": {
+    "blocks": 65,
+    "sha256": "45e82e4df39f6b9d9d73da1454ae699a236cd7b12ab15be7706dae2915e74d33"
+  },
+  "tinkerbench-agent-fine-tuning": {
+    "blocks": 108,
+    "sha256": "8c2ed1173164ac6e06e84d6df6ad0d5355ea3180c29950a056b9d77fccaaee35"
+  },
+  "two-frontiers-of-intelligence": {
+    "blocks": 27,
+    "sha256": "39fd9c8f9c370aef9c23168033c141b2f4e742e88ba02f70c5afdaec4561616f"
+  },
+  "uber-platform-behind-ai-built-apps": {
+    "blocks": 66,
+    "sha256": "b3775d6c92b80d0eb66294ecea140a7be7ff9e624bf498b0ade9a053ff45ed82"
+  },
+  "uber-swe-benchmark": {
+    "blocks": 127,
+    "sha256": "6fab35ff6e3f0462b6710a01e23fed36b7bb6536fc821371c5b96e2406c768e3"
+  },
+  "unhobbling-agent-harnesses": {
+    "blocks": 100,
+    "sha256": "ce798030f44e6038e267b0169cd225d1767cae713e337e53ec34010b7298399b"
+  },
+  "using-git-with-coding-agents": {
+    "blocks": 57,
+    "sha256": "ae74cf4a95089e40bdcdacb76e0ccecf7c6e5425c4b12751e3ab53d82bd92ff3"
+  },
+  "what-is-agentic-engineering": {
+    "blocks": 23,
+    "sha256": "792bcba5667d41591e64afdcddb6e9afb5095e01161388bcd3d4e08af869b2ab"
+  },
+  "workload-authorization-grant-agent-identity": {
+    "blocks": 22,
+    "sha256": "03be2c6316d097ecdc36a11549ac515904d621f19b2eef88c431c9a3a74b345d"
+  },
+  "your-ambition-is-your-agents-bottleneck": {
+    "blocks": 91,
+    "sha256": "21f8a5bde174cae228ec3fceb107bab302eff6bc24598dc885f25b7347fab355"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": "GPT-6.3 Astra 在 Agent Arena Index 的表现",
+  "author": "Arena.ai",
+  "original": "https://x.com/arena/status/2131844160198148415",
+  "blocks": [
+    "<p>真实场景的结果出来了！@OpenAI 的 GPT-6.3 Astra（Max）首次登上 Agent Arena Index 就排名第 2，与领先的 Claude Fable 5.2 的差距从 200 分缩小到仅 46 分。</p>",
+    "<p>在全球社区贡献的约 3,400 次真实智能体会话中，GPT-6.3 Astra 拿到 1,385 分，比 GPT-6.2 Astra 大幅提高 154 分（从第 13 升至第 2），超过 Claude Opus 5.5（1,361 分）和 Gemini 4 Neon（1,318 分）。</p>",
+    "<p>它在 Arena 的几项主要指数上表现都很强。</p>",
+    "<p>• 智能体综合指数第 2</p>",
+    "<p>• 编程指数第 2</p>",
+    "<p>• 工作指数第 2</p>",
+    "<p>• 多模态指数第 2</p>",
+    "<p>• 聊天指数第 5</p>",
+    "<p>GPT-6.3 Astra（Max）的每项任务成本中位数为 4.00 美元，也位于价格与性能的帕累托前沿。更多分析见后续串帖。</p>",
+    "<p>热烈祝贺 @OpenAI 团队发布这款表现亮眼的模型！</p>"
+  ]
+}

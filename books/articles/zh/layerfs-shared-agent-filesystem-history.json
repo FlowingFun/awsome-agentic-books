@@ -1,0 +1,16 @@
+{
+  "title": "LayerFS 如何让多个智能体共享文件历史",
+  "author": "Yifan Xu",
+  "original": "https://x.com/yifanxu_ephai/status/2131705629085499741",
+  "blocks": [
+    "<p>🚀 LayerFS 2.0 正式发布了！<a href=\"http://github.com/Ephemeral-AI-Lab/layerfs\" rel=\"noreferrer\" target=\"_blank\">http://github.com/Ephemeral-AI-Lab/layerfs</a></p>",
+    "<p>在 1.0 里，我们分享了关于智能体文件系统的六个想法。有些当时还只是承诺，2.0 把它们变成了现实。✨</p>",
+    "<p>🌐 真正去中心化的智能体。有了 PostgreSQL 存储库（Store），不同电脑上的智能体可以在同一个项目中工作，共享同一份历史记录。每个智能体的每次工具调用都会形成一次提交（Commit），同一分支（Branch）上的智能体能立即看到彼此的提交。⚔️ 冲突会在调用工具、执行提交的当下被发现。对于始终不应触发冲突的文件，可以用“最后写入者胜出”规则（.lww）。</p>",
+    "<p>💻 随处运行。1.0 只支持 Docker 🐳。2.0 新增了 Apple container 🍎 和 Lima 虚拟机，还能直接在 macOS 和 Linux 🐧 上原生运行工作区（Workspace），完全不用虚拟机。无论在哪，流程都是挂载 → 运行 → 提交 → 卸载。</p>",
+    "<p>🛟 持久且精简。SQLite 存储库能备份到 MinIO 或 Cloudflare R2 ☁️，所以笔记本电脑丢了也只要恢复备份。2.0 还支持空间压缩 🗜️，保留所有仍然可达的历史记录，回收任何分支都无法触及的数据占用的空间。</p>",
+    "<p>⚡ 临时工作区。📚 持久的共享历史。采用 MIT 许可开源。🧪 这是一个预发布版本，只要把一段提示词交给你的编程智能体就能安装。</p>",
+    "<p>GitHub 地址 <a href=\"http://github.com/Ephemeral-AI-Lab/layerfs\" rel=\"noreferrer\" target=\"_blank\">http://github.com/Ephemeral-AI-Lab/layerfs</a></p>",
+    "<p>官网 <a href=\"https://layerfs.ai/\" rel=\"noreferrer\" target=\"_blank\">https://layerfs.ai/</a></p>",
+    "<p>@sakurain_ai @tomorinQTAQ @songguotilamisu @molamaker11 @GymlinZhu @jiangkoumo_ @dingdongChic4</p>"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "我常用的提示词",
+  "author": "Simon Willison",
+  "original": "https://simonwillison.net/guides/agentic-engineering-patterns/prompts/",
+  "blocks": [
+    "<p>本指南的这一部分将不断更新我使用的提示词，并在适当的情况下将这些提示词链接到其他章节中。</p>",
+    "<h2>Artifacts</h2>",
+    "<p>我经常用 Claude 的 Artifacts 功能制作原型和小型 HTML 工具。使用 Artifacts 时，常规的 Claude 对话会用 HTML 和 JavaScript 构建应用，并直接在对话界面中显示。OpenAI 和 Gemini 也提供类似的功能，都叫 Canvas。</p>",
+    "<p>模型们喜欢使用 React 来实现这些功能。我不喜欢 React 需要额外的构建步骤，这让我无法将代码从 Artifact 复制并粘贴到其他静态托管环境中。因此，我使用 Claude 创建我的 Artifact，并为其指定以下自定义指令：</p>",
+    "<p>制作交互式产物时不要使用 React。始终用普通 HTML、原生 JavaScript 和 CSS，尽量减少依赖。CSS 用两个空格缩进，并这样开头。</p>",
+    "<pre>\n&lt;style&gt;\n* {\n  box-sizing: border-box;\n}\n</pre>",
+    "<p>输入框和多行文本框的字号应为 16px。始终首选 Helvetica 字体。JavaScript 用两个空格缩进，开头如下。</p>",
+    "<pre>\n&lt;script type=\"module\"&gt;\n// code in here should not be indented at the first level\n</pre>",
+    "<p>标题优先采用句首字母大写的格式。</p>",
+    "<h2>校对员</h2>",
+    "<p>我不允许大型语言模型为我撰写博客文章。我的原则是，任何表达观点或使用“我”这个代词的内容都必须由我亲自撰写。我允许大型语言模型来更新代码文档，但如果某些内容带有我的名字和个性特征的话，那么我就由自己来撰写。</p>",
+    "<p>我确实使用 LLM 来校对我发布的文本。这是我现在使用的校对提示词，我将其作为 Claude 项目中的自定义指令来使用。</p>",
+    "<p>你负责校对即将发布的帖子。请检查以下方面：1. 拼写错误和打字错误；2. 语法错误；3. 注意避免使用诸如“有趣的是 X，同样有趣的是 Y”这样的重复表述；4. 发现任何逻辑错误或事实错误；5. 标出那些需要加强的薄弱论点；6. 确保链接没有空白或占位符链接。</p>",
+    "<h2>图片替代文本</h2>",
+    "<p>我使用这个提示词与图片结合，来帮助编写无障碍设计中的替代文本初稿。</p>",
+    "<p>你可以为用户上传的任何图片添加替代文本。这种替代文本通常会被放在一个封闭的代码块中，以便于复制和粘贴。替代文本总是以单行格式呈现，因此可以在 Markdown 格式的图像中轻松使用。图片上的所有文本（适用于截图等场景）都必须完整保留。首先应该添加一段简短的说明，来描述图片本身的特性。</p>",
+    "<p>我通常会和 Claude Opus 一起使用这个工具，我发现它在生成替代文本方面表现得非常出色。它常常会自行做出编辑决策，比如只突出显示图表中最有趣的数字。</p>",
+    "<p>这些决定并不总是正确的。说明文字应该能够准确传达图片所表达的核心意义。我经常自己修改由这个提示词生成的内容，或者提供进一步的提示词，以指导内容的发展，或者剔除多余的信息。</p>",
+    "<p>有时候，我会将多张图片一起传递给同一个模型，因为这样模型可以通过参考第一张图片所传达的信息来描述后续图片的内容。</p>",
+    "<h2>播客精选内容</h2>",
+    "<p>在作为嘉宾参与播客节目后，我喜欢发布一篇博客文章，其中会引用一些对话中的精彩片段。我会先将播客的转录文本粘贴到 Claude 项目中，并设定以下自定义指令：</p>",
+    "<p>你会收到一个播客节目的文字记录。请找出其中最有趣的引语——那些能够最好地体现整体主题的引语，以及那些能够引入新观点或以特别清晰、引人入胜的方式表达观点的引语。只需用这些引语来回答即可；较长的引语也是可以的。</p>",
+    "<p>以下是粘贴了《人工智能的国情咨文》内容后的示例输出：我们已经突破了转折点，黑暗工厂正在出现，而自动化进程则由 Lenny Rachitsky 负责规划。</p>",
+    "<details class=\"references\"><summary>原文中的链接</summary><ul><li><a href=\"https://simonwillison.net/tags/podcast-appearances/\" rel=\"noreferrer\" target=\"_blank\">guest on a podcast</a></li><li><a href=\"https://claude.ai/share/713e7c9a-66cb-4c24-a9e2-028ad96ec23b\" rel=\"noreferrer\" target=\"_blank\">example output</a></li><li><a href=\"https://www.lennysnewsletter.com/p/an-ai-state-of-the-union\" rel=\"noreferrer\" target=\"_blank\">An AI state of the union: We've passed the inflection point, dark factories are coming, and automation timelines</a></li></ul></details>"
+  ],
+  "chapter": 16
+}

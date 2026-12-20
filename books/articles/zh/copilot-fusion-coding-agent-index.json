@@ -1,0 +1,13 @@
+{
+  "title": "Copilot Fusion 在编程智能体基准中的得分与成本",
+  "author": "Artificial Analysis",
+  "original": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+  "blocks": [
+    "<p>GitHub Copilot 中的 Copilot Fusion 以 60 分领跑 Artificial Analysis 编程智能体指数，每项任务的成本约为 Claude Code 中 Claude Opus 5.5 的三分之一。</p>",
+    "<p>Copilot Fusion 使用多个模型家族来编排请求，其中包括 Anthropic 和 OpenAI 的模型。在 GitHub Copilot CLI 中，Copilot Fusion（max）在编程智能体指数 v2.1 上拿到 60 分，比 Antigravity CLI 中的 Gemini 4 Neon（xhigh，59 分）高 1 分，比 Claude Code 中的 Claude Fable 5.2（xhigh，58 分）和采用 Claude Opus 5.5（max）与 GPT-6 Luna（high）组合的 Devin Fusion（58 分）高 2 分。</p>",
+    "<p>主要发现如下。</p>",
+    "<p>➤ 每项任务成本低于其他领先智能体。Copilot Fusion 以每项任务 4.13 美元的成本，位于编程智能体指数与单项任务成本的帕累托前沿。相比之下，Gemini 4 Neon（xhigh）为 6.86 美元，Devin Fusion 为 8.75 美元，Claude Code 中的 Claude Opus 5.5（max）为 12.61 美元。</p>",
+    "<p>➤ 领跑 Terminal-Bench 4.1。Copilot Fusion 在这项测试中得分为 71%，领先于 Claude Code 中的 Claude Opus 5.5（max，65%）和 Gemini 4 Neon（65%）。在 SWE-Atlas-QnA-AA 上，它拿到 63%，落后于 Devin Fusion（68%）和 Claude Code 中的 Claude Opus 5.5（max，66%）。在 FrontierCode 2.0 上，它拿到 46%，落后于 Claude Fable 5.2（xhigh，49%）。</p>",
+    "<p>➤ 词元用量约为 Claude Code 中 Opus 5.5 的一半。Copilot Fusion 每项任务使用 770 万个词元，Claude Code 中的 Claude Opus 5.5（max）为 1,590 万，Gemini 4 Neon（xhigh）为 1,380 万，Devin Fusion 为 1,240 万。</p>"
+  ]
+}

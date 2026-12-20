@@ -11,7 +11,7 @@
 | 书库首页 | [英文首页](https://flowingfun.github.io/awsome-agentic-books/) | [中文首页](https://flowingfun.github.io/awsome-agentic-books/zh.html) |
 | 全部文章 | [英文文章目录](https://flowingfun.github.io/awsome-agentic-books/articles.html) | [中文文章目录](https://flowingfun.github.io/awsome-agentic-books/articles-zh.html) |
 
-可以从首页浏览书籍、指南和精选文章，也可以在完整文章目录中按主题查找。书库提供原文入口，有简体中文版时也会标注，部分译本可在站内阅读。
+可以从首页浏览书籍、指南和精选文章，也可以在完整文章目录中按主题查找。中文目录点击标题即可阅读中文正文，英文目录保留原文和中文版入口。书库也收录了[《智能体工程实践模式》的 16 个已译章节](https://flowingfun.github.io/awsome-agentic-books/reading/patterns.html)。
 
 ## 本地构建与预览
 

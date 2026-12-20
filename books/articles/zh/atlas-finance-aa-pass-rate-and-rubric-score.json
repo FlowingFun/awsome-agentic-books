@@ -1,0 +1,15 @@
+{
+  "title": "ATLAS-Finance-AA：金融建模得分与通过率",
+  "author": "Artificial Analysis",
+  "original": "https://x.com/ArtificialAnlys/status/2132551570894344620",
+  "blocks": [
+    "<p>我们与 Handshake AI 联合推出 ATLAS-Finance-AA，测试智能体在模拟公司里搭建投行财务模型的能力。</p>",
+    "<p>我们选取了最新更新的公开任务中的 50 项，再加上仅 Artificial Analysis 和 Handshake AI 掌握、专门留作测试的 50 项非公开任务。每项任务都由资深投行人士根据亲身参与的交易设计。智能体需要在公司的邮件、聊天记录和文件中找出任务说明和原始资料，然后在 Excel 中建模。</p>",
+    "<p>主要发现如下。</p>",
+    "<p>➤ GPT-6.3 Astra 的通过率最高。@OpenAI 的 GPT-6.3 Astra（max）在 29.3% 的尝试中通过，领先于 @AnthropicAI 的 Claude Fable 5.2（max，24.7%）和 Claude Opus 5.5（max，24.0%），以及 @GoogleDeepMind 的 Gemini 4 Neon（xhigh，23.3%）。</p>",
+    "<p>➤ 模型能做对大部分工作，却很少通过。通过要求所有关键检查均正确，且没有任何扣罚。评分表得分则表示一次尝试获得的分值占总权重的比例。GPT-6.3 Astra 的平均评分表得分为 73.6%，通过率却只有 29.3%。100 项任务中有 43 项没有任何模型通过。</p>",
+    "<p>➤ 模型能做好展示，在财务分析上却有困难。</p>",
+    "<p>➤ 表现最好的模型把更大比例的工具调用用在公司应用里，用在代码上的比例较小。</p>",
+    "<p>感谢 @joinHandshakeAI 和 ATLAS-Finance 团队与我们合作，把这项评估带到 Artificial Analysis！</p>"
+  ]
+}

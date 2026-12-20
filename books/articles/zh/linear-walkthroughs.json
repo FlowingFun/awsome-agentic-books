@@ -1,0 +1,24 @@
+{
+  "title": "按顺序讲解代码",
+  "author": "Simon Willison",
+  "original": "https://simonwillison.net/guides/agentic-engineering-patterns/linear-walkthroughs/",
+  "blocks": [
+    "<p>有时候，让编程智能体为你提供代码库的结构化讲解是非常有用的。</p>",
+    "<p>也许你需要熟悉一些现有的代码；或者，也许是你自己编写的代码，而你已经忘记了其中的细节。又或者，你可能自己编写了整个系统，想要了解其实际的工作机制。</p>",
+    "<p>拥有正确智能体执行框架的前沿模型能够构建详细的流程说明，帮助你理解代码的运作方式。</p>",
+    "<h2>一个使用 Showboat 和 Present 的示例</h2>",
+    "<p>我最近在 Mac 上使用 Claude Code 和 Opus 4.6 开发了一个基于 SwiftUI 的幻灯片演示应用程序。</p>",
+    "<p>我当时讲的是 2025 年 11 月到 2026 年 2 月之间前沿模型取得的进展。我喜欢在演讲里至少安排一个巧思，制造一个 STAR 时刻，也就是“让听众永远记住的东西”（Something They’ll Always Remember）。这次，我决定在演讲最后揭晓，播放幻灯片的机制本身就是氛围编程能做到什么的一个例子。</p>",
+    "<p>我把代码发布到了 GitHub 上，然后才意识到我其实根本不知道这段代码究竟是如何运作的——我完全是凭空创造出了这个东西（此处为部分文字记录），完全没有考虑过自己所编写的代码究竟能发挥什么作用。</p>",
+    "<p>于是，我启动了一个新的 Claude Code 实例，将其指向我的代码仓库，然后提示道：</p>",
+    "<p>先阅读源代码，然后规划一个详细的代码流程，了解其运作原理。接着运行“uvx showboat –help”来学习如何使用 showboat。在代码仓库中创建名为 walkthrough.md 的文件，并利用 showboat 来生成该文件的内容。在文件中使用 showboat note 进行注释说明，同时使用 showboat exec，以及 sed、grep 或 cat 等工具来插入你提到的代码片段。</p>",
+    "<p>我开发 Showboat 是为了帮助编程智能体编写文档，展示自己的工作。这里可以看到 showboat --help 的输出，它专门为模型提供使用这个工具所需的全部信息。</p>",
+    "<p>“showboat note”命令会将 Markdown 格式的内容添加到文档中。“showboat exec”命令则接受一个 shell 命令，执行该命令后，会将该命令及其输出结果一并添加到文档中。</p>",
+    "<p>通过告诉 Claude Code 使用 “sed 或 grep 或 cat，或者任何你需要用来包含代码片段的工具”，我确保了 Claude Code 不会手动将代码片段复制到文档中，因为那样可能会导致幻觉或错误的发生。</p>",
+    "<p>这个方法非常有效。这是 Claude Code 使用 Showboat 创建的文件，该文件详细介绍了所有的 six .swift 文件，并清晰地解释了代码的工作原理，非常实用。</p>",
+    "<p>通过阅读这份文档，我了解了很多关于 SwiftUI 应用程序的架构信息，同时也掌握了关于 Swift 语言的一些重要细节。</p>",
+    "<p>如果你担心大型语言模型可能会降低你学习新技能的速度，我强烈建议采用这样的模式。即使是一个大约 40 分钟的时间来编写的小项目，也可以成为探索新领域、掌握一些有趣新技巧的机会。</p>",
+    "<details class=\"references\"><summary>原文中的链接</summary><ul><li><a href=\"https://simonwillison.net/2026/Feb/25/present/\" rel=\"noreferrer\" target=\"_blank\">vibe coded a SwiftUI slide presentation app</a></li><li><a href=\"https://simonwillison.net/2019/Dec/10/better-presentations/\" rel=\"noreferrer\" target=\"_blank\">STAR moment</a></li><li><a href=\"https://github.com/simonw/present\" rel=\"noreferrer\" target=\"_blank\">to GitHub</a></li><li><a href=\"https://gisthost.github.io/?bfbc338977ceb71e298e4d4d5ac7d63c\" rel=\"noreferrer\" target=\"_blank\">partial transcript here</a></li><li><a href=\"https://github.com/simonw/showboat\" rel=\"noreferrer\" target=\"_blank\">Showboat</a></li><li><a href=\"https://github.com/simonw/showboat/blob/main/help.txt\" rel=\"noreferrer\" target=\"_blank\">showboat --help output here</a></li><li><a href=\"https://github.com/simonw/present/blob/main/walkthrough.md\" rel=\"noreferrer\" target=\"_blank\">document Claude Code created with Showboat</a></li></ul></details>"
+  ],
+  "chapter": 12
+}

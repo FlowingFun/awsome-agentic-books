@@ -1,4 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="#29496a"/>
-  <path d="M16 10.5C13.2 8.7 9.7 8.3 6 9.4v12.4c3.7-1.1 7.2-.7 10 1.1 2.8-1.8 6.3-2.2 10-1.1V9.4c-3.7-1.1-7.2-.7-10 1.1Zm0 0v12.4" fill="none" stroke="#fbfaf7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="jade" x1=".16" y1="0" x2=".78" y2="1">
+      <stop stop-color="#39ad99"/>
+      <stop offset=".52" stop-color="#188679"/>
+      <stop offset="1" stop-color="#0c5756"/>
+    </linearGradient>
+    <linearGradient id="fold">
+      <stop stop-color="#9cdec9"/>
+      <stop offset=".54" stop-color="#d1f2e4"/>
+      <stop offset="1" stop-color="#f2fff7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#jade)"/>
+  <path fill="#064948" d="M8 22q14-2 24 5 10-7 24-5v28q-13-2-24 4-11-6-24-4z"/>
+  <path fill="#78c5ae" d="M8 19q14-1 24 6 10-7 24-6v28q-13-1-24 5-11-6-24-5z"/>
+  <path fill="#fffcf2" d="M13 12q11 0 18 8v30q-6-7-18-9z"/>
+  <path fill="url(#fold)" d="M51 12q-11 0-18 8v30q6-7 18-9z"/>
+  <path fill="#10665c" d="M31 20h2v30l-1 2-1-2z"/>
 </svg>

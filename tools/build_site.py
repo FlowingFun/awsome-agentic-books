@@ -207,19 +207,27 @@ def verify_links(output):
     return len(known)
 
 
-def add_touch_icons(output):
+def add_site_metadata(output):
     """Use project-relative URLs so iOS can find the icon from deep links too."""
-    icon = output / 'apple-touch-icon.png'
     for file in output.rglob('*.html'):
         html = file.read_text(encoding='utf-8')
         head, end, body = html.partition('</head>')
         if not end:
             raise ValueError(f'{file}: missing closing head tag')
-        if 'rel="apple-touch-icon"' in head:
-            continue
-        href = Path(os.path.relpath(icon, file.parent)).as_posix()
-        link = f'<link rel="apple-touch-icon" sizes="180x180" href="{href}">'
-        file.write_text(f'{head}{link}\n{end}{body}', encoding='utf-8')
+        root = Path(os.path.relpath(output, file.parent)).as_posix()
+        prefix = '' if root == '.' else root + '/'
+        # Keep the same favicon on library pages and upstream book templates.
+        head = re.sub(r'<link\b[^>]*\brel="icon"[^>]*>', '', head)
+        links = [
+            '<meta name="color-scheme" content="light dark">',
+            '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">',
+            '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">',
+            f'<link rel="icon" type="image/svg+xml" href="{prefix}book-icon.svg?v=jade">',
+            f'<link rel="apple-touch-icon" sizes="180x180" href="{prefix}apple-touch-icon.png?v=jade">',
+        ]
+        if 'data-md-component="palette"' in body:
+            links.append(f'<script defer src="{prefix}mage-theme.js"></script>')
+        file.write_text(head + '\n'.join(links) + '\n' + end + body, encoding='utf-8')
 
 
 def build(output):
@@ -259,7 +267,7 @@ def build(output):
     build_agentic_system(output)
     build_macro_evals(output)
     build_articles(output)
-    add_touch_icons(output)
+    add_site_metadata(output)
     upstream_issues = verify_links(output)
     print(f'{progress}；{len(raw) - len(articles)} 个原始静态资源；'
           f'{upstream_issues} 个原书已有的无效锚点，未新增。')

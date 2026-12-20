@@ -13,11 +13,11 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --canvas: #1a1c21;
-    --display: #25282e;
-    --ink: #f1eee8;
-    --muted: #b8bcc5;
-    --rule: #42454e;
+    --canvas: #141414;
+    --display: #232323;
+    --ink: #efefef;
+    --muted: #b9b9b9;
+    --rule: #393939;
     --accent: #a9c8f0;
     --key-ink: #172436;
   }
@@ -373,7 +373,7 @@ body {
 .volume .header:hover { text-decoration: underline; }
 .volume-pagination { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; border-block: 1px solid var(--rule); padding: 1rem 0; margin-top: 2rem; }
 .volume-credit { margin-top: 1rem; color: var(--muted); font-size: 0.85rem; }
-.reading-page pre.mermaid { background: #faf9f5; color: #23272f; }
+.reading-page pre.mermaid { background: var(--display); color: var(--ink); }
 .volume .mermaid svg { display: block; height: auto; max-width: 100%; margin: 0 auto; }
 
 @media (max-width: 53rem) {
@@ -399,4 +399,10 @@ body {
   .book-display figure { width: min(75%, 15rem); }
   .book-record { margin-top: 0; }
   .book-record dd { font-size: 0.78rem; }
+}
+
+/* The bundled Mermaid renderer uses a fixed neutral palette. */
+.reading-page pre.mermaid svg { background: white; }
+@media (prefers-color-scheme: dark) {
+  .reading-page pre.mermaid svg { filter: invert(.92); }
 }

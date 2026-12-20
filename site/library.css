@@ -170,7 +170,7 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
   content: "";
   width: 1.45rem;
   height: 1.45rem;
-  background: center / contain no-repeat url("book-icon.svg?v=jade");
+  background: center / contain no-repeat url("book-icon.svg?v=sand");
 }
 
 .with-cover {

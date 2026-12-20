@@ -1,0 +1,30 @@
+html {
+  color-scheme: dark;
+  color: #efefef;
+  background: #141414;
+  --muted: #b9b9b9;
+  --line: #393939;
+  --surface: #212121;
+  --control: #2b2b2b;
+}
+nav { background: #141414f5; box-shadow: 0 1px var(--line); }
+.progress { background: #ededed; }
+.outline, .stage, .box, pre, .scroll-table th { background: var(--surface); }
+.outline a { color: var(--muted); border-color: var(--line); }
+.outline a:hover, .outline [aria-current] { color: #fff; border-color: currentColor; }
+button, .jump a { background: var(--control); }
+button:hover, .font:hover, .menu:hover, .jump a:hover { background: #393939; }
+.tools .source, button[aria-pressed=true], .sample button, .sale button:first-child {
+  color: #171717;
+  background: #f5f5f5;
+}
+.sky {
+  background: radial-gradient(ellipse at 0 15%, #233955, transparent 50%),
+              radial-gradient(ellipse at 95% 20%, #1a423a, transparent 45%),
+              linear-gradient(125deg, #1b1b21, #38293a 62%, #413222);
+}
+.output p { color: #ddd; }
+.output p:last-child { color: var(--muted); }
+blockquote, aside { border-color: #555; }
+ins { background: #174731; }
+del { background: #622e35; }

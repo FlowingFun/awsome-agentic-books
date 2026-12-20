@@ -340,30 +340,3 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
   .topic-controls { width: 100%; justify-content: space-between; }
   .directory-toolbar { margin-bottom: 1.5rem; }
 }
-
-@media (prefers-color-scheme: dark) {
-  :root, .home {
-    --paper: #141414;
-    --ink: #f5f5f5;
-    --quiet: #b9b9b9;
-    --feature: #232323;
-    --rule: #393939;
-    --control: #2b2b2b;
-  }
-
-  .with-cover { background: var(--feature); }
-  .feature-copy p { color: #d9d9d9; }
-  .feature-links .feature-primary { background: var(--ink); color: var(--paper); }
-  .feature-links .feature-primary:hover { background: #ddd; }
-  .feature-cover { background: #302923; }
-  .feature-cover::before { opacity: .32; }
-  .feature-cover img { filter: brightness(.88); }
-  .article-art { filter: brightness(.8) saturate(.92); }
-  .book-art { background: color-mix(in srgb, var(--field) 15%, var(--paper)); }
-  .github-link img, .publisher-logo { filter: brightness(0) invert(.92); }
-  .article-index-link a, .topic-controls select { background-color: var(--control); }
-  .topic-controls select {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3 6 5 5 5-5' fill='none' stroke='%23eee' stroke-width='1.6'/%3E%3C/svg%3E");
-  }
-  .topic-controls select:hover, .article-index-link a:hover { background-color: #373737; }
-}

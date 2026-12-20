@@ -10,19 +10,6 @@
   --serif: "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, Georgia, serif;
   color-scheme: light dark;
 }
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --canvas: #141414;
-    --display: #232323;
-    --ink: #efefef;
-    --muted: #b9b9b9;
-    --rule: #393939;
-    --accent: #a9c8f0;
-    --key-ink: #172436;
-  }
-}
-
 *, *::before, *::after { box-sizing: border-box; }
 
 body {
@@ -403,6 +390,3 @@ body {
 
 /* The bundled Mermaid renderer uses a fixed neutral palette. */
 .reading-page pre.mermaid svg { background: white; }
-@media (prefers-color-scheme: dark) {
-  .reading-page pre.mermaid svg { filter: invert(.92); }
-}

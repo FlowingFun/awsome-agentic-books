@@ -85,7 +85,7 @@ def build_macro_evals(output):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>智能体系统的整体评估 · OpenAI Cookbook 中文译文</title>
-<link rel="stylesheet" href="../../styles.css?v=theme-1">
+<link rel="stylesheet" href="../../styles.css?v=theme-2">
 <script defer src="../../reader.js"></script>
 </head>
 <body class="volume">

@@ -182,7 +182,7 @@ def build_volume(target, groups, titles, *, volume, title, status, ordered_toc=T
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{titles[slug]} · {title}</title>
-<link rel="stylesheet" href="{styles}?v=theme-1">
+<link rel="stylesheet" href="{styles}?v=theme-2">
 <script defer src="{reader}"></script>
 {diagram_scripts}
 </head>

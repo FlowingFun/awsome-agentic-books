@@ -1,0 +1,10 @@
+:root {
+  --canvas: #141414;
+  --display: #232323;
+  --ink: #efefef;
+  --muted: #b9b9b9;
+  --rule: #393939;
+  --accent: #a9c8f0;
+  --key-ink: #172436;
+}
+.reading-page pre.mermaid svg { filter: invert(.92); }

@@ -220,13 +220,22 @@ def add_site_metadata(output):
         head = re.sub(r'<link\b[^>]*\brel="icon"[^>]*>', '', head)
         links = [
             '<meta name="color-scheme" content="light dark">',
-            '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">',
-            '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#141414">',
+            '<meta name="theme-color" data-scheme="light" media="(prefers-color-scheme: light)" content="#ffffff">',
+            '<meta name="theme-color" data-scheme="dark" media="(prefers-color-scheme: dark)" content="#141414">',
             f'<link rel="icon" type="image/svg+xml" href="{prefix}book-icon.svg?v=skybot">',
             f'<link rel="apple-touch-icon" sizes="180x180" href="{prefix}apple-touch-icon.png?v=skybot">',
         ]
-        if 'data-md-component="palette"' in body:
-            links.append(f'<script defer src="{prefix}mage-theme.js"></script>')
+        # A media attribute preserves system appearance even without JavaScript.
+        if 'data-md-component="palette"' not in body:
+            sheet = re.search(r'href="([^"]*?(?:library|article|styles))\.css(?:\?[^"]*)?"', head)
+            if not sheet:
+                raise ValueError(f'{file}: missing theme stylesheet')
+            links.append(f'<link rel="stylesheet" data-dark href="{sheet[1]}-dark.css" '
+                         'media="(prefers-color-scheme: dark)">')
+        links.extend([
+            f'<link rel="stylesheet" href="{prefix}theme.css">',
+            f'<script src="{prefix}theme.js"></script>',
+        ])
         file.write_text(head + '\n'.join(links) + '\n' + end + body, encoding='utf-8')
 
 

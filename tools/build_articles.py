@@ -21,7 +21,7 @@ def render(title, author, original, body, back, label, footer='', *, alternate, 
     if english:
         edition = 'Unofficial English translation' if chinese_original else 'English original'
         source_label = 'Source'
-    brand = 'Agent Atlas' if english else '智能体星图'
+    brand = 'Agent Library' if english else '智能体文库'
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>

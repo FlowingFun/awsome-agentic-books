@@ -1,0 +1,16 @@
+{
+  "title": "How LayerFS shares filesystem history across agents",
+  "author": "Yifan Xu",
+  "original": "https://x.com/yifanxu_ephai/status/2131705629085499741",
+  "blocks": [
+    "<p>🚀 LayerFS 2.0 is officially released!!!  <a href=\"http://github.com/Ephemeral-AI-Lab/layerfs\">http://github.com/Ephemeral-AI-Lab/layerfs</a></p>",
+    "<p>In 1.0 we shared six ideas for agent filesystems. Some were only promises. 2.0 makes them real. ✨</p>",
+    "<p>🌐 Decentralized agents, for real: with a PostgreSQL Store, agents on different computers work in one project and share one history. Every tool call from every agent becomes a Commit, and agents on the same Branch see each other's Commits at once. ⚔️ Conflicts are caught at tool-call time, right at Commit, and a last-writer-wins rule (.lww) covers the files that should never conflict.</p>",
+    "<p>💻 Run anywhere: 1.0 had only Docker 🐳. 2.0 adds Apple container 🍎 and Lima VMs, and runs Workspaces natively on macOS and Linux 🐧, with no VM at all. Same mount → run → commit → unmount, everywhere.</p>",
+    "<p>🛟 Durable and lean: SQLite Stores back up to MinIO or Cloudflare R2 ☁️, so a lost laptop is just a restore. And 2.0 compacts 🗜️: it keeps all live history and reclaims the bytes no Branch can reach.</p>",
+    "<p>⚡ Ephemeral Workspaces. 📚 Durable shared history. Open source, MIT. 🧪 This is a pre-release; install it by handing your coding agent one prompt </p>",
+    "<p>GitHub:  <a href=\"http://github.com/Ephemeral-AI-Lab/layerfs\">http://github.com/Ephemeral-AI-Lab/layerfs</a><br>Website: <a href=\"https://layerfs.ai/\">https://layerfs.ai/</a></p>",
+    "<p>@sakurain_ai @tomorinQTAQ @songguotilamisu @molamaker11 @GymlinZhu  @jiangkoumo_ @dingdongChic4</p>",
+    "<video playsinline controls preload=\"none\" poster=\"https://pbs.twimg.com/amplify_video_thumb/2131664041345269760/img/sEp63X6knUeYHfpc.jpg\" src=\"https://video.twimg.com/amplify_video/2131664041345269760/vid/avc1/960x544/296Yy-F1eN5PSSiM.mp4?tag=29\"></video>"
+  ]
+}

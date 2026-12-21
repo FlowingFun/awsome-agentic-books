@@ -1,0 +1,16 @@
+{
+  "title": "First run the tests",
+  "author": "Simon Willison",
+  "original": "https://simonwillison.net/guides/agentic-engineering-patterns/first-run-the-tests/",
+  "blocks": [
+    "<p>Automated tests are no longer optional when working with coding agents.</p>",
+    "<p>The old excuses for not writing them - that they're time consuming and expensive to constantly rewrite while a codebase is rapidly evolving - no longer hold when an agent can knock them into shape in just a few minutes.</p>",
+    "<p>They're also <em>vital</em> for ensuring AI-generated code does what it claims to do.  If the code has never been executed it's pure luck if it actually works when deployed to production.</p>",
+    "<p>Tests are also a great tool to help get an agent up to speed with an existing codebase. Watch what happens when you ask Claude Code or similar about an existing feature - the chances are high that they'll find and read the relevant tests.</p>",
+    "<p>Agents are already biased towards testing, but the presence of an existing test suite will almost certainly push the agent into testing new changes that it makes.</p>",
+    "<p>Any time I start a new session with an agent against an existing project I'll start by prompting a variant of the following:\n<div>First run the tests</div>\nFor my Python projects I have <a href=\"https://til.simonwillison.net/uv/dependency-groups\">pyproject.toml set up</a> such that I can prompt this instead:\n<div>Run \"uv run pytest\"</div>\nThese four word prompts serve several purposes:</p>",
+    "<ol>\n<li>It tells the agent that there is a test suite and forces it to figure out how to run the tests. This makes it almost certain that the agent will run the tests in the future to ensure it didn't break anything.</li>\n<li>Most test harnesses will give the agent a rough indication of how many tests they are. This can act as a proxy for how large and complex the project is, and also hints that the agent should search the tests themselves if they want to learn more.</li>\n<li>It puts the agent in a testing mindset. Having run the tests it's natural for it to then expand them with its own tests later on.</li>\n</ol>",
+    "<p>Similar to <a href=\"red-green-tdd-en.html\">\"Use red/green TDD\"</a>, \"First run the tests\" provides a four word prompt that encompasses a substantial amount of software engineering discipline that's already baked into the models.</p>"
+  ],
+  "chapter": 10
+}

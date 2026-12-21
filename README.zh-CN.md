@@ -4,7 +4,7 @@
 
 精选关于构建、运行和评估 AI 智能体的在线书籍、指南和技术文章。网站默认打开英文首页，可切换到简体中文。
 
-中英文目录和首页精选的文章标题、封面均直达站内中文全文，阅读页保留原文出处。
+从英文目录和首页精选进入站内英文全文，从中文入口进入中文全文。阅读页可切换同一篇文章的中英文版本，并保留原文出处。
 
 ## 在线阅读
 
@@ -13,7 +13,7 @@
 | 书库首页 | [英文首页](https://flowingfun.github.io/awsome-agentic-books/) | [中文首页](https://flowingfun.github.io/awsome-agentic-books/zh.html) |
 | 全部文章 | [英文文章目录](https://flowingfun.github.io/awsome-agentic-books/articles.html) | [中文文章目录](https://flowingfun.github.io/awsome-agentic-books/articles-zh.html) |
 
-可以从首页浏览书籍、指南和精选文章，也可以在完整文章目录中按主题查找。中文目录点击标题即可阅读中文正文，英文目录保留原文和中文版入口。书库也收录了[《智能体工程实践模式》的 16 个已译章节](https://flowingfun.github.io/awsome-agentic-books/reading/patterns.html)。
+可以从首页浏览书籍、指南和精选文章，也可以在完整文章目录中按主题查找。书库也收录了[《智能体工程实践模式》的 16 个已译章节](https://flowingfun.github.io/awsome-agentic-books/reading/patterns.html)。
 
 ## 本地构建与预览
 

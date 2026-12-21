@@ -1,0 +1,10 @@
+{
+  "title": "Prototyping complex projects before building with agents",
+  "author": "Thariq Shihipar",
+  "original": "https://x.com/trq212/status/2132202069406994826",
+  "blocks": [
+    "<p>I think the best way to build complex new projects with agents is to:</p>",
+    "<p>- write a detailed spec, ask the model to interview you<br>- make interactive html mockups that cover the core flows, design, etc (iterate until it feels good)<br>- give the agent that context and break down the work,  build it piece by piece<br>- iterate as needed<br>- if you end up diverging too much, throw it out and start again with the new information you've learned</p>",
+    "<p>one shotting from a spec (or even worse, a prompt) is still bad, and I usually regret it, even if the models can do it</p>"
+  ]
+}

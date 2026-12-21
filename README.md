@@ -4,7 +4,7 @@
 
 A curated library of online books, guides, and engineering articles about building, operating, and evaluating AI agents. The site opens in English by default and has a Simplified Chinese edition.
 
-Article titles and covers in both languages open the full Chinese text on this site. Source links are available on each reading page.
+Titles and covers open the full article in the language of the page. Use the reader’s language switch to open the same article in English or Chinese. Each edition links to its source.
 
 ## Read online
 
@@ -13,7 +13,7 @@ Article titles and covers in both languages open the full Chinese text on this s
 | Library home | [English home](https://flowingfun.github.io/awsome-agentic-books/) | [中文首页](https://flowingfun.github.io/awsome-agentic-books/zh.html) |
 | All articles | [English article directory](https://flowingfun.github.io/awsome-agentic-books/articles.html) | [中文文章目录](https://flowingfun.github.io/awsome-agentic-books/articles-zh.html) |
 
-Start with the books, guides, and featured articles on the homepage, or browse the full article directory by topic. Open a Chinese title to read the Chinese text. The English directory links to the original and the Chinese edition. The library also hosts [16 translated chapters of Agentic Engineering Patterns](https://flowingfun.github.io/awsome-agentic-books/reading/patterns.html).
+Start with the books, guides, and featured articles on the homepage, or browse the full article directory by topic. The library also hosts [16 translated chapters of Agentic Engineering Patterns](https://flowingfun.github.io/awsome-agentic-books/reading/patterns.html).
 
 ## Build and preview locally
 

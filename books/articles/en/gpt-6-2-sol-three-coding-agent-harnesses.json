@@ -1,0 +1,12 @@
+{
+  "title": "GPT-6.2 Sol across three coding agent harnesses",
+  "author": "Paweł Huryn",
+  "original": "https://x.com/PawelHuryn/status/2129898380646027420",
+  "blocks": [
+    "<p>Microsoft says their new harness, Freehand, is built for frontier models. I tested it on GPT-6.2 Sol (high). It still crushed Codex.</p>",
+    "<p>2 repos, 105 replanted bugs. Find and fix what you can. 3 runs each:</p>",
+    "<p>- Freehand: 56.0, $3.07 a run, 21 min<br>- Codex CLI: 49.7, $4.14 a run, 42 min<br>- Mini Harness (mine): 45.3, $4.70 a run, 17 min</p>",
+    "<p>6 more bugs than OpenAI's harness, in half the time, for less money.</p>",
+    "<img loading=\"lazy\" alt=\"\" src=\"https://pbs.twimg.com/media/HY7rSCwXoAAZda9.jpg?name=orig\">"
+  ]
+}

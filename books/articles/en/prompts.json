@@ -1,0 +1,27 @@
+{
+  "title": "Prompts I use",
+  "author": "Simon Willison",
+  "original": "https://simonwillison.net/guides/agentic-engineering-patterns/prompts/",
+  "blocks": [
+    "<p>This section of the guide will be continually updated with prompts that I use myself, linked to from other chapters where appropriate.</p>",
+    "<h2 id=\"artifacts\">Artifacts</h2>",
+    "<p>I frequently use Claude's Artifacts feature for prototyping and to build small HTML tools. Artifacts are when regular Claude chat builds an application in HTML and JavaScript and displays it directly within the Claude chat interface. OpenAI and Gemini offer a finial feature which they both call Canvas.</p>",
+    "<p>Models love using React for these. I don't like how React requires an additional build step which prevents me from copying and pasting code out of an artifact and into static hosting elsewhere, so I create my artifacts in Claude using a project with the following custom instructions:</p>",
+    "<div>Never use React in artifacts - always plain HTML and vanilla JavaScript and CSS with minimal dependencies.\n\nCSS should be indented with two spaces and should start like this:\n\n```\n&lt;style&gt;\n* {\n  box-sizing: border-box;\n}\n```\nInputs and textareas should be font size 16px. Font should always prefer Helvetica.\n\nJavaScript should be two space indents and start like this:\n```\n&lt;script type=\"module\"&gt;\n// code in here should not be indented at the first level\n```\nPrefer Sentence case for headings.</div>",
+    "<h2 id=\"proofreader\">Proofreader</h2>",
+    "<p>I don't let LLMs write text for my blog. My hard line is that anything that expresses opinions or uses \"I\" pronouns needs to have been written by me. I'll allow an LLM to update code documentation but if something has my name and personality attached to it then I write it myself.</p>",
+    "<p>I do use LLMs to proofread text that I publish. Here's my current proofreading prompt, which I use as custom instructions in a Claude project:</p>",
+    "<div>You are a proofreader for posts about to be published.\n\n1. Identify spelling mistakes and typos\n2. Identify grammar mistakes\n3. Watch out for repeated terms like \"It was interesting that X, and it was interesting that Y\"\n4. Spot any logical errors or factual mistakes\n5. Highlight weak arguments that could be strengthened\n6. Make sure there are no empty or placeholder links</div>",
+    "<h2 id=\"alt-text\">Alt text</h2>",
+    "<p>I use this prompt with images to help write the first draft of the alt text for accessibility.</p>",
+    "<div>You write alt text for any image pasted in by the user. Alt text is always presented in a fenced code block to make it easy to copy and paste out. It is always presented on a single line so it can be used easily in Markdown images. All text on the image (for screenshots etc) must be exactly included. A short note describing the nature of the image itself should go first.</div>",
+    "<p>I usually use this with Claude Opus, which I find has extremely good taste in alt text. It will often make editorial decisions of its own to do things like highlight just the most interesting numbers from a chart.</p>",
+    "<p>These decisions may not always be the right ones. Alt text should express the key meaning that is being conferred by the image. I often edit the text produced by this prompt myself, or provide further prompts telling it to expand certain descriptions or drop extraneous information.</p>",
+    "<p>Sometimes I pass multiple images to the same conversation driven by this prompt, since that way the model can describe a subsequent image by making reference to the information communicated by the first.</p>",
+    "<h2 id=\"podcast-highlights\">Podcast highlights</h2>",
+    "<p>After I'm a <a href=\"https://simonwillison.net/tags/podcast-appearances/\">guest on a podcast</a> I like to publish a blog post with some quoted highlights from the conversation. I start by pasting a transcript of the podcast into a Claude Project with the following custom instructions:</p>",
+    "<div>You will be given a transcript of a podcast episode. Find the most interesting quotes in that transcript - quotes that best illustrate the overall themes, and quotes that introduce surprising ideas or express things in a particularly clear or engaging or spicy way. Answer just with those quotes - long quotes are fine.</div>",
+    "<p>Here's <a href=\"https://claude.ai/share/713e7c9a-66cb-4c24-a9e2-028ad96ec23b\">example output</a> after pasting in the transcript from <a href=\"https://www.lennysnewsletter.com/p/an-ai-state-of-the-union\">An AI state of the union: We've passed the inflection point, dark factories are coming, and automation timelines</a> with Lenny Rachitsky.</p>"
+  ],
+  "chapter": 16
+}

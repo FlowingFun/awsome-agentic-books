@@ -1,4 +1,4 @@
-"""Publish the Chinese reading edition of the MIT-licensed Cookbook notebook."""
+"""Publish both reading editions of the MIT-licensed Cookbook notebook."""
 from collections import Counter
 from html import escape
 import json
@@ -45,6 +45,12 @@ def build_macro_evals(output):
     if translations.keys() != {str(i) for i, cell in enumerate(cells) if cell['cell_type'] == 'markdown'}:
         raise ValueError('评估教程翻译未覆盖所有 Markdown 单元')
 
+    for english in (False, True):
+        publish(output, source, cells, translations, english=english)
+    print(f'OpenAI Cookbook: {len(cells)} cells in each edition.')
+
+
+def publish(output, source, cells, translations, *, english):
     sections, toc = [], []
     for i, cell in enumerate(cells):
         original = ''.join(cell['source'])
@@ -56,7 +62,7 @@ def build_macro_evals(output):
         translated = translations[str(i)]
         if not isinstance(translated, str) or not translated.strip():
             raise ValueError(f'评估教程单元 {i} 译文为空')
-        soup = render(translated)
+        soup = render(original if english else translated)
         if unchanged(render(original)) != unchanged(soup):
             raise ValueError(f'评估教程单元 {i} 修改了原文的标题层级、代码、图像或链接')
         for tag in soup.find_all(True):
@@ -79,36 +85,40 @@ def build_macro_evals(output):
     target.mkdir(parents=True, exist_ok=True)
     shutil.copytree(source / 'assets', target / 'assets', dirs_exist_ok=True)
     shutil.copyfile(source / 'LICENSE', target / 'LICENSE.txt')
-    (target / 'index.html').write_text(f'''<!doctype html>
-<html lang="zh-CN">
+    lang, other, switch = ('en', 'zh-CN', '中文') if english else ('zh-CN', 'en', 'English')
+    filename, alternate = ('index-en.html', 'index.html') if english else ('index.html', 'index-en.html')
+    contents = 'Contents' if english else '教程目录'
+    title = 'Macro Evals for Agentic Systems · OpenAI Cookbook' if english else '智能体系统的整体评估 · OpenAI Cookbook 中文译文'
+    (target / filename).write_text(f'''<!doctype html>
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>智能体系统的整体评估 · OpenAI Cookbook 中文译文</title>
+<title>{title}</title>
+<link rel="alternate" hreflang="{other}" href="{alternate}">
 <link rel="stylesheet" href="../../styles.css?v=theme-2">
 <script defer src="../../reader.js"></script>
 </head>
 <body class="volume">
 <div class="page">
 <header class="masthead">
-  <a class="original" href="../../zh.html">返回智能体星图</a>
-  <a class="original" href="{ORIGINAL}" hreflang="en">英文原文 ↗</a>
+  <a class="original" href="../../{'articles.html' if english else 'articles-zh.html'}">{'All articles' if english else '全部技术文章'}</a>
+  <a class="original language" href="{alternate}" lang="{other}" hreflang="{other}">{switch}</a>
 </header>
 <div class="volume-grid">
-<nav class="volume-toc" aria-label="教程目录">
+<nav class="volume-toc" aria-label="{contents}">
   <details open>
-    <summary>教程目录</summary>
+    <summary>{contents}</summary>
     <ol>{''.join(toc)}</ol>
   </details>
 </nav>
 <main class="reading-page">
-<p class="entry-author">OpenAI 与 Slalom 合作编写。此阅读版翻译了原 Notebook 的说明文字，保留原图与示例代码，不在网页上执行代码。需要运行示例时请到 <a href="{NOTEBOOK}" hreflang="en">英文 Notebook</a> 获取代码与配套材料。</p>
+<p class="entry-author">{'OpenAI and Slalom · English original' if english else 'OpenAI 与 Slalom 合作编写 · 非官方中文译本'} · <a href="{NOTEBOOK}" hreflang="en">{'Notebook and example code' if english else '英文 Notebook 与示例代码'}</a></p>
 {''.join(sections)}
-<footer class="volume-credit">来源：<a href="{ORIGINAL}" hreflang="en">OpenAI Cookbook 英文原文</a> · <a rel="license" href="LICENSE.txt">原版 MIT 许可证及版权声明</a>。</footer>
+<footer class="volume-credit"><a href="{ORIGINAL}" hreflang="en">OpenAI Cookbook</a> · <a rel="license" href="LICENSE.txt">{'MIT license and copyright' if english else '原版 MIT 许可证及版权声明'}</a></footer>
 </main>
 </div>
 </div>
 </body>
 </html>
 ''', encoding='utf-8')
-    print(f'OpenAI Cookbook：{len(translations)} 个正文单元已翻译，{len(cells) - len(translations)} 个代码单元原样保留。')

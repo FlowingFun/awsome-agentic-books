@@ -1,0 +1,17 @@
+{
+  "title": "15 techniques for evaluating agents in production",
+  "author": "Akshay Pachaar",
+  "original": "https://x.com/akshay_pachaar/status/2134273676266844426",
+  "blocks": [
+    "<p>Agent eval techniques I'd learn if I were to ship agents to production:</p>",
+    "<p>Bookmark this.</p>",
+    "<p>1. Error Analysis<br>2. Golden Datasets<br>3. Code-Based Graders<br>4. LLM-as-a-Judge<br>5. Rubric-Based Grading<br>6. Judge Calibration (against human labels)<br>7. Outcome Verification (end-state checks)<br>8. Trajectory Evals<br>9. Tool-Call Accuracy<br>10. pass@k vs pass^k<br>11. User Simulation (multi-turn)<br>12. Agent-as-a-Judge<br>13. Capability vs Regression Evals<br>14. Prompt Injection Red-Teaming<br>15. Online Evals (on production traces)</p>",
+    "<p>The one rule you can apply today is that an agent should never evaluate its own work.</p>",
+    "<p>An agent checking its own output brings the same blind spots that caused the mistake. LLM judges also rate their own generations higher than outputs from other models.</p>",
+    "<p>The fix is a separate judge, ideally a different model, running in a fresh context that sees only the task, the rubric, and the final result. This alone surfaces failures the agent kept marking as done.</p>",
+    "<p>Since we're talking about evals, I wrote a full breakdown on building an agent harness that repairs itself. Including how a failing production trace becomes a code fix and a regression test, without debugging it by hand.</p>",
+    "<p>And this is done using a 100% open-source solution: <a href=\"http://github.com/comet-ml/opik\">http://github.com/comet-ml/opik</a></p>",
+    "<p>The article is quoted below.</p>",
+    "<video playsinline controls preload=\"none\" poster=\"https://pbs.twimg.com/tweet_video_thumb/HZ52kwLaYAA9cWp.jpg\" src=\"https://video.twimg.com/tweet_video/HZ52kwLaYAA9cWp.mp4\"></video>"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "What a second model costs in Perplexity CLI",
+  "author": "Artificial Analysis",
+  "original": "https://x.com/ArtificialAnlys/status/2133622264377847972",
+  "blocks": [
+    "<p>Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index at 60, by pairing Gemini 4 Carbon with a Claude Opus 5.5 \"critic\"</p>",
+    "<p>Perplexity CLI runs Gemini 4 Carbon (high) with Claude Opus 5.5 (max) as a critic. It gains 5 points over Gemini 4 Carbon (high) alone in Antigravity CLI at 12% higher Cost per Task, and costs ~2.6x as much as GitHub Copilot Fusion (max), which also scores 60.</p>",
+    "<p>Key results:</p>",
+    "<p>➤ FrontierCode-AA 2.0 drives the gain: 46%, vs 38% for Gemini 4 Carbon alone, behind only Claude Fable 5.2 in Claude Code (49%)</p>",
+    "<p>➤ Ahead of either model in its own harness: 60, vs 58 for Claude Opus 5.5 (max) in Claude Code and 55 for Gemini 4 Carbon (high) in Antigravity CLI</p>",
+    "<p>➤ The Claude Opus 5.5 critic is about a quarter of the cost: $2.79 of the $10.92 per task</p>",
+    "<p>Congratulations to @perplexity_ai on the launch! 🧵</p>",
+    "<img loading=\"lazy\" alt=\"\" src=\"https://pbs.twimg.com/media/HZwmJCIbMAAI9Fu.jpg?name=orig\">"
+  ]
+}

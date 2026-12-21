@@ -1,0 +1,13 @@
+{
+  "title": "Test your Claude Code Stop hook by breaking a test",
+  "author": "Addy Osmani",
+  "original": "https://x.com/addyosmani/status/2134453729986560380",
+  "blocks": [
+    "<p>Tip: You can configure Claude to fix any failing tests it runs before it says it's done.</p>",
+    "<p>One little script solves this - no more copy-pasting errors. Just add a Stop hook in your repository that automatically fires whenever Claude attempts to complete. You could implement this in CLAUDE.md, but in long sessions Claude might ignore this. With a hook you don't need to worry. Just paste this into Claude Code:</p>",
+    "<p>\"Please add a Stop hook in .claude/settings.json that runs our quick tests, types and lint checks whenever you attempt to complete. Please output errors to stderr and return an exit code of 2 when they fail. The checks should run for under a minute, not be run if no code was changed and not be run more than three times in a row. Then, please intentionally break a test and show me that the hook sends you back to fix it.\"</p>",
+    "<p>The exit code is tricky: most test suites return 1 upon failure. But Claude Code only sends Claude back to work when it gets a 2, otherwise it simply completes. So you might have a hook that looks correct but does nothing. That's why you should ask to intentionally break a test at the end.</p>",
+    "<p>For cloud sessions, you can also copy the script Lydia put in her post: <a href=\"http://claude.dev/blog/rethinking-claude-code-best-practices\">http://claude.dev/blog/rethinking-claude-code-best-practices</a></p>",
+    "<img loading=\"lazy\" alt=\"\" src=\"https://pbs.twimg.com/media/HZ8ZXICaMAANDMj.jpg?name=orig\">"
+  ]
+}

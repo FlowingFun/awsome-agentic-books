@@ -19,23 +19,27 @@ function action(parent,label,handler,cls=''){
 $('a',nav).innerHTML=back+$('a',nav).textContent
 if(article) reader()
 function reader(){
+ const en=document.documentElement.lang==='en'
+ const contents=en?'Contents':'本文目录'
  const special=$('#toc',article)
  const title=$('h1'), meta=$('small',article)
  const original=$('a',meta)
  const bar=make('div','tools')
+ const language=$('.language',nav)
+ if(language)bar.append(language)
  nav.replaceChildren($('a',nav),bar)
- const headings=all('article>h2,article>h3')
- const outline=make('div','outline','<strong>本文目录</strong>')
+ const headings=all('article h2,article h3')
+ const outline=make('div','outline','<strong>'+contents+'</strong>')
  outline.id="toc"
  const menu=action(bar,list,btn=>{
   btn.setAttribute('aria-expanded',outline.classList.toggle('visible'))
  },'menu')
- menu.setAttribute('aria-label','本文目录')
+ menu.setAttribute('aria-label',contents)
  if(!headings.length)menu.hidden=true
  const entries=[title,...headings].map((h,i)=>{
   h.id ||= 'section-'+i
   const a=make('a',h.localName)
-  a.textContent=i?h.textContent:'文章开头'
+  a.textContent=i?h.textContent:en?'Introduction':'文章开头'
   a.href='#'+h.id
   outline.append(a)
   return a
@@ -53,7 +57,7 @@ function reader(){
   size=(size+1)%3
   resize()
   try{localStorage.readerSize=size}catch{}
- },'font').title='循环切换正文字号'
+ },'font').title=en?'Change text size':'循环切换正文字号'
  if(original){
   original.innerHTML=original.textContent+' '+icon('M6 18 18 6M7 6h11v11')
   original.className='source'
@@ -90,7 +94,7 @@ function reader(){
  addEventListener('scroll',sync,{passive:true})
  new ResizeObserver(sync).observe(article)
  sync()
- action(article,'↑　返回顶部',()=>window.scrollTo(0,0),'top')
+ action(article,en?'↑ Back to top':'↑　返回顶部',()=>window.scrollTo(0,0),'top')
 }
 function cover(meta,title){
  const sky=make('header','sky','<div class="stage"><div class="output"></div></div>')

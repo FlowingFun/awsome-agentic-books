@@ -1,0 +1,16 @@
+{
+  "title": "ATLAS-Finance-AA: when a high rubric score still fails",
+  "author": "Artificial Analysis",
+  "original": "https://x.com/ArtificialAnlys/status/2132551570894344620",
+  "blocks": [
+    "<p>We're launching ATLAS-Finance-AA with Handshake AI, testing how well agents can build investment banking models in a simulated firm</p>",
+    "<p>We run 50 of the newly updated public tasks and 50 held-out tasks private to Artificial Analysis and Handshake AI. Each task was built by experienced bankers based on their own deal experience, and requires agents to find the brief and source documents across the firm's email, chat, and files, then build the model in Excel</p>",
+    "<p>Key takeaways:</p>",
+    "<p>➤ GPT-6.3 Astra leads on Pass Rate. GPT-6.3 Astra (max) from @OpenAI passes 29.3% of its attempts, ahead of Claude Fable 5.2 (max) at 24.7% and Claude Opus 5.5 (max) at 24.0% from @AnthropicAI, and Gemini 4 Neon (xhigh) from @GoogleDeepMind at 23.3%</p>",
+    "<p>➤ Models get most of the work right, but rarely pass. A pass needs every critical check right and no penalty, while Rubric Score is the share of the rubric's weight an attempt earns. GPT-6.3 Astra averages a 73.6% Rubric Score but passes only 29.3% of its attempts. On 43 of the 100 tasks, no model passes</p>",
+    "<p>➤ Models get presentation right, but struggle with the financial analysis</p>",
+    "<p>➤ The top models spend more of their tool calls in the firm's apps, and less in code</p>",
+    "<p>Thank you to @joinHandshakeAI and the ATLAS-Finance team for partnering with us to bring this evaluation to Artificial Analysis!</p>",
+    "<img loading=\"lazy\" alt=\"\" src=\"https://pbs.twimg.com/media/HZhW8hNacAAf_Bk.jpg?name=orig\">"
+  ]
+}

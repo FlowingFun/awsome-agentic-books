@@ -1,4 +1,4 @@
-"""Publish the Chinese article editions and the translated chapters of Patterns."""
+"""Publish bilingual articles and chapters of Patterns."""
 import hashlib
 import json
 from html import escape
@@ -12,24 +12,31 @@ BOOK = ROOT / 'books/articles'
 GUIDE = 'https://simonwillison.net/guides/agentic-engineering-patterns/'
 
 
-def render(title, author, original, body, back, label, footer='', *, chinese_original=False, official_zh=False):
+def render(title, author, original, body, back, label, footer='', *, alternate, english, chinese_original=False, official_zh=False):
     edition = '中文原作' if chinese_original else '非官方中文译本'
     if official_zh:
         edition = 'OpenAI 中文版 · 站内整理'
     source_label = '原始出处' if chinese_original else '原文'
+    lang, other, switch = ('en', 'zh-CN', '中文') if english else ('zh-CN', 'en', 'English')
+    if english:
+        edition = 'Unofficial English translation' if chinese_original else 'English original'
+        source_label = 'Source'
+    brand = 'Agent Atlas' if english else '智能体星图'
     return f'''<!doctype html>
-<html lang="zh-CN">
+<html lang="{lang}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <title>{escape(title)} · 智能体星图</title>
+  <title>{escape(title)} · {brand}</title>
+  <link rel="alternate" hreflang="{other}" href="{alternate}">
   <link rel="icon" href="../book-icon.svg">
-  <link rel="stylesheet" href="article.css?v=theme-2">
-  <script defer src="article.js?v=source"></script>
+  <link rel="stylesheet" href="article.css?v=bilingual">
+  <script defer src="article.js?v=bilingual"></script>
 </head>
 <body>
-<nav><a href="{back}" aria-label="{label}">{label}</a></nav>
+<nav><a href="{back}" aria-label="{label}">{label}</a>
+<a class="language" href="{alternate}" lang="{other}" hreflang="{other}">{switch}</a></nav>
 <article>
 <small>{escape(author)} · {edition}　<a href="{escape(original)}">{source_label}</a></small>
 <h1>{escape(title)}</h1>
@@ -54,7 +61,13 @@ def check_article_cards(output, pages):
             for card in soup.select('.article-list > li'):
                 link = card.select_one('h3 a[href]')
                 path = link['href'] if link else None
-                if path not in expected or any(a['href'] != path for a in card.select('a[href]')):
+                if not path or any(a['href'] != path for a in card.select('a[href]')):
+                    raise ValueError(f'{name}: inconsistent article links')
+                if directory == 'articles.html':
+                    if not path.endswith('-en.html'):
+                        raise ValueError(f'{name}: expected English article: {path}')
+                    path = path.removesuffix('-en.html') + '.html'
+                if path not in expected:
                     raise ValueError(f'{name}: article card must open a local reading page: {path}')
                 if path in cards:
                     raise ValueError(f'{name}: duplicate article: {path}')
@@ -74,11 +87,9 @@ def check_article_cards(output, pages):
         raise ValueError('Article topics or featured selections differ between languages')
 
 
-def build_articles(output):
-    target = output / 'reading'
-    target.mkdir(exist_ok=True)
-    manifest = json.loads((BOOK / 'manifest.json').read_text(encoding='utf-8'))
-    files = {p.stem: p for p in (BOOK / 'zh').glob('*.json')}
+def load_editions(language, index):
+    manifest = json.loads((BOOK / index).read_text(encoding='utf-8'))
+    files = {p.stem: p for p in (BOOK / language).glob('*.json')}
     if files.keys() != manifest.keys():
         raise ValueError('Article editions and manifest do not match')
     chapters = {}
@@ -90,7 +101,7 @@ def build_articles(output):
         record = manifest[slug]
         if (not blocks or len(blocks) != record['blocks'] or
                 hashlib.sha256(body.encode()).hexdigest() != record['sha256']):
-            raise ValueError(f'{slug}: translation differs from the reviewed edition')
+            raise ValueError(f'{slug}: article differs from the reviewed edition')
         if not data['author'] or urlsplit(data['original']).scheme != 'https':
             raise ValueError(f'{slug}: missing attribution')
         pages[slug] = (data, body)
@@ -101,32 +112,57 @@ def build_articles(output):
             'chapter' in data for data, _ in pages.values()):
         raise ValueError('Duplicate or missing chapter numbers in Patterns')
 
-    check_article_cards(output, pages)
-    sources = json.loads((ROOT / 'catalogue/x-articles.json').read_text(encoding='utf-8'))
-    posts = {row['url']: row['post_url'] for row in sources['articles'] if row.get('post_url')}
+    return pages, chapters
+
+
+def publish(target, pages, chapters, posts, *, english):
+    suffix, other = ('-en.html', '.html') if english else ('.html', '-en.html')
     for slug, (data, body) in pages.items():
         footer = ''
         if 'chapter' in data:
-            back, label = 'patterns.html', '指南目录'
+            back = 'patterns' + suffix
+            label = 'Guide contents' if english else '指南目录'
             number = data['chapter']
-            for offset, text in ((-1, '上一章'), (1, '下一章')):
+            for offset, text in ((-1, 'Previous' if english else '上一章'), (1, 'Next' if english else '下一章')):
                 neighbor = chapters.get(number + offset)
                 if neighbor:
-                    footer += f'<a href="{neighbor}.html">{text}</a>'
+                    footer += f'<a href="{neighbor}{suffix}">{text}</a>'
         else:
-            back, label = '../articles-zh.html', '全部技术文章'
+            back, label = ('../articles.html', 'All articles') if english else ('../articles-zh.html', '全部技术文章')
             post = posts.get(data['original'])
             if post and post != data['original']:
-                footer = f'<a href="{escape(post)}">相关 X 帖子</a>'
+                text = 'Related X post' if english else '相关 X 帖子'
+                footer = f'<a href="{escape(post)}">{text}</a>'
         html = render(data['title'], data['author'], data['original'], body, back, label, footer,
+                      alternate=slug + other, english=english,
                       chinese_original=data.get('source_language') == 'zh-CN',
                       official_zh=bool(data.get('official_zh_url')))
-        (target / f'{slug}.html').write_text(html, encoding='utf-8')
+        (target / (slug + suffix)).write_text(html, encoding='utf-8')
 
     contents = ''.join(
-        f'<li><a href="{slug}.html">{escape(pages[slug][0]["title"])}</a></li>'
+        f'<li><a href="{slug}{suffix}">{escape(pages[slug][0]["title"])}</a></li>'
         for _, slug in sorted(chapters.items()))
-    guide = render('智能体工程实践模式', 'Simon Willison', GUIDE,
-                   f'<ol class="chapters">{contents}</ol>', '../zh.html#books', '书籍与指南')
-    (target / 'patterns.html').write_text(guide, encoding='utf-8')
-    print(f'已校验 {len(pages)-len(chapters)} 篇中文文章、{len(chapters)} 个指南章节。')
+    guide = render('Agentic Engineering Patterns' if english else '智能体工程实践模式',
+                   'Simon Willison', GUIDE, f'<ol class="chapters">{contents}</ol>',
+                   '../index.html#books' if english else '../zh.html#books',
+                   'Books and guides' if english else '书籍与指南', alternate='patterns' + other, english=english)
+    (target / ('patterns' + suffix)).write_text(guide, encoding='utf-8')
+
+
+def build_articles(output):
+    target = output / 'reading'
+    target.mkdir(exist_ok=True)
+    pages, chapters = load_editions('zh', 'manifest.json')
+    originals, en_chapters = load_editions('en', 'manifest-en.json')
+    if pages.keys() != originals.keys() or chapters != en_chapters:
+        raise ValueError('Article or guide chapter missing in one language')
+    for slug, (data, body) in pages.items():
+        en, en_body = originals[slug]
+        if any(data.get(k) != en.get(k) for k in ('original', 'source_language')) or en_body == body:
+            raise ValueError(f'{slug}: mismatched article editions')
+    check_article_cards(output, pages)
+    sources = json.loads((ROOT / 'catalogue/x-articles.json').read_text(encoding='utf-8'))
+    posts = {row['url']: row['post_url'] for row in sources['articles'] if row.get('post_url')}
+    publish(target, pages, chapters, posts, english=False)
+    publish(target, originals, chapters, posts, english=True)
+    print(f'已校验 {len(pages)-len(chapters)} 篇双语文章、{len(chapters)} 个双语指南章节。')

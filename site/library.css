@@ -166,6 +166,14 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 .home a:hover { text-decoration: underline; text-underline-offset: .25em; }
 .library-masthead { min-height: 5.25rem; align-items: center; margin: 0; padding: .7rem 0; }
 .masthead-intro :is(h1, .brand) { display: flex; gap: .65rem; align-items: center; font-size: 1.25rem; font-weight: 600; }
+.site-subtitle {
+  margin: .35rem 0 0;
+  color: var(--quiet);
+  font-size: .875rem;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+
 .masthead-intro :is(h1, .brand)::before {
   content: "";
   width: 1.45rem;

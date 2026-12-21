@@ -12,7 +12,9 @@ BOOK = ROOT / 'books/articles'
 GUIDE = 'https://simonwillison.net/guides/agentic-engineering-patterns/'
 
 
-def render(title, author, original, body, back, label, footer=''):
+def render(title, author, original, body, back, label, footer='', *, chinese_original=False):
+    edition = '中文原作' if chinese_original else '非官方中文译本'
+    source_label = '原始出处' if chinese_original else '原文'
     return f'''<!doctype html>
 <html lang="zh-CN">
 <head>
@@ -22,12 +24,12 @@ def render(title, author, original, body, back, label, footer=''):
   <title>{escape(title)} · 智能体星图</title>
   <link rel="icon" href="../book-icon.svg">
   <link rel="stylesheet" href="article.css?v=theme-2">
-  <script defer src="article.js"></script>
+  <script defer src="article.js?v=source"></script>
 </head>
 <body>
 <nav><a href="{back}" aria-label="{label}">{label}</a></nav>
 <article>
-<small>{escape(author)} · 非官方中文译本　<a href="{escape(original)}">原文</a></small>
+<small>{escape(author)} · {edition}　<a href="{escape(original)}">{source_label}</a></small>
 <h1>{escape(title)}</h1>
 {body}
 <footer>{footer}<a href="{back}">{label}</a></footer>
@@ -81,7 +83,8 @@ def build_articles(output):
                 link = directory.find('a', href=f'reading/{slug}.html')
                 if not link or not link.find_parent('li').find('a', href=data['original']):
                     raise ValueError(f'{slug}: translation or original missing from directory')
-        html = render(data['title'], data['author'], data['original'], body, back, label, footer)
+        html = render(data['title'], data['author'], data['original'], body, back, label, footer,
+                      chinese_original=data.get('source_language') == 'zh-CN')
         (target / f'{slug}.html').write_text(html, encoding='utf-8')
 
     contents = ''.join(

@@ -1452,7 +1452,7 @@
       "post_url": "https://x.com/chengyongru/status/2133118826011357482",
       "selection_reason": "Connects prefix caching, message boundaries and recovery of omitted details during model changes.",
       "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "original-summary-and-source-link",
+      "publication_mode": "chinese-original-and-source-link",
       "engagement": {
         "captured_at": "2026-12-18T02:22:08+00:00",
         "retrieved_via": "https://api.fxtwitter.com/status/2133118826011357482",
@@ -1465,7 +1465,19 @@
         }
       },
       "published_at": "2026-12-16T08:35:34+00:00",
-      "source_language": "zh-CN"
+      "source_language": "zh-CN",
+      "reading_url": "reading/context-compaction-rolling-summaries.html",
+      "media_urls": [
+        "https://pbs.twimg.com/tweet_video_thumb/HZpZc7cbIAAJfZU.jpg",
+        "https://video.twimg.com/tweet_video/HZpZc7cbIAAJfZU.mp4",
+        "https://pbs.twimg.com/tweet_video_thumb/HZpZyb2a0AAz15J.jpg",
+        "https://video.twimg.com/tweet_video/HZpZyb2a0AAz15J.mp4",
+        "https://pbs.twimg.com/tweet_video_thumb/HZpZ4OrbYAAAjNB.jpg",
+        "https://video.twimg.com/tweet_video/HZpZ4OrbYAAAjNB.mp4",
+        "https://pbs.twimg.com/tweet_video_thumb/HZpaAeVbUAAiAbh.jpg",
+        "https://video.twimg.com/tweet_video/HZpaAeVbUAAiAbh.mp4",
+        "https://pbs.twimg.com/media/HZpaMczbQAApdTk.jpg?name=orig"
+      ]
     },
     {
       "slug": "auditing-ai-benchmarks-with-traces",

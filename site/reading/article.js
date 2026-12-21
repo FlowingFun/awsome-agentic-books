@@ -55,7 +55,7 @@ function reader(){
   try{localStorage.readerSize=size}catch{}
  },'font').title='循环切换正文字号'
  if(original){
-  original.innerHTML='原文 '+icon('M6 18 18 6M7 6h11v11')
+  original.innerHTML=original.textContent+' '+icon('M6 18 18 6M7 6h11v11')
   original.className='source'
   original.target='_blank'
   original.rel='noreferrer'

@@ -75,6 +75,10 @@
     "blocks": 8,
     "sha256": "719917f537713737ae429e10fc84ac387f0d738f7483d9ff797fd4c76aedaf64"
   },
+  "context-compaction-rolling-summaries": {
+    "blocks": 38,
+    "sha256": "a563f01d6e3ced4a93db28ec0e52726b893aafe81232562050abaaff733815ce"
+  },
   "copilot-fusion-coding-agent-index": {
     "blocks": 6,
     "sha256": "c28985f2429c3ba37c8b08a8bf68c4abf17533542523891de1738634f04f7f67"

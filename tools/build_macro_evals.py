@@ -91,7 +91,7 @@ def build_macro_evals(output):
 <body class="volume">
 <div class="page">
 <header class="masthead">
-  <a class="original" href="../../zh.html">返回机器知行</a>
+  <a class="original" href="../../zh.html">返回智能体星图</a>
   <a class="original" href="{ORIGINAL}" hreflang="en">英文原文 ↗</a>
 </header>
 <div class="volume-grid">

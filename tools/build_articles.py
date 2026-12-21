@@ -19,7 +19,7 @@ def render(title, author, original, body, back, label, footer=''):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <title>{escape(title)} · 智能体工程书库</title>
+  <title>{escape(title)} · 机器知行</title>
   <link rel="icon" href="../book-icon.svg">
   <link rel="stylesheet" href="article.css?v=theme-2">
   <script defer src="article.js"></script>

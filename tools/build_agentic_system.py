@@ -189,7 +189,7 @@ def build_volume(target, groups, titles, *, volume, title, status, ordered_toc=T
 <body class="volume">
 <div class="page">
 <header class="masthead">
-  <div><p>{title} · {volume}</p><a class="original" href="{library}">返回中文书库</a></div>
+  <div><p>{title} · {volume}</p><a class="original" href="{library}">返回机器知行</a></div>
   <a class="original" href="{original_url}" hreflang="en">本章英文原文 ↗</a>
 </header>
 <div class="volume-grid">

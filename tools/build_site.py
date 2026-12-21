@@ -136,7 +136,7 @@ def decorate(name, soup, complete, counts, labels):
 
     note = soup.new_tag('p', attrs={'class': 'collection-note', 'lang': 'zh-CN'})
     library = soup.new_tag('a', href='../../zh.html')
-    library.string = '返回书库'
+    library.string = '返回机器知行'
     note.append(library)
     if complete:
         status = '非官方简体中文译本'
@@ -218,7 +218,10 @@ def add_site_metadata(output):
         prefix = '' if root == '.' else root + '/'
         # Keep the same favicon on library pages and upstream book templates.
         head = re.sub(r'<link\b[^>]*\brel="icon"[^>]*>', '', head)
+        brand = '机器知行' if re.search(r'<html\b[^>]*\blang="zh', head) else 'Agent Atlas'
         links = [
+            f'<meta name="application-name" content="{brand}">',
+            f'<meta name="apple-mobile-web-app-title" content="{brand}">',
             '<meta name="color-scheme" content="light">',
             '<meta name="theme-color" content="#ffffff">',
             f'<link rel="icon" type="image/svg+xml" href="{prefix}book-icon.svg?v=skybot">',

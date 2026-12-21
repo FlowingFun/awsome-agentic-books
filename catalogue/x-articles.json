@@ -1433,55 +1433,6 @@
       "translation_url": "reading/claude-code-team-artifacts.html"
     },
     {
-      "slug": "context-compaction-rolling-summaries",
-      "title_en": "What I know about context compaction",
-      "title_zh": "ok,这是我关于上下文压缩所知道的一切",
-      "title_origin": "source",
-      "author": "chengyongru",
-      "handle": "chengyongru",
-      "status_id": "2133118826011357482",
-      "article_id": "2133114708140191744",
-      "published": "2026-12-16",
-      "discovery": "automatic-scout",
-      "discovery_sources": [
-        "https://nitter.gq/ErwinWu000",
-        "https://nitter.gq/chengyongru"
-      ],
-      "topic": "agent-design",
-      "summary_en": "Chengyongru describes appending a summary request to a conversation to reuse a cached prefix when available. When switching to a model with a smaller context window, the author suggests summarizing older turns in stages and keeping the original history searchable.",
-      "summary_zh": "作者介绍了如何在对话末尾追加摘要请求，以便在缓存命中时复用已有前缀。切换到上下文窗口更小的模型时，可以分批压缩较早的对话，保留可检索的完整历史，以便找回摘要遗漏的细节。",
-      "url": "https://x.com/i/article/2133114708140191744",
-      "post_url": "https://x.com/chengyongru/status/2133118826011357482",
-      "selection_reason": "Connects prefix caching, message boundaries and recovery of omitted details during model changes.",
-      "rights_status": "redistribution-not-confirmed",
-      "publication_mode": "chinese-original-and-source-link",
-      "engagement": {
-        "captured_at": "2026-12-18T02:22:08+00:00",
-        "retrieved_via": "https://api.fxtwitter.com/status/2133118826011357482",
-        "metrics": {
-          "likes": 2062,
-          "retweets": 259,
-          "views": 233765,
-          "bookmarks": 3754,
-          "replies": 88
-        }
-      },
-      "published_at": "2026-12-16T08:35:34+00:00",
-      "source_language": "zh-CN",
-      "reading_url": "reading/context-compaction-rolling-summaries.html",
-      "media_urls": [
-        "https://pbs.twimg.com/tweet_video_thumb/HZpZc7cbIAAJfZU.jpg",
-        "https://video.twimg.com/tweet_video/HZpZc7cbIAAJfZU.mp4",
-        "https://pbs.twimg.com/tweet_video_thumb/HZpZyb2a0AAz15J.jpg",
-        "https://video.twimg.com/tweet_video/HZpZyb2a0AAz15J.mp4",
-        "https://pbs.twimg.com/tweet_video_thumb/HZpZ4OrbYAAAjNB.jpg",
-        "https://video.twimg.com/tweet_video/HZpZ4OrbYAAAjNB.mp4",
-        "https://pbs.twimg.com/tweet_video_thumb/HZpaAeVbUAAiAbh.jpg",
-        "https://video.twimg.com/tweet_video/HZpaAeVbUAAiAbh.mp4",
-        "https://pbs.twimg.com/media/HZpaMczbQAApdTk.jpg?name=orig"
-      ]
-    },
-    {
       "slug": "auditing-ai-benchmarks-with-traces",
       "title_en": "Lies, Damned Lies, and AI Benchmarks",
       "title_zh": "谎言、弥天大谎与 AI 基准测试",

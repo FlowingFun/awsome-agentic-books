@@ -1,0 +1,17 @@
+{
+  "title": "故意让一项测试失败，核验 Claude Code 的 Stop 钩子",
+  "author": "Addy Osmani",
+  "original": "https://x.com/addyosmani/status/2134453729986560380",
+  "blocks": [
+    "<p>小技巧：你可以这样配置 Claude，让它在宣布任务完成之前，先修复它运行时发现的所有失败测试。</p>",
+    "<p>一个小脚本就能解决这个问题，再也不用来回复制粘贴报错信息了。只要在仓库里加一个 Stop 钩子，每当 Claude 试图结束任务时，它就会自动触发。你也可以把这条要求写进 <code>CLAUDE.md</code>，但在长会话中，Claude 可能会忽略它。用钩子就不用担心这一点。把下面这段话粘贴到 Claude Code 里就行：</p>",
+    "<blockquote>请在 <code>.claude/settings.json</code> 中添加一个 Stop 钩子。每当你试图结束任务时，都要运行我们的快速测试、类型检查和 lint 检查。检查失败时，请把错误信息写入标准错误输出（<code>stderr</code>），并返回退出码 <code>2</code>。这些检查的总耗时应少于一分钟。没有改动代码时不要运行，连续运行不得超过三次。然后，请故意让一项测试失败，向我演示钩子确实会让你回去修复它。</blockquote>",
+    "<p>退出码这里有个容易踩的坑：大多数测试套件失败时返回的是 <code>1</code>。但 Claude Code 只有收到 <code>2</code> 才会让 Claude 回去继续工作，否则就直接结束了。所以，你的钩子可能看起来没问题，实际上却没起作用。这就是为什么最后要让它故意让一项测试失败。</p>",
+    "<p>如果用的是云端会话，你也可以直接复制 Lydia 在<a href=\"https://claude.dev/blog/rethinking-claude-code-best-practices/\">她的文章</a>中给出的脚本。</p>",
+    "<a class=\"illustration\" href=\"illustrations/claude-stop-hook-failing-test.jpg\"><img src=\"illustrations/claude-stop-hook-failing-test.jpg\" alt=\"Stop 钩子的退出码分支和 .claude/settings.json 配置示例\"></a>",
+    "<figcaption>Addy Osmani 原图。图中的 <code>./check.sh</code> 执行快速测试、类型检查和 lint 检查。退出码为 0 或 1 时，Claude 停止工作。检查失败时，脚本将错误写入 stderr 并以 2 退出，Claude 读取错误、修复代码，再次尝试结束任务。</figcaption>",
+    "<p>原帖引用了 Addy Osmani 的<a href=\"https://x.com/addyosmani/status/2132737146096353512\">《我如何用 Claude Code 构建应用》</a>。</p>",
+    "<aside>编者说明：作者说的“只有收到 2”针对图中用退出码控制流程的命令钩子。按 <a href=\"https://code.claude.com/docs/en/hooks\">Claude Code 钩子参考文档</a>，Stop 钩子还可以通过结构化输出返回 <code>decision: \"block\"</code> 并提供 <code>reason</code>，阻止 Claude 停止工作。</aside>",
+    "<aside>编者说明：标题由书库拟定。原文及配图版权归原权利人所有。本文为非官方中文译本。</aside>"
+  ]
+}

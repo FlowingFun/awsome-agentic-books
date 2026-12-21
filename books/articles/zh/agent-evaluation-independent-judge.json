@@ -1,0 +1,20 @@
+{
+  "title": "智能体上线前值得掌握的 15 种评估方法",
+  "author": "Akshay Pachaar",
+  "original": "https://x.com/akshay_pachaar/status/2134273676266844426",
+  "blocks": [
+    "<p>如果要把智能体部署到生产环境，我会学习以下智能体评估方法：</p>",
+    "<p>把这份清单收藏起来。</p>",
+    "<ol><li>错误分析</li><li>黄金数据集（带有可信参考答案的数据集）</li><li>基于代码的评分器</li><li>用大语言模型担任评审</li><li>按评分细则打分</li><li>对照人工标注校准评审者</li><li>结果核验（检查最终状态）</li><li>执行轨迹评估</li><li>工具调用准确率</li><li><code>pass@k</code> 与 <code>pass^k</code> 的区别</li><li>模拟用户（多轮对话）</li><li>用智能体担任评审</li><li>能力评估与回归评估的区别</li><li>针对提示注入的红队测试</li><li>在线评估（基于生产环境中的执行轨迹）</li></ol>",
+    "<p>有一条规则你今天就能用上：绝不要让智能体评估自己的工作。</p>",
+    "<p>智能体检查自己的输出时，仍然带着当初导致它犯错的那些盲点。大语言模型担任评审时，给自己生成的内容打的分也比给其他模型输出打的分高。</p>",
+    "<p>解决办法是另找一个评审者，最好使用不同的模型。让它在全新的上下文中运行，只看任务、评分细则和最终结果。光是这样，就能发现那些明明失败了却一直被智能体标为已完成的任务。</p>",
+    "<p>说到评估，我写过一篇文章，详细拆解了如何构建能自我修复的智能体执行框架。其中还讲到，如何从生产环境中一次失败的执行轨迹出发，修复代码并生成一项回归测试，全程无需手动调试。</p>",
+    "<p>这一切用的都是一套 100% 开源的解决方案：<a href=\"https://github.com/comet-ml/opik\">Opik</a>。</p>",
+    "<p>下面引用的就是那篇文章。</p>",
+    "<p><a href=\"https://x.com/akshay_pachaar/status/2064051835636498924\">《你的智能体执行框架应该能自我修复》</a></p>",
+    "<video controls playsinline preload=\"none\" width=\"1200\" style=\"width:100%;height:auto\" poster=\"illustrations/agent-evaluation-independent-judge.jpg\" src=\"illustrations/agent-evaluation-independent-judge.mp4\" aria-label=\"生产环境中的 15 种智能体评估方法\"><a href=\"illustrations/agent-evaluation-independent-judge.mp4\">查看原始动态图</a></video>",
+    "<figcaption>原帖配图（DailyDoseofDS.com）按构建测试集、构建评分器和给运行结果打分三个环节重排了这 15 项方法。图中用四次运行说明区别：<code>pass@4</code> 看是否至少成功一次，<code>pass^4</code> 看是否四次全部成功。</figcaption>",
+    "<aside>编者说明：标题由书库拟定。原文及配图版权归原权利人所有。本文为非官方中文译本。</aside>"
+  ]
+}

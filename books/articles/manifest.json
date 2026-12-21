@@ -7,6 +7,10 @@
     "blocks": 101,
     "sha256": "bbb780ef1c1dc8e41742d079686385549ad47b6643745499c50505c8c55359a7"
   },
+  "agent-evaluation-independent-judge": {
+    "blocks": 13,
+    "sha256": "b7489374205218d5e49e699ba3d54ed5956350e113d7d6d23500a3dc7cfc8d72"
+  },
   "agentic-manual-testing": {
     "blocks": 50,
     "sha256": "78bb7cd045fd99e59266a8fd25b2b2a1a0a9927dbbd156ada0bdf0fc6d341e25"
@@ -58,6 +62,10 @@
   "claude-code-team-artifacts": {
     "blocks": 90,
     "sha256": "a38a2249fde3edfdd23e170ef517dbe081e3d62435a416e47a53bd0a587cdb58"
+  },
+  "claude-stop-hook-failing-test": {
+    "blocks": 10,
+    "sha256": "62f2156a8603a076fc2186f15dfbed58095fdeb8a64780458cb3bec7a1738c4e"
   },
   "code-is-cheap": {
     "blocks": 24,

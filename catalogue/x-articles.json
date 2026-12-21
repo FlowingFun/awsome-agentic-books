@@ -1612,6 +1612,85 @@
       },
       "published_at": "2026-12-17T20:46:29+00:00",
       "translation_url": "reading/elad-gil-ai-acceleration-2027.html"
+    },
+    {
+      "slug": "claude-stop-hook-failing-test",
+      "title_en": "Test your Claude Code Stop hook by breaking a test",
+      "title_zh": "故意让一项测试失败，核验 Claude Code 的 Stop 钩子",
+      "title_origin": "editorial",
+      "author": "Addy Osmani",
+      "handle": "addyosmani",
+      "status_id": "2134453729986560380",
+      "article_id": null,
+      "published": "2026-12-20",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/addyosmani"
+      ],
+      "topic": "agent-harnesses",
+      "summary_en": "Osmani gives Claude Code a prompt that limits repeated checks and skips unchanged code. A deliberately failing test reveals whether Claude actually receives the error and resumes work.",
+      "summary_zh": "Osmani 给出一段提示词，让 Claude Code 限制连续检查次数，并在代码未改动时跳过检查。故意让一项测试失败，就能看出 Claude 是否收到了报错并继续修复。",
+      "url": "https://x.com/addyosmani/status/2134453729986560380",
+      "post_url": "https://x.com/addyosmani/status/2134453729986560380",
+      "selection_reason": "A reproducible negative test for a silent exit-code mismatch, with explicit runtime and retry limits.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-21T02:15:56+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2134453729986560380",
+        "metrics": {
+          "likes": 1239,
+          "retweets": 106,
+          "views": 80432,
+          "bookmarks": 1887,
+          "replies": 152
+        }
+      },
+      "published_at": "2026-12-20T01:00:00+00:00",
+      "translation_url": "reading/claude-stop-hook-failing-test.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HZ8ZXICaMAANDMj.jpg?name=orig"
+      ]
+    },
+    {
+      "slug": "agent-evaluation-independent-judge",
+      "title_en": "15 techniques for evaluating agents in production",
+      "title_zh": "智能体上线前值得掌握的 15 种评估方法",
+      "title_origin": "editorial",
+      "author": "Akshay Pachaar",
+      "handle": "akshay_pachaar",
+      "status_id": "2134273676266844426",
+      "article_id": null,
+      "published": "2026-12-19",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://www.downstream.news/"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Pachaar lists ways to test outcomes, tool calls and consistency across runs. He explains why a separate judge should see only the task, grading rubric and final result.",
+      "summary_zh": "Pachaar 列出核验任务结果、检查工具调用和衡量多次运行一致性的方法，并解释为什么要让独立评审者只看任务、评分细则和最终结果。",
+      "url": "https://x.com/akshay_pachaar/status/2134273676266844426",
+      "post_url": "https://x.com/akshay_pachaar/status/2134273676266844426",
+      "selection_reason": "Connects production evaluation methods to a concrete way of isolating the judge from the working agent.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-21T02:17:19+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2134273676266844426",
+        "metrics": {
+          "likes": 762,
+          "retweets": 109,
+          "views": 41334,
+          "bookmarks": 1081,
+          "replies": 76
+        }
+      },
+      "published_at": "2026-12-19T13:04:31+00:00",
+      "translation_url": "reading/agent-evaluation-independent-judge.html",
+      "media_urls": [
+        "https://video.twimg.com/tweet_video/HZ52kwLaYAA9cWp.mp4",
+        "https://pbs.twimg.com/tweet_video_thumb/HZ52kwLaYAA9cWp.jpg"
+      ]
     }
   ]
 }

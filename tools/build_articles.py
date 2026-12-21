@@ -12,8 +12,10 @@ BOOK = ROOT / 'books/articles'
 GUIDE = 'https://simonwillison.net/guides/agentic-engineering-patterns/'
 
 
-def render(title, author, original, body, back, label, footer='', *, chinese_original=False):
+def render(title, author, original, body, back, label, footer='', *, chinese_original=False, official_zh=False):
     edition = '中文原作' if chinese_original else '非官方中文译本'
+    if official_zh:
+        edition = 'OpenAI 中文版 · 站内整理'
     source_label = '原始出处' if chinese_original else '原文'
     return f'''<!doctype html>
 <html lang="zh-CN">
@@ -37,6 +39,39 @@ def render(title, author, original, body, back, label, footer='', *, chinese_ori
 </body>
 </html>
 '''
+
+
+def check_article_cards(output, pages):
+    """Every article card opens one local full text, in both languages."""
+    expected = {f'reading/{slug}.html' for slug, (item, _) in pages.items() if 'chapter' not in item}
+    expected.add('reading/macro-evals/index.html')
+    directories, features = [], []
+    for directory, home in [('articles.html', 'index.html'), ('articles-zh.html', 'zh.html')]:
+        editions = {}
+        for name in (directory, home):
+            soup = BeautifulSoup((output / name).read_text(encoding='utf-8'), 'html.parser')
+            cards = {}
+            for card in soup.select('.article-list > li'):
+                link = card.select_one('h3 a[href]')
+                path = link['href'] if link else None
+                if path not in expected or any(a['href'] != path for a in card.select('a[href]')):
+                    raise ValueError(f'{name}: article card must open a local reading page: {path}')
+                if path in cards:
+                    raise ValueError(f'{name}: duplicate article: {path}')
+                cards[path] = (card.p.get_text(strip=True), link.img['src'])
+                if name == directory:
+                    editions[path] = card.find_parent('section')['aria-labelledby']
+                elif cards[path] != catalogue.get(path):
+                    raise ValueError(f'{name}: featured article differs from catalogue: {path}')
+            if name == directory:
+                catalogue = cards
+                if catalogue.keys() != expected:
+                    raise ValueError(f'{name}: missing articles: {expected - catalogue.keys()}')
+                directories.append(editions)
+            else:
+                features.append(list(cards))
+    if directories[0] != directories[1] or features[0] != features[1] or not 4 <= len(features[0]) <= 6:
+        raise ValueError('Article topics or featured selections differ between languages')
 
 
 def build_articles(output):
@@ -66,8 +101,9 @@ def build_articles(output):
             'chapter' in data for data, _ in pages.values()):
         raise ValueError('Duplicate or missing chapter numbers in Patterns')
 
-    directories = [BeautifulSoup((output / name).read_text(encoding='utf-8'), 'html.parser')
-                   for name in ('articles.html', 'articles-zh.html')]
+    check_article_cards(output, pages)
+    sources = json.loads((ROOT / 'catalogue/x-articles.json').read_text(encoding='utf-8'))
+    posts = {row['url']: row['post_url'] for row in sources['articles'] if row.get('post_url')}
     for slug, (data, body) in pages.items():
         footer = ''
         if 'chapter' in data:
@@ -79,12 +115,12 @@ def build_articles(output):
                     footer += f'<a href="{neighbor}.html">{text}</a>'
         else:
             back, label = '../articles-zh.html', '全部技术文章'
-            for directory in directories:
-                link = directory.find('a', href=f'reading/{slug}.html')
-                if not link or not link.find_parent('li').find('a', href=data['original']):
-                    raise ValueError(f'{slug}: translation or original missing from directory')
+            post = posts.get(data['original'])
+            if post and post != data['original']:
+                footer = f'<a href="{escape(post)}">相关 X 帖子</a>'
         html = render(data['title'], data['author'], data['original'], body, back, label, footer,
-                      chinese_original=data.get('source_language') == 'zh-CN')
+                      chinese_original=data.get('source_language') == 'zh-CN',
+                      official_zh=bool(data.get('official_zh_url')))
         (target / f'{slug}.html').write_text(html, encoding='utf-8')
 
     contents = ''.join(

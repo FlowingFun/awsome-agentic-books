@@ -4,6 +4,8 @@
 
 A curated library of online books, guides, and engineering articles about building, operating, and evaluating AI agents. The site opens in English by default and has a Simplified Chinese edition.
 
+Article titles and covers in both languages open the full Chinese text on this site. Source links are available on each reading page.
+
 ## Read online
 
 | | English | 简体中文 |

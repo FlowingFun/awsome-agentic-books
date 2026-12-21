@@ -139,6 +139,10 @@
     "blocks": 10,
     "sha256": "7c616b01461e5408c431a64d22c212be0d6706079877ad7fc4210a8d5756b686"
   },
+  "harness-engineering": {
+    "blocks": 85,
+    "sha256": "2ed032b6cb332c2e0015637d8141dee64fb54a54a97847e07c605452d91626b6"
+  },
   "hoard-things-you-know-how-to-do": {
     "blocks": 37,
     "sha256": "5f4ce2693c8415586aea8d6f9d2225dc5ae4821bf24ec6af0f677238e8a35419"
@@ -162,6 +166,10 @@
   "interactive-prototypes-before-agent-implementation": {
     "blocks": 7,
     "sha256": "bd4898e0efd62237877d6292b09af111d29afe95301653794dfae783d0a358e1"
+  },
+  "introducing-gpt-6-3-astra": {
+    "blocks": 69,
+    "sha256": "9c13e951be6ab3f3d2cbbc73773b777ddef3b293e76f84bd0a7b20e1c4cbb183"
   },
   "layerfs-shared-agent-filesystem-history": {
     "blocks": 9,
@@ -198,6 +206,10 @@
   "perplexity-collaboration-beats-routing": {
     "blocks": 233,
     "sha256": "12ededc014aedbb70e5f7089d5c0e17ae3423dcadfd188087671b6dcaf211883"
+  },
+  "preserving-human-understanding": {
+    "blocks": 37,
+    "sha256": "4610117c6b2de9e7924e57153bdbbd7cceaf9d64464b12c627363cc35bc01d63"
   },
   "prompts": {
     "blocks": 24,
@@ -250,6 +262,10 @@
   "unhobbling-agent-harnesses": {
     "blocks": 100,
     "sha256": "ce798030f44e6038e267b0169cd225d1767cae713e337e53ec34010b7298399b"
+  },
+  "unrolling-the-codex-agent-loop": {
+    "blocks": 80,
+    "sha256": "eaa9bd745ab78ec9c23b5b6d400eb9fb6a64aeaa6e2e68eea4bcd6054abe6c43"
   },
   "using-git-with-coding-agents": {
     "blocks": 57,

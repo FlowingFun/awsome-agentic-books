@@ -119,6 +119,10 @@
     "blocks": 15,
     "sha256": "a2fcafbf2c908d4221e00f99e787247b59e4450a9a6965c10773ab7fab8e0bca"
   },
+  "from-cli-back-to-mcp": {
+    "blocks": 213,
+    "sha256": "cbabd1ce2b581fd18374f8334469211e070a89519bc2e5806745dd7552132e71"
+  },
   "gif-optimization": {
     "blocks": 49,
     "sha256": "0daf0b9f7c4ed7a1b2b8efb6024cd9c6a8ed3d1c618b81fcdaccd6c3294d5e3d"

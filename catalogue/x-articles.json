@@ -1709,6 +1709,52 @@
         "https://pbs.twimg.com/media/HaFkg-uWAAAF_Kt.jpg?name=orig",
         "https://pbs.twimg.com/media/HaFkjSSXwAAG2fZ.jpg?name=orig"
       ]
+    },
+    {
+      "slug": "from-cli-back-to-mcp",
+      "title_en": "From CLI Back to MCP — How Should We Design Tools for Agents Today?",
+      "title_zh": "从 CLI 回到 MCP：今天我们该如何为 Agent 设计工具",
+      "title_origin": "source",
+      "author": "yan5xu",
+      "handle": "yan5xu",
+      "status_id": "2134976432480944478",
+      "article_id": "2134962092793114624",
+      "published": "2026-12-21",
+      "discovery": "user-submitted",
+      "discovery_sources": [
+        "https://x.com/yan5xu/status/2134976432480944478"
+      ],
+      "topic": "agent-design",
+      "summary_en": "Why does turning every API endpoint into a tool make an agent’s job harder? Using browser actions, support tickets and CI alerts, yan5xu shows how tools can bundle actions, preserve a traceable history and push events only when state changes matter.",
+      "summary_zh": "为什么把每个 API 都封装成工具，反而让智能体更难完成任务？作者从浏览器操作、工单流转和 CI 告警出发，说明工具如何封装动作、保存可追溯的状态，并只在关键变化时推送事件。",
+      "url": "https://x.com/i/article/2134962092793114624",
+      "post_url": "https://x.com/yan5xu/status/2134976432480944478",
+      "selection_reason": "Explains intent-level actions, shared records and event subscriptions with concrete examples and a review checklist.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-original-and-english-translation",
+      "source_language": "zh-CN",
+      "reading_url": "reading/from-cli-back-to-mcp.html",
+      "translation_url": "reading/from-cli-back-to-mcp-en.html",
+      "published_at": "2026-12-21T11:37:02.000Z",
+      "engagement": {
+        "captured_at": "2026-12-22T10:44:36+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2134976432480944478",
+        "metrics": {
+          "likes": 447,
+          "retweets": 87,
+          "views": 65159,
+          "bookmarks": 1011,
+          "replies": 34
+        }
+      },
+      "media_urls": [
+        "https://pbs.twimg.com/media/HaDp2Aaa4AA0xuH.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaDpZVOacAAqIig.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaDpljBbYAEgx6C.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaDpf61awAAipkN.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaDpth1bkAAdc5h.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaDpqD1bYAACAby.jpg?name=orig"
+      ]
     }
   ]
 }

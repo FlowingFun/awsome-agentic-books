@@ -55,6 +55,10 @@
     "blocks": 1,
     "sha256": "2d150fb97f03f1027be7c17b488cb34ddf318ed9aa3a3f66fb9f1540235a1069"
   },
+  "claude-5-6-coding-agent-cost": {
+    "blocks": 28,
+    "sha256": "e6da5f827b26c153299a494b2d19a2bbc3ea6faeaaeeeb68f21c9e47fc93d893"
+  },
   "claude-code-evals-hill-climbing": {
     "blocks": 10,
     "sha256": "c05bc00abe2f0726e7cd2aa736320d3fa01571da7324d151407c0cd32ad39dcb"

@@ -1656,6 +1656,59 @@
         "https://video.twimg.com/tweet_video/HZ52kwLaYAA9cWp.mp4",
         "https://pbs.twimg.com/tweet_video_thumb/HZ52kwLaYAA9cWp.jpg"
       ]
+    },
+    {
+      "slug": "claude-5-6-coding-agent-cost",
+      "title_en": "Claude Opus 5.6 and Sonnet 5.6: Coding agents, task costs and knowledge work",
+      "title_zh": "Claude Opus 5.6 与 Sonnet 5.6 评测：编程智能体、单任务成本与知识工作",
+      "title_origin": "editorial",
+      "author": "Artificial Analysis",
+      "handle": "ArtificialAnlys",
+      "status_id": "2135099265554997386",
+      "article_id": null,
+      "published": "2026-12-21",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/artificialanlys"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Artificial Analysis compares five effort levels and finds that using fewer tokens cuts the cost per task. Both models improve on the Coding Agent Index but trail their predecessors on AA-Briefcase.",
+      "summary_zh": "Artificial Analysis 比较了五档推理强度下的表现，发现每项任务消耗的 token 减少，成本也随之降低。两款模型的编程智能体指数均有提升，但在 AA-Briefcase 知识工作评测中都落后于上一代。",
+      "url": "https://x.com/ArtificialAnlys/status/2135099265554997386",
+      "post_url": "https://x.com/ArtificialAnlys/status/2135099265554997386",
+      "thread_status_ids": [
+        "2135099265554997386",
+        "2135099268960825400",
+        "2135099271913594881",
+        "2135099275944014044",
+        "2135099278276350200",
+        "2135099281434394901",
+        "2135099284399796547"
+      ],
+      "selection_reason": "Compares coding agent scores with task cost at different effort levels and reports regressions on knowledge work.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-22T02:10:02+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2135099265554997386",
+        "metrics": {
+          "likes": 2646,
+          "retweets": 230,
+          "views": 311548,
+          "bookmarks": 366,
+          "replies": 131
+        }
+      },
+      "published_at": "2026-12-21T19:45:07+00:00",
+      "translation_url": "reading/claude-5-6-coding-agent-cost.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HaFkTzKW0AE-vsj.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaFkWt6WoAADvZr.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaFkasiW4AAQWDa.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaFkdDGXMAAzvq6.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaFkg-uWAAAF_Kt.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaFkjSSXwAAG2fZ.jpg?name=orig"
+      ]
     }
   ]
 }

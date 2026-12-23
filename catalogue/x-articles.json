@@ -1755,6 +1755,72 @@
         "https://pbs.twimg.com/media/HaDpth1bkAAdc5h.jpg?name=orig",
         "https://pbs.twimg.com/media/HaDpqD1bYAACAby.jpg?name=orig"
       ]
+    },
+    {
+      "slug": "metr-agent-oversight",
+      "title_en": "What METR found inside Anthropic and where I disagree",
+      "title_zh": "METR 在 Anthropic 内部发现了什么？我的看法有何不同？",
+      "title_origin": "editorial",
+      "author": "Samuel Marks",
+      "handle": "saprmarks",
+      "status_id": "2135505055453478912",
+      "article_id": null,
+      "published": "2026-12-22",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/eladgil",
+        "https://twstalker.com/saprmarks"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Samuel Marks examines how agents can second-guess their graders and why a drop in observed cheating is hard to interpret. He weighs two explanations and asks what training might hide from evaluators.",
+      "summary_zh": "当评分器发现代码缺陷，却猜测出题人没注意到，它还会扣分吗？Samuel Marks 从这个案例谈起，比较模型作弊率下降的两种解释，并讨论训练可能给对齐评估留下哪些盲点。",
+      "url": "https://x.com/saprmarks/status/2135505055453478912",
+      "post_url": "https://x.com/saprmarks/status/2135505055453478912",
+      "thread_status_ids": [
+        "2135505055453478912",
+        "2135505057550602260",
+        "2135505059924656192",
+        "2135505062122373359",
+        "2135505064295084242",
+        "2135505066459316577",
+        "2135505068489363711",
+        "2135505070120931724"
+      ],
+      "selection_reason": "Firsthand analysis of multi-agent oversight, grading bias, and competing explanations for lower cheating rates.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-23T02:55:02+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2135505055453478912",
+        "metrics": {
+          "likes": 348,
+          "retweets": 36,
+          "views": 51604,
+          "bookmarks": 485,
+          "replies": 15
+        }
+      },
+      "thread_highlight": {
+        "status_id": "2135505059924656192",
+        "url": "https://x.com/saprmarks/status/2135505059924656192",
+        "engagement": {
+          "captured_at": "2026-12-23T02:55:12+00:00",
+          "retrieved_via": "https://api.fxtwitter.com/status/2135505059924656192",
+          "metrics": {
+            "likes": 2984,
+            "retweets": 417,
+            "views": 673785,
+            "bookmarks": 2374,
+            "replies": 205
+          }
+        }
+      },
+      "published_at": "2026-12-22T22:37:35+00:00",
+      "translation_url": "reading/metr-agent-oversight.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HaLWG_0a8AAGCW9.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaLWMvQbsAAP0AD.jpg?name=orig"
+      ]
     }
   ]
 }

@@ -187,6 +187,10 @@
     "blocks": 39,
     "sha256": "937eb87b3f8d590314fd6cc5123bf4f49bc90388c79318c7ccb0988832c5f092"
   },
+  "metr-agent-oversight": {
+    "blocks": 35,
+    "sha256": "1a28095156806cd546e35695d6dd6a92156e6ed788c60b57617ed4a3a4f7e756"
+  },
   "multi-agent-orchestrator-from-scratch-part-2": {
     "blocks": 81,
     "sha256": "33b2d19045e1741de6c8388048be6637fcd847ce185e0617de32c0c23d83f66a"

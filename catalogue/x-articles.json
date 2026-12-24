@@ -1821,6 +1821,65 @@
         "https://pbs.twimg.com/media/HaLWG_0a8AAGCW9.jpg?name=orig",
         "https://pbs.twimg.com/media/HaLWMvQbsAAP0AD.jpg?name=orig"
       ]
+    },
+    {
+      "slug": "boris-cherny-claude-code-workflow",
+      "title_en": "How I use Claude Code today",
+      "title_zh": "我现在如何使用 Claude Code",
+      "title_origin": "editorial",
+      "author": "Boris Cherny",
+      "handle": "bcherny",
+      "status_id": "2135821781680509089",
+      "article_id": null,
+      "published": "2026-12-23",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/bcherny",
+        "https://threadreaderapp.com/thread/2135821781680509089.html"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Boris Cherny shows how he delegates recurring maintenance, gives Claude a verify skill and uses CI data to tackle flaky tests. He compares two prompts for the same task.",
+      "summary_zh": "Boris Cherny 用两条提示词对比了如何让 Claude 排查不稳定的测试，还分享了他怎样安排日常维护、编写 verify 技能，以及用 CI 数据追查问题根源。",
+      "url": "https://x.com/bcherny/status/2135821781680509089",
+      "post_url": "https://x.com/bcherny/status/2135821781680509089",
+      "thread_status_ids": [
+        "2135821781680509089",
+        "2135821783450460597",
+        "2135821785723757018",
+        "2135821787854422273",
+        "2135821789733499201",
+        "2135821792099041602",
+        "2135821793848156191",
+        "2135821795576156378",
+        "2135821797371326959",
+        "2135821799330050445",
+        "2135821801209184764",
+        "2135821803000156538",
+        "2135821804933611812",
+        "2135821806426837235"
+      ],
+      "selection_reason": "Firsthand examples of end-to-end verification, scheduled CI maintenance and product constraints for coding agents.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-24T02:20:37+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2135821781680509089",
+        "metrics": {
+          "likes": 39538,
+          "retweets": 3245,
+          "views": 3558390,
+          "bookmarks": 78895,
+          "replies": 877
+        }
+      },
+      "published_at": "2026-12-23T19:36:09+00:00",
+      "translation_url": "reading/boris-cherny-claude-code-workflow.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HaPi8oYasAA4hy7.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaPlsVNaYAAjzn8.png?name=orig",
+        "https://pbs.twimg.com/media/HaPovSVawAA5PHR.jpg?name=orig",
+        "https://video.twimg.com/amplify_video/2135817256907292672/vid/avc1/1920x1080/tTZjmUU4xNEZ_S6n.mp4?tag=29"
+      ]
     }
   ]
 }

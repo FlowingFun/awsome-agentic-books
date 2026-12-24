@@ -47,6 +47,10 @@
     "blocks": 31,
     "sha256": "2acb426481b1fd19165f381afbdbb6cfc1173745a8e80ba7fc9f590ce0b5fe83"
   },
+  "boris-cherny-claude-code-workflow": {
+    "blocks": 63,
+    "sha256": "328d465d708766b25bf8f1b4aa03cd23999b6aed996cdf86db142abfb56f4824"
+  },
   "building-effective-agents": {
     "blocks": 120,
     "sha256": "c3c0817efa7b935806bda21a557fecdedd44a2d147b6693b64ff802112f83e26"

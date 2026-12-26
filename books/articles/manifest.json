@@ -95,6 +95,10 @@
     "blocks": 73,
     "sha256": "c110f4bb7dc95f447b36d5ccf702ab6b16e01b260c48c61171d4ae89d05ed543"
   },
+  "deeprsi-agent-evaluation": {
+    "blocks": 27,
+    "sha256": "4efa2fbdea7ab4baad5dd1e1799316787f51427be554698f4de8e6709f6024d0"
+  },
   "demystifying-evals-for-ai-agents": {
     "blocks": 234,
     "sha256": "a733554f5e938678bf4422b527e4086d5e913ee6a91bed58b4eee471342a1cc5"

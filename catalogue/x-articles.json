@@ -1880,6 +1880,55 @@
         "https://pbs.twimg.com/media/HaPovSVawAA5PHR.jpg?name=orig",
         "https://video.twimg.com/amplify_video/2135817256907292672/vid/avc1/1920x1080/tTZjmUU4xNEZ_S6n.mp4?tag=29"
       ]
+    },
+    {
+      "slug": "deeprsi-agent-evaluation",
+      "title_en": "DeepRSI v1.1: Evaluating agents over 48 hours",
+      "title_zh": "DeepRSI v1.1：如何评估连续工作 48 小时的智能体",
+      "title_origin": "editorial",
+      "author": "Artificial Analysis",
+      "handle": "ArtificialAnlys",
+      "status_id": "2136162065693966674",
+      "article_id": null,
+      "published": "2026-12-24",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/ArtificialAnlys"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "How much does a leaderboard change when rule violations score zero? Artificial Analysis compares 11 models on 13 research tasks and tracks how their scores change over time and on unseen tests.",
+      "summary_zh": "违规得分清零后，榜首的领先优势会变多少？Artificial Analysis 比较了 11 个模型在 13 项研究任务上的表现，追踪评分随时间的变化，并考察智能体在未见过的测试上的表现。",
+      "url": "https://x.com/ArtificialAnlys/status/2136162065693966674",
+      "post_url": "https://x.com/ArtificialAnlys/status/2136162065693966674",
+      "thread_status_ids": [
+        "2136162065693966674",
+        "2136162069250511257",
+        "2136162071377027545",
+        "2136162073780597228",
+        "2136162077026714048"
+      ],
+      "selection_reason": "Firsthand comparison of hidden tests, reward hacking, and score trajectories across 48 hours of agent research.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-26T02:41:40+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2136162065693966674",
+        "metrics": {
+          "likes": 595,
+          "retweets": 34,
+          "views": 131933,
+          "bookmarks": 143,
+          "replies": 119
+        }
+      },
+      "published_at": "2026-12-24T18:08:19+00:00",
+      "translation_url": "reading/deeprsi-agent-evaluation.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HaUopKiW0AAmC8Z.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaUotFwXcAAwC75.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaUowOvWEAAbXh8.jpg?name=orig",
+        "https://pbs.twimg.com/media/HaUoyxGXIAAWQbe.jpg?name=orig"
+      ]
     }
   ]
 }

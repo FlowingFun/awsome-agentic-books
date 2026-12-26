@@ -287,6 +287,10 @@
     "blocks": 57,
     "sha256": "ae74cf4a95089e40bdcdacb76e0ccecf7c6e5425c4b12751e3ab53d82bd92ff3"
   },
+  "vgpu-webgpu-for-agents": {
+    "blocks": 64,
+    "sha256": "fb1c4d55a681c4fec9bb35fa39b2e853f016d3893eb2065f6a90f423e866810e"
+  },
   "what-is-agentic-engineering": {
     "blocks": 23,
     "sha256": "792bcba5667d41591e64afdcddb6e9afb5095e01161388bcd3d4e08af869b2ab"

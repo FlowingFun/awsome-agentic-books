@@ -1929,6 +1929,48 @@
         "https://pbs.twimg.com/media/HaUowOvWEAAbXh8.jpg?name=orig",
         "https://pbs.twimg.com/media/HaUoyxGXIAAWQbe.jpg?name=orig"
       ]
+    },
+    {
+      "slug": "vgpu-webgpu-for-agents",
+      "title_en": "Building vgpu, a WebGPU library designed by and for agents",
+      "title_zh": "构建 vgpu：智能体参与设计、供智能体使用的 WebGPU 库",
+      "author": "Matias Gonzalez Fernandez, Amelia Charles",
+      "handle": "vercel_dev",
+      "post_author": "Vercel Developers",
+      "status_id": "2136156187091427839",
+      "article_id": null,
+      "published": "2026-12-24",
+      "post_published_at": "2026-12-24T17:44:57+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/vercel_dev",
+        "https://x.com/vercel_dev/status/2136156187091427839"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Vercel engineers show how agents can test refraction math by reading back six pixels. They also track how small changes to CLI help affect whether agents find a release checklist.",
+      "summary_zh": "怎样用六个像素核验光线折射的计算？Vercel 工程师展示了智能体如何排查渲染错误，还用七轮试验追踪命令行帮助文本的改动如何影响智能体找到发布检查清单的机会。",
+      "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "post_url": "https://x.com/vercel_dev/status/2136156187091427839",
+      "selection_reason": "Direct shader verification and a seven-step experiment on agent use of CLI documentation.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-26T08:40:54+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2136156187091427839",
+        "metrics": {
+          "likes": 1127,
+          "retweets": 113,
+          "views": 167839,
+          "bookmarks": 1262,
+          "replies": 31
+        }
+      },
+      "translation_url": "reading/vgpu-webgpu-for-agents.html",
+      "media_urls": [
+        "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5u4JjgSE8QenT5bpPGPU3N/ca6f4b48ed79b2aa24b2b48c0bea70fe/vgpu_og.png",
+        "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4XPufDGxwv4wybwn451br2/9f7bf544693c7ecdca6425bf166cbfd1/grid-light.png",
+        "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6SN1MlX5dO9LxFGQahrBY3/bb05531e8f37d88db840b0264a1669b1/grid-dark.png"
+      ]
     }
   ]
 }

@@ -1971,6 +1971,116 @@
         "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/4XPufDGxwv4wybwn451br2/9f7bf544693c7ecdca6425bf166cbfd1/grid-light.png",
         "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6SN1MlX5dO9LxFGQahrBY3/bb05531e8f37d88db840b0264a1669b1/grid-dark.png"
       ]
+    },
+    {
+      "slug": "runbook-voice",
+      "title_en": "Whose voice is in your agent’s runbook?",
+      "title_zh": "智能体的操作手册里，是谁的声音？",
+      "title_origin": "editorial",
+      "author": "David Hinkle",
+      "handle": "Drachs1978",
+      "status_id": "2136389810126549278",
+      "article_id": null,
+      "published": "2026-12-25",
+      "published_at": "2026-12-25T09:13:17+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/arvidkahl"
+      ],
+      "topic": "agent-design",
+      "summary_en": "David Hinkle spent two years reading agent transcripts. He explains why he asks senior engineers to write the startup instructions and how he thinks their assumptions shape the agent’s responses.",
+      "summary_zh": "David Hinkle 用两年时间阅读对话记录、改进智能体操作手册。他解释了为何让资深工程师编写启动指令，以及他认为这些文档中的隐含前提会怎样影响智能体的回答。",
+      "url": "https://x.com/Drachs1978/status/2136389810126549278",
+      "post_url": "https://x.com/Drachs1978/status/2136389810126549278",
+      "selection_reason": "Firsthand account of maintaining startup context and reviewing transcripts over two years.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-27T02:06:06+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2136389810126549278",
+        "metrics": {
+          "likes": 2989,
+          "retweets": 128,
+          "views": 261251,
+          "bookmarks": 2977,
+          "replies": 168
+        }
+      },
+      "translation_url": "reading/runbook-voice.html"
+    },
+    {
+      "slug": "baoyu-article",
+      "title_en": "A Codex skill for preparing and publishing X Articles",
+      "title_zh": "用 Codex 排版和发布 X 长文的技能",
+      "title_origin": "editorial",
+      "author": "宝玉",
+      "handle": "dotey",
+      "status_id": "2136658233972457855",
+      "article_id": null,
+      "published": "2026-12-26",
+      "published_at": "2026-12-26T02:59:54+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/dotey"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Baoyu shares a complete skill that inventories source blocks, resumes interrupted media uploads and verifies the saved draft. It treats publication as a separate decision requiring explicit approval.",
+      "summary_zh": "宝玉分享了一份完整的 Codex 技能文件，从按原稿建立区块清单，到上传中断后续写、重新打开草稿验收，并明确区分保存草稿与正式发布。",
+      "url": "https://x.com/dotey/status/2136658233972457855",
+      "post_url": "https://x.com/dotey/status/2136658233972457855",
+      "selection_reason": "A complete reusable skill with concrete recovery steps and explicit publication boundaries.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-original-and-english-translation",
+      "engagement": {
+        "captured_at": "2026-12-27T02:06:06+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2136658233972457855",
+        "metrics": {
+          "likes": 232,
+          "retweets": 22,
+          "views": 28956,
+          "bookmarks": 301,
+          "replies": 152
+        }
+      },
+      "translation_url": "reading/baoyu-article-en.html",
+      "source_language": "zh-CN",
+      "reading_url": "reading/baoyu-article.html"
+    },
+    {
+      "slug": "claude-bigger-work",
+      "title_en": "How to hand Claude Code bigger work",
+      "title_zh": "如何把更大的任务交给 Claude Code",
+      "title_origin": "source",
+      "author": "Addy Osmani",
+      "handle": "addyosmani",
+      "status_id": "2136723307953262903",
+      "article_id": "2135994655087202304",
+      "published": "2026-12-26",
+      "published_at": "2026-12-26T07:18:29+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/AddyOsmani"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Addy Osmani walks through a crash investigation and a CSV export optimization. His twelve tips show how to set measurable goals, test assumptions independently and decide which changes deserve close review.",
+      "summary_zh": "Addy Osmani 以排查崩溃和优化 CSV 导出为例，介绍如何设定可测量的目标、让另一个智能体独立核验判断，以及怎样挑出最值得仔细审查的改动。",
+      "url": "https://x.com/i/article/2135994655087202304",
+      "post_url": "https://x.com/addyosmani/status/2136723307953262903",
+      "selection_reason": "Twelve worked practices with testable targets, hook examples and failure cases.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-27T02:06:38+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2136723307953262903",
+        "metrics": {
+          "likes": 2924,
+          "retweets": 308,
+          "views": 420272,
+          "bookmarks": 7032,
+          "replies": 174
+        }
+      },
+      "translation_url": "reading/claude-bigger-work.html"
     }
   ]
 }

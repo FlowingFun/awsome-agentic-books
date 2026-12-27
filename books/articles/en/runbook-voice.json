@@ -1,0 +1,18 @@
+{
+  "title": "Whose voice is in your agent’s runbook?",
+  "author": "David Hinkle",
+  "original": "https://x.com/Drachs1978/status/2136389810126549278",
+  "blocks": [
+    "<p>This is going to sound like AI psychosis, but my agents significantly outperform the agents of more junior developers even when the model and harness is the same.  I want to talk about why I think that is.  </p>",
+    "<p>I was able to build an agent with much higher quality than anything we tested and so I rolled it out for my company.  I've since observed many people's interactions with it.  Spending much of my days reading transcripts and improving the runbook for the last two years.   </p>",
+    "<p>The quality was a major surprise, and it went from being a fairly contained project to being a core company asset that's used by nearly everyone on the team every day.</p>",
+    "<p>I am convinced the difference in quality is actually the runbook itself, the set of \"prompts\" that the agent receives as files on the disk when it starts up, and I want to talk about the quality that I think makes them perform so well.</p>",
+    "<p>When people talk to agents, the personality of that agent doesn't remain fixed.  Imo, the RLHF and post training tries to select a voice out of the chorus inside the model, but it only weakly does so.  When people talk to the agent the voice and personality that comes back drifts towards theirs.  A salesperson gets a salesperson, a junior engineer gets a junior engineer.  </p>",
+    "<p>You can literally see this happen in the transcripts as people interact with the agent.</p>",
+    "<p>I filled mine with documentation I wrote myself, in the tone of a senior engineer with decades of vertical experience.  I assumed the things a person like me would assume and went into detail on the things a person like me would go into detail on.  In my opinion, this taps a voice inside the model of people like myself that keeps in grounded in a certain way of thinking.</p>",
+    "<p>So I suggest to you that you should have your most senior people maintain the documents that are the lifeblood of your agents.  These runbooks are going to be your company's DNA in years to come.  Burn everything written by the juniors.  </p>",
+    "<p>Have your senior people write, have your more junior people execute with their agents.</p>",
+    "<p>This approach is working very well for us.  Good luck.  Please let me know if you explore this idea and have opinions.</p>",
+    "<aside>The title is editorial. The explanation of model behavior is the author’s hypothesis, based on observations within his company.<br>© David Hinkle</aside>"
+  ]
+}

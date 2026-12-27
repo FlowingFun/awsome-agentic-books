@@ -39,6 +39,10 @@
     "blocks": 188,
     "sha256": "84422b663e01f1dfeb596a1f38379211ba4f6cdea11fa500d03cb24c32a8d1b8"
   },
+  "baoyu-article": {
+    "blocks": 4,
+    "sha256": "bcee4418cfd8cda6cac01c3552fd45944fcb3e1cd787c2927d6b4953f7d07a21"
+  },
   "bb-durable-agent-harness": {
     "blocks": 33,
     "sha256": "634633ff59148479981f7a26bb8a80c4be7f42fbfb405c95ec3147ea50de707d"
@@ -62,6 +66,10 @@
   "claude-5-6-coding-agent-cost": {
     "blocks": 28,
     "sha256": "ab2905ded067c63ac464e5ecb2fbc2406219edd9d4de68e89ba0ce1a4cfc40aa"
+  },
+  "claude-bigger-work": {
+    "blocks": 124,
+    "sha256": "230d5934ca992c0e589b17b17fefb955dcc13135dbe901fce821b6f3ce89c46f"
   },
   "claude-code-evals-hill-climbing": {
     "blocks": 10,
@@ -242,6 +250,10 @@
   "rethinking-claude-code-best-practices": {
     "blocks": 321,
     "sha256": "518ec5199ed62535541c47db122e48322e93047e5faf6ea2d98db4260503cad4"
+  },
+  "runbook-voice": {
+    "blocks": 11,
+    "sha256": "316d36a2995ddb8a52ad8d1f792a6dcebb9714450b2d19dd249301cac4333457"
   },
   "runtime-gpt-6-3-astra-embodied-first-exam": {
     "blocks": 25,

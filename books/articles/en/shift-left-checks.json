@@ -1,0 +1,18 @@
+{
+  "title": "Shift checks left when an agent makes a mistake",
+  "author": "Addy Osmani",
+  "original": "https://x.com/addyosmani/status/2137071457217786299",
+  "blocks": [
+    "<p>When you notice yourself catching an agent error, ask it to shift left. </p>",
+    "<p>\"Shift left\" means taking a check and shifting it back as EARLY in the process as possible, to when the bug first could've been caught. Fix the error, then fix the process that let the error slip through.</p>",
+    "<p>Example: you've asked an agent to add an endpoint and it forgets the permission check. You catch it in review, and the agent adds the missing check. But it can make the same mistake next week on another endpoint. </p>",
+    "<p>So, ask it to shift left. Now you can have it write a test that fails for any endpoint that doesn't have a permission check. Run it in CI and next time, the agent will see this test fail and fix it before you ever review the code.</p>",
+    "<p>A type or a lint rule is even better than a test, if possible, because the agent will realize the mistake as soon as it runs the type checker or linter. A line in CLAUDE.md is a request. A failing build is a check. </p>",
+    "<p>For tricky concurrency you can shift even further left, and have the agent check the design in TLA+ before there's any code. Write to CLAUDE.md only for what a check can't do, like project context or subjective decisions, and delete lines from CLAUDE.md once they are covered by a check.</p>",
+    "<p>Prompt template: </p>",
+    "<blockquote>\"Fix this and shift left. What could have caught this before I did? Add that, and show me that it fails without your fix.\" </blockquote>",
+    "<p>Don't forget the final part of the prompt. A check is only a check when you've seen it fail.</p>",
+    "<p>Quoted post · <a href=\"https://x.com/poteto/status/2134680206749352047\">Lauren (@poteto)</a></p>",
+    "<aside>The editors supplied the title. The recommendations are the author’s.<br>© Addy Osmani</aside>"
+  ]
+}

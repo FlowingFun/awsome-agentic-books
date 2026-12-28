@@ -2081,6 +2081,78 @@
         }
       },
       "translation_url": "reading/claude-bigger-work.html"
+    },
+    {
+      "slug": "shift-left-checks",
+      "title_en": "Shift checks left when an agent makes a mistake",
+      "title_zh": "智能体犯错后，把检查前移",
+      "title_origin": "editorial",
+      "author": "Addy Osmani",
+      "handle": "addyosmani",
+      "status_id": "2137071457217786299",
+      "article_id": null,
+      "published": "2026-12-27",
+      "published_at": "2026-12-27T06:21:54+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/AddyOsmani"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Addy Osmani turns a missed permission check into a regression test and explains why the agent should show that the test fails when the fix is removed.",
+      "summary_zh": "智能体给新接口漏加了权限检查，怎样防止下次再犯？Addy Osmani 介绍如何把审查发现的问题写成回归测试，再撤掉修复，确认测试能抓住错误。",
+      "url": "https://x.com/addyosmani/status/2137071457217786299",
+      "post_url": "https://x.com/addyosmani/status/2137071457217786299",
+      "selection_reason": "A repeatable verification technique with a concrete failure case and a prompt template.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-28T02:06:28+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2137071457217786299",
+        "metrics": {
+          "likes": 2418,
+          "retweets": 167,
+          "views": 191101,
+          "bookmarks": 2735,
+          "replies": 232
+        }
+      },
+      "translation_url": "reading/shift-left-checks.html"
+    },
+    {
+      "slug": "agent-traces-to-trajectories",
+      "title_en": "From Agent Traces to Agent Trajectories",
+      "title_zh": "从智能体执行追踪记录到行为轨迹",
+      "title_origin": "source",
+      "author": "Cobus Greyling",
+      "handle": "CobusGreylingZA",
+      "status_id": "2136769684821115020",
+      "article_id": "2136768702569668608",
+      "published": "2026-12-26",
+      "published_at": "2026-12-26T10:22:46+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/hwchase17"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Cobus Greyling presents the same refund request as two JSON records. Comparing them shows how a failed order lookup and the agent’s recovery can be traced across calls.",
+      "summary_zh": "Cobus Greyling 用两份 JSON 记录同一次退款请求，展示如何从嵌套调用中提取订单查询失败、换用标识符重试和最终批准退款的过程。",
+      "url": "https://x.com/i/article/2136768702569668608",
+      "post_url": "https://x.com/CobusGreylingZA/status/2136769684821115020",
+      "selection_reason": "A worked comparison of two JSON representations of the same run, including failure and recovery.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-28T02:06:16+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2136769684821115020",
+        "metrics": {
+          "likes": 128,
+          "retweets": 18,
+          "views": 11354,
+          "bookmarks": 206,
+          "replies": 17
+        }
+      },
+      "translation_url": "reading/agent-traces-to-trajectories.html"
     }
   ]
 }

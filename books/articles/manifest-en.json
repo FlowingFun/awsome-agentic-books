@@ -11,6 +11,10 @@
     "blocks": 10,
     "sha256": "b222b328d40aa111452513dfb4ab4fb8bf6f01d31ba90a7388a3ba3480ab1b19"
   },
+  "agent-traces-to-trajectories": {
+    "blocks": 42,
+    "sha256": "636e785971ff7d442706b0408bbc1e219bff9744ee6251fc7844a934d4b68a88"
+  },
   "agentic-manual-testing": {
     "blocks": 45,
     "sha256": "13a2d9c026b3bb8dfecfc1a52197b877d54c6de1aec1264b24cda9af54ca2822"
@@ -262,6 +266,10 @@
   "scientific-agent-specialization-in-materials-simulation": {
     "blocks": 17,
     "sha256": "465b349940fddde65e8aaea1e5ad7d7178ddf55f17f3185e3f89d6991ba9cacf"
+  },
+  "shift-left-checks": {
+    "blocks": 11,
+    "sha256": "6fca048b3df2dbf33410eb3dea5c01b4adad7f2efa292a8db688b6c8db6d56ec"
   },
   "subagents": {
     "blocks": 30,

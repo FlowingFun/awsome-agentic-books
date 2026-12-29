@@ -43,6 +43,10 @@
     "blocks": 188,
     "sha256": "84422b663e01f1dfeb596a1f38379211ba4f6cdea11fa500d03cb24c32a8d1b8"
   },
+  "automate-your-job": {
+    "blocks": 75,
+    "sha256": "1d1d7e8d584ed89941d2f6682d6d55ce74c8c5f4153efc456cdc26ba7dadb757"
+  },
   "baoyu-article": {
     "blocks": 4,
     "sha256": "bcee4418cfd8cda6cac01c3552fd45944fcb3e1cd787c2927d6b4953f7d07a21"
@@ -310,6 +314,10 @@
   "vgpu-webgpu-for-agents": {
     "blocks": 64,
     "sha256": "fb1c4d55a681c4fec9bb35fa39b2e853f016d3893eb2065f6a90f423e866810e"
+  },
+  "video-agent-code": {
+    "blocks": 16,
+    "sha256": "e9a4951576f7653a9a0a7c1b49d30ea28658719ed63d7ddc80a3d5455a27106a"
   },
   "what-is-agentic-engineering": {
     "blocks": 23,

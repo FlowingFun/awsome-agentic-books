@@ -2153,6 +2153,92 @@
         }
       },
       "translation_url": "reading/agent-traces-to-trajectories.html"
+    },
+    {
+      "slug": "video-agent-code",
+      "title_en": "Should video editing agents write code directly?",
+      "title_zh": "让智能体剪视频，为什么不直接写代码？",
+      "title_origin": "editorial",
+      "author": "宝玉",
+      "handle": "dotey",
+      "status_id": "2137618016510570693",
+      "article_id": null,
+      "published": "2026-12-28",
+      "published_at": "2026-12-28T18:33:44+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/dotey"
+      ],
+      "topic": "agent-design",
+      "summary_en": "Baoyu uses Blender’s Python API to compare three ways an agent can edit video and motion graphics. He considers where people still need a preview and how an agent could check its own render.",
+      "summary_zh": "宝玉以 Blender 的 Python 接口为例，比较智能体操作图形界面、通过 MCP 发送指令和直接编写代码三种方式，并讨论预览、抽帧检查和人工反馈各自的作用。",
+      "url": "https://x.com/dotey/status/2137618016510570693",
+      "post_url": "https://x.com/dotey/status/2137618016510570693",
+      "selection_reason": "Compares interface choices with a concrete Blender tool and a proposed review loop.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-original-and-english-translation",
+      "engagement": {
+        "captured_at": "2026-12-29T02:46:33+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2137618016510570693",
+        "metrics": {
+          "likes": 336,
+          "retweets": 42,
+          "views": 44121,
+          "bookmarks": 342,
+          "replies": 84
+        }
+      },
+      "translation_url": "reading/video-agent-code-en.html",
+      "source_language": "zh-CN",
+      "reading_url": "reading/video-agent-code.html"
+    },
+    {
+      "slug": "automate-your-job",
+      "title_en": "how to automate your own job with ai agents before your company does:",
+      "title_zh": "如何抢在公司之前，用 AI 智能体把自己的工作自动化",
+      "title_origin": "source",
+      "author": "Greg Isenberg",
+      "handle": "gregisenberg",
+      "status_id": "2137555778240499999",
+      "article_id": null,
+      "published": "2026-12-28",
+      "published_at": "2026-12-28T14:26:26+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/gregisenberg"
+      ],
+      "topic": "working-with-agents",
+      "summary_en": "Greg Isenberg uses a weekly report to show how to specify an agent’s responsibilities, score drafts against examples and test the workflow alongside a human for a week.",
+      "summary_zh": "Greg Isenberg 以周报为例，展示如何写明智能体的职责和权限、用正反样例给草稿打分，再让智能体与人工流程并行一周，逐步纠正错误。",
+      "url": "https://x.com/gregisenberg/status/2137555778240499999",
+      "post_url": "https://x.com/gregisenberg/status/2137555778240499999",
+      "selection_reason": "An eight-step illustrated workflow with example prompts, approval boundaries and a scoring rubric.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-29T02:46:37+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2137555778240499999",
+        "metrics": {
+          "likes": 973,
+          "retweets": 76,
+          "views": 71512,
+          "bookmarks": 1662,
+          "replies": 263
+        }
+      },
+      "translation_url": "reading/automate-your-job.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HaofkhOWcAAVoSi.png?name=orig",
+        "https://pbs.twimg.com/media/HaofkvLXUAEX1RW.png?name=orig",
+        "https://pbs.twimg.com/media/Haofk5zXEAA9MvG.png?name=orig",
+        "https://pbs.twimg.com/media/HaoflGxXoAAdfQ5.png?name=orig",
+        "https://pbs.twimg.com/media/HaoflVDXQAANLPw.png?name=orig",
+        "https://pbs.twimg.com/media/HaoflggWMAASn8e.png?name=orig",
+        "https://pbs.twimg.com/media/HaoflsNXAAAqrBu.png?name=orig",
+        "https://pbs.twimg.com/media/Haofl3tXUAA5zvE.png?name=orig",
+        "https://pbs.twimg.com/media/HaofmDDWwAAyKlL.png?name=orig",
+        "https://pbs.twimg.com/media/HaofmOKWYAAgZXU.png?name=orig"
+      ]
     }
   ]
 }

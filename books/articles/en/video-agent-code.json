@@ -1,0 +1,24 @@
+{
+  "title": "Should video editing agents write code directly?",
+  "author": "宝玉",
+  "original": "https://x.com/dotey/status/2137618016510570693",
+  "blocks": [
+    "<p>Tim from Yingshi Hurricane (影视飓风) says his company uses MCP to automate motion graphics work in After Effects (AE) and Blender. That’s certainly more efficient than operating AE by hand, but it also reflects how tied we still are to old ways of working. What it speeds up most is the part where a person operates the software. As Tim himself puts it, they “use agents to speed up complex parameter adjustments.”</p>",
+    "<p>The upside is that we can reuse existing effects and skills. The downside is that the agent takes such a roundabout route that it loses some of its efficiency.</p>",
+    "<p>Software like AE and Blender (specifically, their graphical user interfaces) is designed for people. People are more familiar and comfortable with graphical interfaces, clicking with a mouse and typing on a keyboard.</p>",
+    "<p>It’s different for an agent. Operating a graphical interface is relatively inefficient because the agent has to interpret the current interface from multimodal input, pinpoint the right place to act, and then perform the action. Even with the considerable progress Computer Use has made, this is still inefficient.</p>",
+    "<p>MCP is somewhat better than Computer Use. It doesn’t have to look at the screen to find a button. Typically, it sends instructions into the software for execution. Keeping the software open serves a purpose, too. People can preview the result at any time, give immediate feedback if something looks off, and make fine adjustments themselves.</p>",
+    "<p>But those benefits are for people. The agent has no use for the interface, and its work is stored inside the software’s project. To find out what the result looks like now, it has to send another command to ask. And the preview, feedback, and fine adjustments people need don’t necessarily have to happen inside AE or Blender.</p>",
+    "<p>So what way of working is most natural for agents? The command line and code, because interacting through text is still what models know best and what costs them the least.</p>",
+    "<p>Text alone is enough for command-line input and output. But the command line on its own often falls short in complex scenarios. That’s where code comes in. You can orchestrate the workflow in code so it can handle relatively complex tasks.</p>",
+    "<p>Take Blender. It comes with a Python API. According to the official documentation, any setting you can change with a button can also be changed with Python. A third-party Blender MCP project on GitHub has a tool called <code>execute_blender_code</code>. It sends Python code written by the agent to a running instance of Blender for execution.</p>",
+    "<p>In other words, after all that, what actually runs is still code.</p>",
+    "<p>So why not write code directly?</p>",
+    "<p>I have to say, 3Blue1Brown was way ahead of his time. His math animations use Manim, a Python animation engine he wrote himself. In the past, though, you had to write the code yourself. For most people that was too high a barrier. Dragging keyframes in AE was faster. Now that agents write the code, the barrier is much lower.</p>",
+    "<p>Editing video with code is pretty mature now, too. Honestly, before Opus 5.5 I hadn’t even thought of doing it this way. But now, if you ask an agent to edit a video, you don’t even need a dedicated skill. Just tell it how you want the video cut and it can do a pretty good job.</p>",
+    "<p>So here’s how I think video editing will work in the future. People explain clearly what they want. The agent writes the code, renders the video, and samples a few frames to check its work first. People just watch the edit and say what they don’t like. The agent makes the changes and produces another version.</p>",
+    "<p>Quoted post · <a href=\"https://x.com/dotey/status/2130458764897828934\">@dotey</a></p>",
+    "<aside>The title is editorial. The implementation details and predictions are the author’s account.<br>© 宝玉</aside>"
+  ],
+  "source_language": "zh-CN"
+}

@@ -2239,6 +2239,45 @@
         "https://pbs.twimg.com/media/HaofmDDWwAAyKlL.png?name=orig",
         "https://pbs.twimg.com/media/HaofmOKWYAAgZXU.png?name=orig"
       ]
+    },
+    {
+      "slug": "studying-swarm-architectures",
+      "title_en": "Studying Swarm Architectures",
+      "title_zh": "智能体集群架构研究",
+      "author": "Letta",
+      "handle": "Letta_AI",
+      "status_id": "2137912782268068219",
+      "article_id": null,
+      "published": "2026-12-29",
+      "post_published_at": "2026-12-29T14:05:02+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/letta_ai",
+        "https://x.com/Letta_AI/status/2137912793152254064"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Letta compares three ways to coordinate agents on inference optimization and shared memory tasks. Execution traces show when workers saved one another GPU time and where a central orchestrator missed work.",
+      "summary_zh": "Letta 用推理优化和共享记忆两项任务比较三种集群架构。执行记录展示了工作智能体怎样互相提醒、节省 GPU 机时，以及编排器在哪个环节漏分了任务。",
+      "url": "https://www.letta.com/blog/studying-swarm-architectures/",
+      "post_url": "https://x.com/Letta_AI/status/2137912782268068219",
+      "selection_reason": "Direct comparison of three coordination mechanisms on two tasks, with per-model costs, speedups and worker traces.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-30T02:21:52+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2137912782268068219",
+        "metrics": {
+          "likes": 1537,
+          "retweets": 116,
+          "views": 121212,
+          "bookmarks": 1958,
+          "replies": 65
+        }
+      },
+      "translation_url": "reading/studying-swarm-architectures.html",
+      "media_urls": [
+        "https://www.letta.com/assets/images/blog/studying-swarm-architectures-hero-dark-v3.png"
+      ]
     }
   ]
 }

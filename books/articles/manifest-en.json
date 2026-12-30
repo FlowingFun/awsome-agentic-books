@@ -275,6 +275,10 @@
     "blocks": 11,
     "sha256": "6fca048b3df2dbf33410eb3dea5c01b4adad7f2efa292a8db688b6c8db6d56ec"
   },
+  "studying-swarm-architectures": {
+    "blocks": 50,
+    "sha256": "759f4345fd7c2146f6512e1da8d508ee833acd265b930daf9d667d43361cd12e"
+  },
   "subagents": {
     "blocks": 30,
     "sha256": "27705cbafeef2b77932ab0f5762871e87eca6ce2bee7fb01165bb61f7bad0884"

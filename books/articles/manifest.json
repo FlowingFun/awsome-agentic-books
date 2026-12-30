@@ -111,6 +111,10 @@
     "blocks": 73,
     "sha256": "c110f4bb7dc95f447b36d5ccf702ab6b16e01b260c48c61171d4ae89d05ed543"
   },
+  "cuvii-typography": {
+    "blocks": 135,
+    "sha256": "f4b0190521f3bc12a89893232dc32b55efbfa97da711009ed4dd0de47fdc47b5"
+  },
   "deeprsi-agent-evaluation": {
     "blocks": 27,
     "sha256": "4efa2fbdea7ab4baad5dd1e1799316787f51427be554698f4de8e6709f6024d0"

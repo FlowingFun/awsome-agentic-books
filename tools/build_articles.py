@@ -12,10 +12,16 @@ BOOK = ROOT / 'books/articles'
 GUIDE = 'https://simonwillison.net/guides/agentic-engineering-patterns/'
 
 
-def render(title, author, original, body, back, label, footer='', *, alternate, english, chinese_original=False, official_zh=False):
+def render(title, author, original, body, back, label, footer='', *, alternate, english, chinese_original=False, official_zh=None):
     edition = '中文原作' if chinese_original else '非官方中文译本'
-    if official_zh:
-        edition = 'OpenAI 中文版 · 站内整理'
+    if official_zh and not english:
+        if urlsplit(official_zh).scheme != 'https':
+            raise ValueError('Invalid official Chinese source')
+        if urlsplit(original).hostname == 'openai.com':
+            edition = 'OpenAI 中文版 · 站内整理'
+        else:
+            edition = '作者中文版 · 站内整理'
+            original = official_zh
     source_label = '原始出处' if chinese_original else '原文'
     lang, other, switch = ('en', 'zh-CN', '中文') if english else ('zh-CN', 'en', 'English')
     if english:
@@ -136,7 +142,7 @@ def publish(target, pages, chapters, posts, *, english):
         html = render(data['title'], data['author'], data['original'], body, back, label, footer,
                       alternate=slug + other, english=english,
                       chinese_original=data.get('source_language') == 'zh-CN',
-                      official_zh=bool(data.get('official_zh_url')))
+                      official_zh=data.get('official_zh_url'))
         (target / (slug + suffix)).write_text(html, encoding='utf-8')
 
     contents = ''.join(

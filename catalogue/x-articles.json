@@ -2278,6 +2278,94 @@
       "media_urls": [
         "https://www.letta.com/assets/images/blog/studying-swarm-architectures-hero-dark-v3.png"
       ]
+    },
+    {
+      "slug": "agent-verification-loop",
+      "title_en": "It's time to fix your agent's verification loop",
+      "title_zh": "是时候改进智能体的核验循环了",
+      "title_origin": "source",
+      "author": "Ben Holmes",
+      "handle": "BHolmesDev",
+      "status_id": "2138010573598032078",
+      "article_id": "2138005409021763584",
+      "published": "2026-12-29",
+      "published_at": "2026-12-29T20:33:37+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/shao__meng"
+      ],
+      "topic": "agent-evaluation",
+      "summary_en": "Ben Holmes traces a slow review cycle back to brittle tests. He shows how his team split QA around the merge and used a note sync model to find lost edits.",
+      "summary_zh": "Ben Holmes 从拖慢代码审查的脆弱测试讲起，介绍团队如何把质量检查分到合并前后，再用笔记同步模型找出会悄悄丢失编辑的竞态条件。",
+      "url": "https://x.com/BHolmesDev/status/2138010573598032078",
+      "post_url": "https://x.com/BHolmesDev/status/2138010573598032078",
+      "selection_reason": "Combines measured CI changes, a reproducible property test and a bounded sync model with explicit trade-offs.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2026-12-31T02:55:18+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2138010573598032078",
+        "metrics": {
+          "likes": 1172,
+          "retweets": 90,
+          "views": 175768,
+          "bookmarks": 3007,
+          "replies": 129
+        }
+      },
+      "translation_url": "reading/agent-verification-loop.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/Hau5S7jWEAMv-k4.png",
+        "https://pbs.twimg.com/media/Hau5LAvXIAAnx5z.png",
+        "https://pbs.twimg.com/media/Hau5A30W8AAelI0.jpg",
+        "https://pbs.twimg.com/media/Hau5Fn-XkAAoA25.png",
+        "https://pbs.twimg.com/media/Hau48rHWMAAQx2O.jpg",
+        "https://pbs.twimg.com/media/Hau8vHuWYAEu9ya.jpg",
+        "https://pbs.twimg.com/media/Hau8xElWAAADl5G.jpg",
+        "https://pbs.twimg.com/media/Hau5Da9WwAAa2Vn.png",
+        "https://pbs.twimg.com/media/Hau8slsWUAA8CjN.jpg"
+      ]
+    },
+    {
+      "slug": "parallel-book-translation",
+      "title_en": "How a book translation skill divides work among agents",
+      "title_zh": "一本书如何分给多个智能体并行翻译",
+      "title_origin": "editorial",
+      "author": "宝玉",
+      "handle": "dotey",
+      "status_id": "2138193486511780192",
+      "article_id": null,
+      "published": "2026-12-30",
+      "published_at": "2026-12-30T08:40:27+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/dotey"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Baoyu describes how a translation skill shares terminology across a book, limits each agent’s context and checks for missing chunks before assembling the bilingual edition.",
+      "summary_zh": "宝玉介绍一款图书翻译技能如何让多个智能体共享全书术语，又只给各自分配相关词条和相邻段落，并在合并前逐块核对原文与译文。",
+      "url": "https://x.com/dotey/status/2138193486511780192",
+      "post_url": "https://x.com/dotey/status/2138193486511780192",
+      "selection_reason": "Concrete division of context, shared terminology, output checks and input limitations for parallel book translation.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-original-and-english-translation",
+      "engagement": {
+        "captured_at": "2026-12-31T02:54:55+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2138193486511780192",
+        "metrics": {
+          "likes": 593,
+          "retweets": 107,
+          "views": 39522,
+          "bookmarks": 878,
+          "replies": 133
+        }
+      },
+      "translation_url": "reading/parallel-book-translation-en.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HPBvkdubQAAR9HZ.jpg?name=orig"
+      ],
+      "source_language": "zh-CN",
+      "reading_url": "reading/parallel-book-translation.html"
     }
   ]
 }

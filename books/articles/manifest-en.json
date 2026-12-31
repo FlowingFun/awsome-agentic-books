@@ -15,6 +15,10 @@
     "blocks": 42,
     "sha256": "636e785971ff7d442706b0408bbc1e219bff9744ee6251fc7844a934d4b68a88"
   },
+  "agent-verification-loop": {
+    "blocks": 155,
+    "sha256": "3f3eb6b539105a002d01bceecef1cfb378bc2f2e5fc7ea1a57489435705c1d35"
+  },
   "agentic-manual-testing": {
     "blocks": 45,
     "sha256": "13a2d9c026b3bb8dfecfc1a52197b877d54c6de1aec1264b24cda9af54ca2822"
@@ -234,6 +238,10 @@
   "optimizing-ubers-agent-skills": {
     "blocks": 103,
     "sha256": "cc15fce23d21e88debe2bbc1ef446dcf5c75cf4f3820b353108e5338b7acae8b"
+  },
+  "parallel-book-translation": {
+    "blocks": 9,
+    "sha256": "33367e5e4bbeee06222a778b4c8e3cd65373dc99ea99bba2ffdd5ec1689068bc"
   },
   "perplexity-cli-critic-cost": {
     "blocks": 8,

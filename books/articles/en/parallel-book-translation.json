@@ -1,0 +1,17 @@
+{
+  "title": "How a book translation skill divides work among agents",
+  "author": "宝玉",
+  "original": "https://x.com/dotey/status/2138193486511780192",
+  "blocks": [
+    "<p>Open-source project recommendation: a book translation skill. It supports EPUB, MOBI, PDF, DOCX and Markdown. AI can translate an entire book in parallel and produce a bilingual offline web page with the original and translation aligned paragraph by paragraph. It can also package the result directly as an ebook, a Word document or a PDF. By <a href=\"https://x.com/0xdeusyu\">@0xdeusyu</a></p>",
+    "<p>It first splits the book into dozens or hundreds of small chunks, samples the text to build a shared glossary for the whole book and counts word frequencies. It then dispatches AI agents in batches to translate in parallel. Each agent gets only its own chunk, the glossary entries it needs and the neighboring paragraphs for continuity. Each translation is saved separately. Before merging and packaging, a script also checks the source against the translation chunk by chunk for a one-to-one match.</p>",
+    "<p>I also find its approach to translating comics quite interesting. It doesn’t translate the image itself. I think that would give better results, but it would cost a bit more. Instead it recognizes text in the image and overlays the translation in place. It uses Python’s Pillow library to identify the text in the speech bubbles and its coordinates, then overlays the translated text using HTML and CSS.</p>",
+    "<p>Before running it, install Python 3.9 or later, Pandoc and Calibre locally (on Windows, run it through the Windows Subsystem for Linux, WSL).</p>",
+    "<p>For scans or complex PDFs packed with formulas and tables, I recommend recognizing the text first or using a layout analysis tool like MinerU or Marker to convert the document to Markdown before translating it.</p>",
+    "<p>Project: <a href=\"https://github.com/deusyu/translate-book\">https://github.com/deusyu/translate-book</a></p>",
+    "<blockquote><a href=\"https://x.com/0xdeusyu/status/2085289408866161094\">Rainman (@0xdeusyu)</a>\nVery nice 👍\n\nMy project: <a href=\"https://github.com/deusyu/translate-book\">https://github.com/deusyu/translate-book</a></blockquote>",
+    "<figure style=\"margin-inline:0\"><a class=\"illustration\" href=\"illustrations/parallel-book-translation/book.jpg\"><img src=\"illustrations/parallel-book-translation/book.jpg\" alt=\"Image from the project author\" loading=\"lazy\"></a></figure>",
+    "<aside>Editor’s note. The description of Pillow recognizing text and coordinates is the author’s account. The <a href=\"https://github.com/deusyu/translate-book/blob/b1873731cb2de47a9cac8a1ffa8ebf71c00e78c1/SKILL.md#L76-L115\">project instructions reviewed here</a> require Pillow, but assign reading, transcription and bounding boxes to vision subagents and explicitly rule out OCR for comics. Text and image belong to their respective owners.</aside>"
+  ],
+  "source_language": "zh-CN"
+}

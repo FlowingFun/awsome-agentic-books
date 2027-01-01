@@ -99,6 +99,10 @@
     "blocks": 24,
     "sha256": "a951b336e38b7a4455a933842d48cd74f8261d43871fb1c55723d63062a1102f"
   },
+  "codex-git-diff-analytics": {
+    "blocks": 6,
+    "sha256": "5e556ec56b94a55bbe27e39fd1187b1bff929e323e74e4ef0cb55825ee51ae93"
+  },
   "collective-failures-in-agent-teams": {
     "blocks": 8,
     "sha256": "719917f537713737ae429e10fc84ac387f0d738f7483d9ff797fd4c76aedaf64"
@@ -178,6 +182,10 @@
   "harness-engineering": {
     "blocks": 85,
     "sha256": "2ed032b6cb332c2e0015637d8141dee64fb54a54a97847e07c605452d91626b6"
+  },
+  "heuristics-inductive-bias": {
+    "blocks": 45,
+    "sha256": "9a04c0b0996d698b80391ed8e9011845227fc58d5172018262db03b8532e1586"
   },
   "hoard-things-you-know-how-to-do": {
     "blocks": 37,

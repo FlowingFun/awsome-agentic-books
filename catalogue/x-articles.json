@@ -2366,6 +2366,85 @@
       ],
       "source_language": "zh-CN",
       "reading_url": "reading/parallel-book-translation.html"
+    },
+    {
+      "slug": "codex-git-diff-analytics",
+      "title_en": "Why Codex sent Git diffs with analytics turned off",
+      "title_zh": "为什么关了使用情况分析，Codex 仍会上传 Git 差异",
+      "title_origin": "editorial",
+      "author": "Tibo",
+      "handle": "thsottiaux",
+      "status_id": "2138705110570336332",
+      "article_id": null,
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T18:33:28+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/reach_vb"
+      ],
+      "topic": "agent-harnesses",
+      "summary_en": "Tibo explains how a separate path for Git diffs missed a settings check and distinguishes the server changes already deployed from a planned audit.",
+      "summary_zh": "Tibo 解释了处理 Git 差异的独立代码路径为何漏掉设置检查，并区分了已经部署的服务器端改动和后续的审计计划。",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "post_url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "selection_reason": "First-person incident account that separates data transmission, model training and the scope of mitigation.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2027-01-01T02:22:14+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2138705110570336332",
+        "metrics": {
+          "likes": 10784,
+          "retweets": 572,
+          "views": 1378276,
+          "bookmarks": 2283,
+          "replies": 1512
+        }
+      },
+      "translation_url": "reading/codex-git-diff-analytics.html",
+      "media_urls": []
+    },
+    {
+      "slug": "heuristics-inductive-bias",
+      "title_en": "A Win for Heuristics Is a Win for Inductive Bias",
+      "title_zh": "启发式的胜利，是归纳偏置的胜利",
+      "title_origin": "source",
+      "author": "Eric Xu (e/Mettā)",
+      "handle": "xleaps",
+      "status_id": "2138473442848411762",
+      "article_id": "2138464310401601536",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T03:12:54+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/dotey"
+      ],
+      "topic": "agent-design",
+      "summary_en": "Eric Xu examines the assumptions behind a 365-byte pen-spinning program and asks what it would take for a coding agent to choose useful assumptions for an unfamiliar task.",
+      "summary_zh": "Eric Xu 拆解一个 365 字节的转笔程序，说明循环动作、两端对称和只看初始状态这三个假设如何缩短代码，又如何限制它的适用范围。",
+      "url": "https://x.com/xleaps/status/2138473442848411762",
+      "post_url": "https://x.com/xleaps/status/2138473442848411762",
+      "selection_reason": "A concrete worked example connects agent-generated heuristics to their failure conditions and limits of generalization.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-original-and-english-translation",
+      "engagement": {
+        "captured_at": "2027-01-01T02:22:09+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2138473442848411762",
+        "metrics": {
+          "likes": 750,
+          "retweets": 124,
+          "views": 81644,
+          "bookmarks": 959,
+          "replies": 27
+        }
+      },
+      "translation_url": "reading/heuristics-inductive-bias-en.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/Ha1iOf1WgAAzU4_.jpg",
+        "https://pbs.twimg.com/media/Ha1hbWoWcAEobu8.png"
+      ],
+      "source_language": "zh-CN",
+      "reading_url": "reading/heuristics-inductive-bias.html"
     }
   ]
 }

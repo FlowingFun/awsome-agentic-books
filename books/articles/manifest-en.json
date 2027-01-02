@@ -243,6 +243,10 @@
     "blocks": 124,
     "sha256": "b8b81cf55d6db714e3087437f2698e28e2a16cb81d651e4e8585dabf589d5966"
   },
+  "open-factory-spec": {
+    "blocks": 131,
+    "sha256": "281bc665d62590e145cf58d868a8654c45b43338f5dc1b4baeef50643a4e2bab"
+  },
   "optimizing-ubers-agent-skills": {
     "blocks": 103,
     "sha256": "cc15fce23d21e88debe2bbc1ef446dcf5c75cf4f3820b353108e5338b7acae8b"
@@ -258,6 +262,10 @@
   "perplexity-collaboration-beats-routing": {
     "blocks": 2,
     "sha256": "ef3300502ce926880f5244eb40bb88264ad10ccf94782eba14be99a2226806c1"
+  },
+  "piccolo-rtc": {
+    "blocks": 105,
+    "sha256": "ad7b5878fe7c6a530155c085b8989408f1c5e754a96e5189b4b61321ed00e9ea"
   },
   "preserving-human-understanding": {
     "blocks": 33,

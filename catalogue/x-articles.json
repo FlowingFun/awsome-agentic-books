@@ -2445,6 +2445,103 @@
       ],
       "source_language": "zh-CN",
       "reading_url": "reading/heuristics-inductive-bias.html"
+    },
+    {
+      "slug": "open-factory-spec",
+      "title_en": "Open Factory Spec: The open format for defining software factories as code",
+      "title_zh": "Open Factory Spec：用代码定义软件工厂的开放格式",
+      "title_origin": "source",
+      "author": "Ben Holmes",
+      "handle": "BHolmesDev",
+      "status_id": "2138680056377401591",
+      "article_id": "2138665421515427840",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T16:53:54+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/shao__meng"
+      ],
+      "topic": "multi-agent-orchestration",
+      "summary_en": "Ben Holmes walks through a software factory’s configuration, from assigning work across sandboxes to replaying past tasks to compare models and review strategies.",
+      "summary_zh": "Ben Holmes 逐项拆解软件工厂的配置，展示如何跨沙箱分派任务，以及怎样重放历史任务来比较模型和审查策略。",
+      "url": "https://x.com/BHolmesDev/status/2138680056377401591",
+      "post_url": "https://x.com/BHolmesDev/status/2138680056377401591",
+      "selection_reason": "Concrete configuration examples connect task delegation and human approval to replayable evaluations.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2027-01-02T02:08:02+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2138680056377401591",
+        "metrics": {
+          "likes": 1343,
+          "retweets": 120,
+          "views": 145419,
+          "bookmarks": 2800,
+          "replies": 119
+        }
+      },
+      "translation_url": "reading/open-factory-spec.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/Ha4RZn3XEAAwKWD.jpg",
+        "https://pbs.twimg.com/media/Ha4UTNyXAAA8if4.png",
+        "https://pbs.twimg.com/media/Ha4WeItWgAEZlcs.jpg",
+        "https://pbs.twimg.com/media/Ha4VC38WcAEuMIm.png",
+        "https://pbs.twimg.com/media/Ha4UiBSW0AAWGr_.jpg",
+        "https://pbs.twimg.com/media/Ha4U_sgWgAAJcww.png",
+        "https://pbs.twimg.com/media/Ha4VOo2XEAAnoir.png",
+        "https://pbs.twimg.com/media/Ha4U5R4XoAAMIxC.png",
+        "https://pbs.twimg.com/media/Ha4VIp_WEAALl2L.png",
+        "https://pbs.twimg.com/media/Ha4UKwMWoAAd07T.png",
+        "https://pbs.twimg.com/media/Ha4U8V3WEAEAXgl.png",
+        "https://pbs.twimg.com/media/Ha4VFPtXsAAxfIE.png"
+      ]
+    },
+    {
+      "slug": "piccolo-rtc",
+      "title_en": "We Replaced WebRTC for Voice Agents with Rust and QUIC (10x Smaller, 1-RTT Join)",
+      "title_zh": "用 Rust 和 QUIC 为语音智能体替代 WebRTC：体积缩至十分之一，一次往返加入通话",
+      "title_origin": "source",
+      "author": "Tommaso Barbugli",
+      "handle": "TbarbugliX",
+      "status_id": "2138694548553367625",
+      "article_id": "2137550078399176705",
+      "published": "2026-12-31",
+      "published_at": "2026-12-31T17:51:30+00:00",
+      "discovery": "automatic-scout",
+      "discovery_sources": [
+        "https://twstalker.com/shao__meng"
+      ],
+      "topic": "systems-programming",
+      "summary_en": "Tommaso Barbugli explains how a voice agent can stay connected when a phone switches networks and how packet loss and delay affect the trade-off between audio quality and redundancy.",
+      "summary_zh": "Tommaso Barbugli 解释语音智能体怎样在手机切换网络时维持连接，以及发送端如何根据丢包率和延迟权衡音质与冗余。",
+      "url": "https://x.com/TbarbugliX/status/2138694548553367625",
+      "post_url": "https://x.com/TbarbugliX/status/2138694548553367625",
+      "selection_reason": "Reports mobile size measurements and handover tests, with precise thresholds for adapting audio to packet loss.",
+      "rights_status": "redistribution-not-confirmed",
+      "publication_mode": "chinese-translation-and-source-link",
+      "engagement": {
+        "captured_at": "2027-01-02T02:08:02+00:00",
+        "retrieved_via": "https://api.fxtwitter.com/status/2138694548553367625",
+        "metrics": {
+          "likes": 367,
+          "retweets": 62,
+          "views": 33320,
+          "bookmarks": 497,
+          "replies": 16
+        }
+      },
+      "translation_url": "reading/piccolo-rtc.html",
+      "media_urls": [
+        "https://pbs.twimg.com/media/HaoakT2XMAAqpnW.jpg",
+        "https://pbs.twimg.com/media/Ha3zqRXWYAEHgoD.jpg",
+        "https://pbs.twimg.com/media/Ha3vNFkWYAA5quI.jpg",
+        "https://pbs.twimg.com/media/Ha3u31aWYAABh1k.jpg",
+        "https://pbs.twimg.com/media/Ha3vQehWoAA8X0d.png",
+        "https://pbs.twimg.com/media/Ha3vInmXwAAEYCm.jpg",
+        "https://pbs.twimg.com/media/Ha3xkVsW0AAkNrP.jpg",
+        "https://pbs.twimg.com/media/Ha3vPEEWEAA4QhJ.jpg",
+        "https://pbs.twimg.com/media/Ha3vSWhXUAAYv64.png"
+      ]
     }
   ]
 }
